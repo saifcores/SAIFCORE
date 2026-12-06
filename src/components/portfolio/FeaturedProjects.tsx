@@ -1,4 +1,5 @@
 import { getMessages, getTranslations } from "next-intl/server";
+import Image from "next/image";
 import { Link } from "@/i18n/navigation";
 import { projectCaseStudyId } from "@/seo";
 import {
@@ -8,6 +9,7 @@ import {
   projectStatusRank,
   sortProjectsLiveFirst,
 } from "@/data/case-studies";
+import { projectIllustration } from "@/data/project-illustrations";
 import { CaseStudyFilter } from "./CaseStudyFilter";
 import { Reveal } from "./Reveal";
 
@@ -44,6 +46,7 @@ export async function FeaturedProjects({ showDetail = false }: Props) {
     const caseCta = item.disclosure.trim()
       ? t("readPatterns")
       : t("readCaseStudy");
+    const illustration = projectIllustration(projectCaseStudyId(item));
 
     return (
       <Reveal key={item.title} delay={i * 80} className="h-full">
@@ -64,6 +67,18 @@ export async function FeaturedProjects({ showDetail = false }: Props) {
             }`}
             aria-hidden
           />
+
+          {illustration ? (
+            <div className="relative aspect-[16/9] w-full overflow-hidden border-b border-[var(--border-subtle)]">
+              <Image
+                src={illustration}
+                alt=""
+                fill
+                sizes="(min-width: 1280px) 960px, 100vw"
+                className="object-cover"
+              />
+            </div>
+          ) : null}
 
           <div className={`p-5 sm:p-6 ${isFeatured ? "lg:p-9" : "lg:p-8"}`}>
             <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">

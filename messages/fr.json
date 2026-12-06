@@ -459,6 +459,14 @@
         "cta": "Voir le dépôt"
       },
       {
+        "cat": "System Design",
+        "type": "Repo",
+        "title": "SenCrédit",
+        "description": "Simulateur du cycle de vie d’un prêt bancaire UEMOA — de la demande à la clôture ou au passage en perte.",
+        "href": "https://github.com/saifcores/senCredit",
+        "cta": "Voir le dépôt"
+      },
+      {
         "cat": "Payment Flows",
         "type": "Article",
         "title": "Patterns d’intégration mobile money",
@@ -480,6 +488,14 @@
         "title": "SenWallet",
         "description": "Simulateur de wallet UEMOA sur ledger en partie double XOF — rails simulés.",
         "href": "https://github.com/saifcores/SenWallet",
+        "cta": "Voir le dépôt"
+      },
+      {
+        "cat": "Payment Flows",
+        "type": "Repo",
+        "title": "FourEyes",
+        "description": "Validation four-eyes des virements sortants pour une banque fictive UEMOA — holds, matrice d’approbation, rail simulé.",
+        "href": "https://github.com/saifcores/FourEyes",
         "cta": "Voir le dépôt"
       },
       {
@@ -1172,6 +1188,157 @@
           {
             "value": "Simulé",
             "label": "Portefeuille virtuel seulement"
+          }
+        ],
+        "disclosure": ""
+      },
+      {
+        "id": "four-eyes",
+        "title": "FourEyes",
+        "market": "UEMOA · XOF · Virements sortants",
+        "scope": "regional",
+        "problem": "Un virement sortant ressemble à un formulaire et un bouton Envoyer. En dessous, screening, validation four-eyes, réservation de fonds et timeouts de rail doivent rester justes — surtout sous contraintes UEMOA — sans core bancaire réel ni rail interbancaire live.",
+        "solution": "Étude de cas ouverte : workflow de validation des virements sortants à quatre yeux pour une banque fictive UEMOA (Banque Kora) en XOF. Machine à états stricte, matrice d'approbation par montant, holds ledger et rail de paiement simulé avec injection de pannes.",
+        "architecture": "Monolithe modulaire Spring Modulith (transfer, screening, approval, ledger, settlement, reporting). Java 25 / Spring Boot ; PostgreSQL + Flyway (schéma par module) ; back-office React 19 / TypeScript ; simulateur de rail séparé ; Docker Compose pour le stack complet.",
+        "security": "HTTP Basic avec rôles (maker, checker N1/N2, conformité, opérations) ; auto-approbation refusée et journalisée ; erreurs ProblemDetail avec codes métier stables.",
+        "scale": "Déploiement modulaire unique ; registre de publication d'événements comme outbox ; harness de charge pour 10k virements avec checkers simulés ; frontières de modules ArchUnit ; Testcontainers pour les scénarios d'intégration.",
+        "architectureFlow": [
+          "Soumission",
+          "Screening",
+          "Approbation",
+          "Hold ledger",
+          "Règlement / réconciliation"
+        ],
+        "constraints": [
+          "Banque fictive — aucun fonds réel, aucun rail interbancaire live.",
+          "Montants en XOF entiers ; pas de flottant.",
+          "Un virement soumis est immuable ; pour corriger, on annule et on recrée.",
+          "Les timeouts du rail deviennent UNKNOWN, résolus par réconciliation — jamais un double débit automatique."
+        ],
+        "decisions": [
+          {
+            "title": "Machine à états stricte",
+            "body": "Dix états avec table de transitions explicite ; toute transition illégale est refusée et journalisée."
+          },
+          {
+            "title": "Quatre yeux par seuil",
+            "body": "Auto-approbation sous seuil ; N1 ou N1+N2 au-dessus — le validateur est toujours distinct de l'initiateur quand une validation humaine est requise."
+          },
+          {
+            "title": "Hold avant attente humaine",
+            "body": "Les fonds sont réservés dès la fin du screening, avant toute file de checkers, pour que le solde disponible reste honnête."
+          },
+          {
+            "title": "Rail simulé + injection de pannes",
+            "body": "Un simulateur de rail déduplique par orderId et injecte rejet, lenteur et perte pour les scénarios de règlement."
+          }
+        ],
+        "tradeoffs": "Un simulateur public prouve maker-checker, holds et réconciliation sous panne sans confidentialité client — au prix de ne jamais prétendre à un core banking agréé ni à un règlement PI-SPI live.",
+        "bankingOutcome": "Signal direct pour le contrôle des virements UEMOA : séparation des tâches four-eyes, chaîne d'événements screening → règlement, holds ledger en XOF entiers, et timeout-as-uncertainty sur un rail qui reste simulé.",
+        "impact": "Stack de démo complète livré : workflow modulaire, back-office React, simulateur de rail, dix scénarios automatisés et un run de 10k virements avec contrôles d'intégrité (0 transition illégale, 0 auto-approbation, majorité en traitement automatique).",
+        "href": "https://github.com/saifcores/FourEyes",
+        "linkLabel": "Voir sur GitHub",
+        "stacks": [
+          "Java 25",
+          "Spring Boot",
+          "Spring Modulith",
+          "PostgreSQL",
+          "Flyway",
+          "React",
+          "TypeScript",
+          "Docker",
+          "ArchUnit",
+          "Testcontainers"
+        ],
+        "status": "Labo · Simulation complète",
+        "metrics": [
+          {
+            "value": "10k",
+            "label": "Virements simulés"
+          },
+          {
+            "value": "4 yeux",
+            "label": "Règles maker-checker"
+          },
+          {
+            "value": "Simulé",
+            "label": "Rail de paiement"
+          }
+        ],
+        "disclosure": ""
+      },
+      {
+        "id": "sencredit",
+        "title": "SenCrédit",
+        "market": "UEMOA · XOF · Cycle de crédit",
+        "scope": "regional",
+        "problem": "Un prêt ressemble à une décision et un échéancier. En dessous, origination, analyse, intérêts courus, impayés, recouvrement, classement et provisions doivent rester cohérents — surtout sous règles de style UEMOA — sans module crédit de core banking réel.",
+        "solution": "Labo ouvert : simulateur du cycle de vie d'un prêt bancaire UEMOA, de la demande jusqu'à la clôture, au remboursement ou au passage en perte. Une horloge simulée pilote les batches de fin de journée ; chaque mouvement d'argent passe par un grand livre en partie double en XOF entiers.",
+        "architecture": "Monolithe modulaire Spring Modulith (product, customer, origination, underwriting, contract, collateral, servicing, collections, risk, simulation, reporting) plus un ledger partagé. Java 21 / Spring Boot 3 ; PostgreSQL + Flyway ; outbox transactionnelle ; Spring Batch EOD ; Keycloak en local ; Docker Compose.",
+        "security": "Spring Security avec JWT ; Keycloak pour l'identité locale ; APIs de simulation et de reporting séparées par rôles ; pas de conservation de fonds emprunteurs réels.",
+        "scale": "Déploiement modulaire unique ; génération déterministe de portefeuille par graine ; Spring Batch pour avancer des milliers de prêts jour par jour ; property tests et ArchUnit sur les frontières de domaine.",
+        "architectureFlow": [
+          "Origination",
+          "Analyse",
+          "Contrat",
+          "Servicing",
+          "Recouvrement / risque",
+          "Ledger"
+        ],
+        "constraints": [
+          "Labo d'apprentissage — pas un système de prêt de production.",
+          "Montants en XOF entiers ; pas de flottant.",
+          "Ledger append-only ; les corrections sont des contre-passations.",
+          "Seuils réglementaires (usure, classement, provisions) restent paramétrables — jamais figés comme vérité absolue."
+        ],
+        "decisions": [
+          {
+            "title": "Horloge simulée + batch EOD",
+            "body": "Le temps avance explicitement pour que arriérés, intérêts et classements restent déterministes et rejouables."
+          },
+          {
+            "title": "Ledger comme vérité monétaire",
+            "body": "Chaque décaissement, remboursement, pénalité et provision s'écrit en partie double ; les soldes se recalculent depuis le journal."
+          },
+          {
+            "title": "Quatre yeux à l'octroi",
+            "body": "Matrice de délégation et double contrôle sur les décisions, sans prétendre à une conformité BCEAO live."
+          },
+          {
+            "title": "Règles de risque paramétriques",
+            "body": "Taux d'usure, tranches DPD et taux de provision sont de la configuration pour garder l'honnêteté pédagogique des simplifications."
+          }
+        ],
+        "tradeoffs": "Un simulateur de crédit public prouve la cohérence du cycle de vie et du ledger sans confidentialité client — au prix de règles simplifiées qui ne sont ni une référence réglementaire BCEAO ni un CBS agréé.",
+        "bankingOutcome": "Signal pour le produit crédit UEMOA : états de la demande jusqu'au write-off, contrôles TEG/usure, recouvrement piloté par DPD et provisions sur ledger XOF entier — jusqu'à un mandat réel.",
+        "impact": "Cadrage public et architecture modulaire livrés sur le dépôt ouvert. La feuille de route phases 1–4 (MVP conso salarié jusqu'aux scénarios PME/crise) reste en cours.",
+        "href": "https://github.com/saifcores/senCredit",
+        "linkLabel": "Voir sur GitHub",
+        "stacks": [
+          "Java 21",
+          "Spring Boot",
+          "Spring Modulith",
+          "PostgreSQL",
+          "Flyway",
+          "Spring Batch",
+          "Keycloak",
+          "Docker",
+          "ArchUnit",
+          "Testcontainers"
+        ],
+        "status": "Labo · Cadrage MVP",
+        "metrics": [
+          {
+            "value": "MVP",
+            "label": "Cadrage en cours"
+          },
+          {
+            "value": "XOF",
+            "label": "Ledger entier"
+          },
+          {
+            "value": "Simulé",
+            "label": "Horloge · batch EOD"
           }
         ],
         "disclosure": ""
