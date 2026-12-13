@@ -5,6 +5,7 @@ import {
   getBlogIndexUrl,
   getGithubUrl,
   getLinkedinUrl,
+  getManarixSolutionsUrl,
   getProfileDisplayName,
 } from "@/site";
 
@@ -21,6 +22,7 @@ export async function Footer() {
   const blogIndexUrl = getBlogIndexUrl(loc);
   const linkedinUrl = getLinkedinUrl();
   const githubUrl = getGithubUrl();
+  const solutionsUrl = getManarixSolutionsUrl();
   const opensInNewTab = tCommon("opensInNewTab");
 
   const site: { href: SitePath; label: string }[] = [
@@ -104,15 +106,17 @@ export async function Footer() {
                   GitHub
                 </a>
               ) : null}
-              <a
-                href="https://manarix-solutions.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label={`Manarix Solutions (${opensInNewTab})`}
-                className="text-[var(--text-primary)] hover:text-[var(--accent-ink)]"
-              >
-                Manarix Solutions
-              </a>
+              {solutionsUrl ? (
+                <a
+                  href={solutionsUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`Manarix Solutions (${opensInNewTab})`}
+                  className="text-[var(--text-primary)] hover:text-[var(--accent-ink)]"
+                >
+                  Manarix Solutions
+                </a>
+              ) : null}
             </div>
           </nav>
         </div>

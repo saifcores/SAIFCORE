@@ -6,6 +6,7 @@ import { Footer } from "@/components/portfolio/Footer";
 import { Navbar } from "@/components/portfolio/Navbar";
 import { routing } from "@/i18n/routing";
 import { buildPageMetadata } from "@/seo";
+import { getManarixSolutionsUrl } from "@/site";
 
 type Props = {
   params: Promise<{ locale: string }>;
@@ -38,6 +39,7 @@ export default async function ServicesPage({ params }: Props) {
   setRequestLocale(locale as Locale);
   const t = await getTranslations("servicesPage");
   const tCommon = await getTranslations("common");
+  const solutionsUrl = getManarixSolutionsUrl();
   const items = t.raw("items") as {
     code: string;
     title: string;
@@ -211,27 +213,29 @@ export default async function ServicesPage({ params }: Props) {
           </div>
         </section>
 
-        <section className="border-t border-[var(--border-subtle)]">
-          <div className="page-container flex flex-wrap items-center justify-between gap-6 py-16">
-            <div className="flex max-w-xl flex-col gap-2">
-              <span className="font-mono text-[11px] uppercase tracking-[0.1em] text-[var(--text-muted)]">
-                {t("companyKicker")}
-              </span>
-              <p className="m-0 font-display text-[clamp(22px,2.2vw,28px)] leading-snug">
-                {t("companyBody")}
-              </p>
+        {solutionsUrl ? (
+          <section className="border-t border-[var(--border-subtle)]">
+            <div className="page-container flex flex-wrap items-center justify-between gap-6 py-16">
+              <div className="flex max-w-xl flex-col gap-2">
+                <span className="font-mono text-[11px] uppercase tracking-[0.1em] text-[var(--text-muted)]">
+                  {t("companyKicker")}
+                </span>
+                <p className="m-0 font-display text-[clamp(22px,2.2vw,28px)] leading-snug">
+                  {t("companyBody")}
+                </p>
+              </div>
+              <a
+                href={solutionsUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`${t("companyCta")} (${tCommon("opensInNewTab")})`}
+                className="btn-outline inline-flex h-[52px] items-center px-[22px] text-base font-medium"
+              >
+                {t("companyCta")}
+              </a>
             </div>
-            <a
-              href="https://manarix-solutions.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label={`${t("companyCta")} (${tCommon("opensInNewTab")})`}
-              className="btn-outline inline-flex h-[52px] items-center px-[22px] text-base font-medium"
-            >
-              {t("companyCta")}
-            </a>
-          </div>
-        </section>
+          </section>
+        ) : null}
 
         <section id="contact" className="on-dark">
           <div className="page-container flex flex-col gap-12 pb-10 pt-[clamp(72px,8vw,112px)]">

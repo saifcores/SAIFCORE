@@ -34,6 +34,19 @@ export function getGithubUrl(): string | null {
   return u && /^https?:\/\//i.test(u) ? u : null;
 }
 
+/**
+ * Company site linked from the portfolio. Off until Manarix Solutions
+ * should be public again — set this to `true` to restore the links.
+ */
+export const MANARIX_SOLUTIONS_ENABLED: boolean = false;
+
+const MANARIX_SOLUTIONS_URL = "https://manarix-solutions.com";
+
+/** Company site URL, or `null` while Manarix Solutions is hidden. */
+export function getManarixSolutionsUrl(): string | null {
+  return MANARIX_SOLUTIONS_ENABLED ? MANARIX_SOLUTIONS_URL : null;
+}
+
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 /** Public contact email (mailto, footer, Resend To). Set `NEXT_PUBLIC_CONTACT_EMAIL`. */

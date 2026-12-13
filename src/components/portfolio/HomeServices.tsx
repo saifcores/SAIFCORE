@@ -1,9 +1,11 @@
 import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
+import { getManarixSolutionsUrl } from "@/site";
 
 export async function HomeServices() {
   const t = await getTranslations("homeServices");
   const tCommon = await getTranslations("common");
+  const solutionsUrl = getManarixSolutionsUrl();
   const items = t.raw("items") as {
     code: string;
     title: string;
@@ -48,18 +50,20 @@ export async function HomeServices() {
           ))}
         </div>
         <div className="mt-7 flex flex-wrap justify-between gap-3 text-base">
-          <span>
-            {t("company")}{" "}
-            <a
-              href="https://manarix-solutions.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label={`${t("companyCta")} (${tCommon("opensInNewTab")})`}
-              className="font-medium underline-offset-4 hover:underline"
-            >
-              {t("companyCta")}
-            </a>
-          </span>
+          {solutionsUrl ? (
+            <span>
+              {t("company")}{" "}
+              <a
+                href={solutionsUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`${t("companyCta")} (${tCommon("opensInNewTab")})`}
+                className="font-medium underline-offset-4 hover:underline"
+              >
+                {t("companyCta")}
+              </a>
+            </span>
+          ) : null}
           <Link href="/services" className="link-more" data-arrow>
             {t("allServices")}
           </Link>
