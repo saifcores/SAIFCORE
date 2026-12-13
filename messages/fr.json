@@ -3,13 +3,13 @@
     "title": "Justesse des paiements · APIs & rails UEMOA | SAIFCORE",
     "description": "Justesse des paiements et gestion d’APIs sur les rails UEMOA — Wave, Orange Money, Free Money. Patterns Bank of Africa via Synapse, Ecom 360 en production. Dakar · remote.",
     "ogTitle": "Justesse des paiements · APIs & rails UEMOA · SAIFCORE",
-    "ogDescription": "Des flux d’argent justes quand les rails cassent — callbacks rejoués, timeouts PSP, réconciliation. APIs multi-filiales et mobile money. Dakar · remote mondial.",
+    "ogDescription": "Des flux d’argent justes quand les rails cassent — callbacks rejoués, délais d’attente PSP, réconciliation. APIs multi-filiales et mobile money. Dakar · à distance, partout.",
     "twitterDescription": "Justesse des paiements · APIs & rails UEMOA. Wave, Orange Money, Free Money · patterns Bank of Africa via Synapse · Ecom 360 en production. Dakar · remote.",
     "jsonLdJobTitle": "Ingénieur paiements & APIs",
-    "jsonLdDescription": "Ingénieur de la justesse des flux de paiement et des APIs — Wave, Orange Money, Free Money, et patterns multi-filiales Bank of Africa via Synapse. Conçoit des services qui restent justes sous retries, callbacks et timeouts. Preuve publique : Ecom 360 en production ; patterns confidentiels issus de Synapse ; labs open source. Dakar · remote mondial.",
+    "jsonLdDescription": "Ingénieur de la justesse des flux de paiement et des APIs — Wave, Orange Money, Free Money, et patterns multi-filiales Bank of Africa via Synapse. Conçoit des services qui restent justes sous retries, callbacks et délais d’attente. Preuve publique : Ecom 360 en production ; patterns confidentiels issus de Synapse ; labs open source. Dakar · à distance, partout.",
     "jsonLdServiceName": "Justesse des paiements & gestion d’APIs",
     "jsonLdServiceDescription": "Audit et conception de flux d’argent, gateways API, et fiabilité distribuée sur les rails d’Afrique de l’Ouest — dont corridors PSP et intégrations bancaires multi-entités quand le problème l’exige.",
-    "jsonLdAvailability": "Remote mondial",
+    "jsonLdAvailability": "À distance, partout",
     "jsonLdAreaServed": "Sénégal, Afrique de l'Ouest, Monde entier",
     "keywords": "justesse des paiements, ingénieur paiements, gestion d’APIs, rails UEMOA, Java, Spring Boot, NestJS, PostgreSQL, Kubernetes, OAuth2, MongoDB, systèmes distribués, APIs, architecture logicielle, backend bancaire, systèmes de paiement, fintech, PSP, mobile money, Wave, Orange Money, Free Money, ledger, IA appliquée, Bank of Africa, Sénégal, Dakar, SAIFCORE",
     "manifestName": "SAIFCORE — Justesse des paiements · APIs",
@@ -60,7 +60,10 @@
   "nav": {
     "primary": "Principal",
     "brandRole": "Paiements & APIs",
+    "brandName": "Saïfoulaye Diallo",
+    "brandMark": "saifcore",
     "brandHomeLabel": "SAIFCORE — accueil",
+    "startConversation": "Discuter",
     "work": "Projets",
     "lab": "Lab",
     "services": "Services",
@@ -98,9 +101,9 @@
   },
   "pageHeader": {
     "factsLabel": "Points clés du profil",
-    "factYears": "4+ ans de delivery backend",
+    "factYears": "4+ ans de backends paiements & APIs",
     "factBanking": "Livraison Groupe Bank of Africa via Synapse",
-    "factRemote": "Rails UEMOA · Remote mondial",
+    "factRemote": "Rails UEMOA · à distance, partout",
     "factBilingual": "Bilingue FR / EN",
     "linkedin": "LinkedIn",
     "seePackages": "Modes de collaboration",
@@ -164,11 +167,12 @@
     "hub": "SAIFCORE",
     "scroll": "Défiler",
     "orbit": ["Paiements", "APIs", "PSP", "Backend", "IA"],
-    "subtitle": "Les paiements échouent rarement sur le happy path. Ils échouent quand un callback arrive deux fois, qu’un fournisseur timeout en plein transfert, ou qu’une transaction reste bloquée entre deux états.",
+    "subtitle": "Les paiements échouent rarement sur le « happy path ». Ils échouent quand un callback arrive deux fois, qu’un fournisseur expire en plein transfert, ou qu’une transaction reste bloquée entre deux états.",
     "proofLine": "Plateformes du Groupe Bank of Africa (via Synapse) · Intégrations Wave, Orange Money, Free Money · Ecom 360 en production.",
     "availability": "Un travail cadré commence par un brief écrit. Je réponds sous deux jours ouvrés : adéquation et date de démarrage. Le poste actuel chez Synapse, pour Bank of Africa, est à temps plein et sur site. Appels en français ; anglais à l’écrit.",
-    "ctaProject": "Envoyer un brief de projet",
-    "ctaPrimary": "Explorer mes réalisations",
+    "eyebrow": "Ingénieur paiements & APIs · Dakar · à distance, partout",
+    "ctaProject": "Envoyer un brief",
+    "ctaPrimary": "Voir les réalisations",
     "ctaSecondary": "Écrits",
     "ctaResume": "Télécharger mon CV",
     "flowLabel": "flux de paiement typique",
@@ -225,12 +229,12 @@
       {
         "kicker": "Identité",
         "title": "Ingénieur Backend / Paiements senior",
-        "body": "Le rôle searchable : Java, Spring Boot, systèmes distribués — avec paiements et APIs au cœur, pas en ticket annexe."
+        "body": "Le rôle que les recruteurs cherchent : Java, Spring Boot, systèmes distribués. Paiements et APIs sont le cœur du travail — pas un ticket annexe."
       },
       {
         "kicker": "Profondeur",
         "title": "Justesse des paiements & rails UEMOA",
-        "body": "Wave, Orange Money, Free Money, APIs bancaires multi-filiales — idempotence, settlement, réconciliation sous panne PSP réelle."
+        "body": "Wave, Orange Money, Free Money, et APIs bancaires multi-filiales — idempotence, settlement et réconciliation sous panne PSP réelle."
       },
       {
         "kicker": "Direction",
@@ -338,11 +342,13 @@
   "expertisePage": {
     "metaTitle": "Expertise | Paiements, APIs, fiabilité | SAIFCORE",
     "metaDescription": "Trois piliers — justesse des paiements, gestion d’APIs, fiabilité distribuée — sur une fondation backend, plus une direction IA assumée. Chacun relié à du travail réel.",
+    "kicker": "Expertise · Preuve",
+    "tocLabel": "Sur cette page",
     "title": "Les problèmes que je résous, et la preuve derrière.",
     "subtitle": "Trois piliers commerciaux, une fondation backend, et l’IA comme direction — pas un produit livré. Chaque domaine relie un type de problème à du travail réel.",
     "backToHome": "Retour à l’accueil",
-    "endCtaTitle": "Besoin de cette profondeur sur votre système ?",
-    "endCtaSubtitle": "Partagez le problème et les contraintes — je réponds avec le fit et une prochaine étape claire.",
+    "endCtaTitle": "Besoin de ça sur un problème paiements, APIs ou fiabilité ?",
+    "endCtaSubtitle": "Partagez le mode de panne et les contraintes — je réponds avec le fit et une prochaine étape.",
     "endCtaButton": "Envoyer un brief de projet"
   },
   "principles": {
@@ -374,7 +380,7 @@
   "offersHome": {
     "label": "Travailler avec moi",
     "title": "Un ingénieur nommé, un périmètre écrit, un devis ferme.",
-    "subtitle": "Pour banques, fintechs et équipes produit quand les flux d’argent, les APIs partenaires ou les corridors PSP doivent rester justes sous panne. Vous travaillez avec moi — pas un bench qui tourne. Remote depuis Dakar.",
+    "subtitle": "Pour banques, fintechs et équipes produit quand les flux d’argent, les APIs partenaires ou les corridors PSP doivent rester justes sous panne. Vous travaillez avec moi — pas un bench qui tourne. Depuis Dakar, à distance.",
     "note": "Fourchettes indicatives, en EUR. Le code client confidentiel reste hors de ce site. La preuve publique est nommée au-dessus.",
     "usual": "Premier pas habituel",
     "cta": "Parler de cet engagement",
@@ -403,14 +409,14 @@
       {
         "duration": "1–6 mois",
         "title": "Embed en contrat",
-        "description": "Capacité senior nommée dans vos rituels — ownership paiements, APIs et fiabilité jusqu’à la release.",
+        "description": "Capacité senior nommée dans vos rituels — responsabilité paiements, APIs et fiabilité jusqu’à la mise en production.",
         "outcome": "Un senior nommé, sur une fenêtre fixe.",
         "price": "€450–€600 / jour"
       }
     ]
   },
   "homeContact": {
-    "title": "Envoyez le mode de panne, pas un pitch.",
+    "title": "Un système qui doit dire vrai sur l’argent ? Parlons-en.",
     "subtitle": "Deux jours ouvrés. Je réponds avec l’adéquation et un signal de démarrage — ou je dis que ce n’est pas le bon cadre.",
     "points": [
       "Corridor ou produit, PSP(s), et la panne qui coûte de l’argent",
@@ -418,13 +424,17 @@
       "Sprint, revue, build, embed — ou un brief de poste Senior Backend / Paiements"
     ],
     "sendBrief": "Envoyer un brief de projet",
-    "sendRoleBrief": "Envoyer un brief de poste"
+    "sendRoleBrief": "Envoyer un brief de poste",
+    "label": "07 — Contact",
+    "send": "Envoyer le message →",
+    "note": "Réponse sous 48 h en général.",
+    "email": "E-mail"
   },
   "labPage": {
     "metaTitle": "Architecture Lab | Designs de référence & ADRs | SAIFCORE",
     "metaDescription": "Labs ouverts sur l’orchestration de paiements, le dual PSP et le ledger. Matériel illustratif — rien ici ne décrit un système client en production. L’IA appliquée est une direction, pas un produit livré.",
     "label": "Architecture Lab",
-    "title": "Designs de référence, décisions d’architecture et playbooks.",
+    "title": "Ce que je peux montrer sans NDA client.",
     "subtitle": "Labs ouverts sur l’orchestration de paiements, le dual PSP et le ledger. Rien ici ne décrit un système client en production.",
     "all": "Tout",
     "viewAll": "Ouvrir le lab →",
@@ -552,11 +562,11 @@
     "stack": "stack",
     "stackValue": "Java · Spring Boot · NestJS · Kafka",
     "location": "lieu",
-    "locationValue": "Dakar · remote mondial",
+    "locationValue": "Dakar · à distance, partout",
     "languages": "langues",
     "languagesValue": "Français · English",
     "saifcoreTitle": "SAIFCORE",
-    "saifcoreBody": "Ma marque professionnelle personnelle : mon travail, mes écrits, mes engagements individuels."
+    "saifcoreBody": "Le nom sous lequel je publie : écrits, labs ouverts et missions individuelles — distinct des marques employeur."
   },
   "faq": {
     "title": "FAQ",
@@ -712,7 +722,7 @@
       },
       {
         "value": "FR / EN",
-        "label": "Remote mondial"
+        "label": "À distance, partout"
       }
     ],
     "specialtyLine": "Backend senior pour systèmes de production — profondeur la plus forte en banque, paiements et corridors mobile money.",
@@ -768,7 +778,8 @@
     "homeKickers": {
       "unified-api-gateway": "01 · Patterns de production · intégrations bancaires",
       "ecom-360-pme": "02 · Produit live · commerce",
-      "payment-platform-disaster-lab": "03 · Labo public · architecture de paiement"
+      "payment-platform-disaster-lab": "03 · Labo public · architecture de paiement",
+      "xaalis": "01 · Labo · finance personnelle"
     },
     "impactLabel": "Impact",
     "marketLabel": "Marché",
@@ -787,11 +798,73 @@
     "readCaseStudy": "Lire l'étude de cas",
     "readPatterns": "Voir les patterns de production",
     "viewProduct": "Voir le produit live",
-    "bridgeTitle": "Vous voulez cette profondeur sur votre système ?",
-    "bridgeSubtitle": "Lisez une étude de cas, puis envoyez un brief de projet.",
+    "bridgeTitle": "Un corridor, un PSP ou un ledger qui doit rester juste ?",
+    "bridgeSubtitle": "Lisez une étude de cas, puis envoyez corridor + PSP + mode de panne.",
     "bridgeCta": "Prendre contact",
     "detailsSummary": "Architecture, sécurité & détails de delivery",
     "items": [
+      {
+        "id": "xaalis",
+        "scope": "regional",
+        "href": "",
+        "disclosure": "",
+        "title": "Xaalis",
+        "market": "Fintech · Finance personnelle · UEMOA",
+        "problem": "Dans la zone UEMOA, il n’y a pas d’open banking. L’argent d’un foyer est éclaté entre Wave, Orange Money, Free Money, la banque et le cash — aucun ne parle aux autres.",
+        "solution": "Un produit de finance personnelle sur un grand livre en partie double, append-only, en XOF entier, alimenté par SMS, notifications et relevés, avec des poches comme comptes virtuels.",
+        "architecture": "Ingest non fiable (SMS, notifications, relevés) → parse → appariement/dédup → POST append-only → projections soldes, poches et rapports.",
+        "security": "Capture des notifications sur l’appareil ; relevés importés par l’utilisateur ; pas d’API bancaire inventée.",
+        "scale": "v1 mono-utilisateur avec colonnes devise et foyer déjà prévues pour la v2, afin de ne pas migrer le journal plus tard.",
+        "architectureFlow": [
+          "SMS / NTF / STM",
+          "Parse",
+          "Match",
+          "POST journal",
+          "Modèles de lecture"
+        ],
+        "constraints": [
+          "Pas d’API open banking en UEMOA.",
+          "Le même paiement peut arriver de plusieurs sources.",
+          "Montants en francs entiers — pas de flottants sur le chemin de l’argent.",
+          "Les écritures ne sont jamais modifiées en place."
+        ],
+        "decisions": [
+          {
+            "title": "Partie double append-only",
+            "body": "Écritures équilibrées seulement ; les corrections sont des contre-passations."
+          },
+          {
+            "title": "XOF entier",
+            "body": "Francs entiers partout sur le chemin de l’argent."
+          }
+        ],
+        "tradeoffs": "Le journal ne fait que grandir ; l’appariement entre SMS et notifications bruités est le vrai problème produit, pas le ledger.",
+        "bankingOutcome": "Un grand livre ménage qui reste explicable quand les sources se contredisent — la même discipline de posting que les plateformes de paiement.",
+        "impact": "Finance personnelle pour l’UEMOA sur un grand livre en partie double, append-only, en XOF, alimenté par SMS, notifications et relevés là où l’open banking n’existe pas.",
+        "linkLabel": "Lire l’étude de cas",
+        "stacks": [
+          "Grand livre en partie double",
+          "XOF",
+          "Ingest SMS",
+          "Dédup"
+        ],
+        "status": "Lab · en développement",
+        "metrics": [
+          {
+            "value": "XOF",
+            "label": "Francs entiers"
+          },
+          {
+            "value": "3",
+            "label": "Sources d’ingest"
+          },
+          {
+            "value": "Append-only",
+            "label": "Journal"
+          }
+        ],
+        "homeProof": "Grand livre ménage en partie double (lab)"
+      },
       {
         "id": "ecom-360-pme",
         "title": "Ecom 360 PME",
@@ -1415,7 +1488,7 @@
     "downloadCv": "Télécharger le CV",
     "hiringLine": "Tout est vérifiable indépendamment. Pas de badges payants, pas de citations inventées. Les recommandations nommées sont sur LinkedIn. L’intitulé du contrat Synapse est Consultant Ingénieur Backend. Senior décrit le niveau du travail.",
     "valueTitle": "Ce que vous obtenez",
-    "valueBody": "Livraison terrain sur plateformes enterprise — APIs, systèmes distribués et pipelines de production en banque et FinTech. Résultats vérifiables : delivery multi-filiales bancaires, rails Wave / Orange Money, ownership en production.",
+    "valueBody": "Livraison terrain sur plateformes bancaires et de paiement — APIs, corridors PSP, ownership en production. Résultats vérifiables : Bank of Africa Group via Synapse, rails Wave / Orange Money / Free Money.",
     "stackLabel": "Stack",
     "clientLabel": "Client",
     "contributionsLabel": "Contributions clés",
@@ -1537,7 +1610,7 @@
   },
   "education": {
     "title": "Formation",
-    "subtitle": "Formation formelle et apprentissage continu en ingénierie logicielle.",
+    "subtitle": "Master d’ingénierie logicielle, puis Java et Angular en formation production.",
     "items": [
       {
         "degree": "Master, Ingénierie Logicielle",
@@ -1570,14 +1643,14 @@
         "level": "Professionnel (écrit)"
       }
     ],
-    "p1": "Ingénieur paiements & APIs — des flux d’argent justes quand les rails cassent.",
-    "p2a": "Je conçois et durcis des systèmes de paiement et d’APIs pour banques, fintechs et équipes produit. Au quotidien je livre avec",
+    "p1": "Ingénieur paiements & APIs — je conçois des systèmes où un retry ne peut pas débiter deux fois.",
+    "p2a": "Pour les banques, fintechs et équipes produit, je livre avec",
     "p2b": "Java et Spring Boot",
-    "p2c": " — mais le travail, ce sont les modes de panne : double callback, timeout PSP, états bloqués, réconciliation qui dérive.",
-    "p3": "Je livre des plateformes bancaires et de paiement pour Bank of Africa Group en mission via Synapse. Avant cela, des produits de paiement chez ENG Technologie Groupe — corridors Wave, Orange Money et Free Money sous comportement réel des PSP.",
+    "p2c": " — le travail, ce sont les modes de panne : double callback, timeout PSP, états bloqués, réconciliation qui dérive.",
+    "p3": "Je livre des plateformes bancaires et de paiement pour Bank of Africa Group en mission via Synapse. Avant cela : produits de paiement chez ENG Technologie Groupe — corridors Wave, Orange Money et Free Money sous comportement réel des PSP — et SaaS PME chez Mafalia.",
     "p4": "Un bon logiciel, ce sont les bonnes décisions : simplicité plutôt que complexité inutile, fiabilité plutôt que rustines, impact métier plutôt que vanité technique.",
-    "p5": "Ouvert aux postes remote Senior Backend / Paiements / Tech Lead, et aux missions freelance d’intégration paiements ou de durcissement d’APIs — opérateurs UEMOA et équipes internationales qui entrent sur du mobile-money-first.",
-    "p6": "En dehors de la delivery, je publie des labs ouverts et j’écris sur des décisions d’architecture tirées de contraintes de production. L’IA appliquée aux opérations de paiement est une direction que je construis — pas un produit client livré.",
+    "p5": "Ouvert aux postes remote Senior Backend, Paiements ou Tech Lead, et aux missions d’intégration paiements ou d’APIs — opérateurs UEMOA et équipes qui entrent sur du mobile-money-first.",
+    "p6": "En dehors de la delivery, je publie des labs ouverts et j’écris à partir de contraintes de production. L’IA appliquée aux opérations de paiement est une direction que je construis — pas un produit client livré.",
     "collaboration": "Meilleur fit : recruteurs et opérateurs qui savent déjà que paiements, APIs ou fiabilité sont le cœur du travail — pas un ticket annexe.",
     "focusTagsTitle": "Focus",
     "focusTags": [
@@ -1596,7 +1669,7 @@
       "IA appliquée"
     ],
     "cardRole": "Ingénieur paiements & APIs",
-    "cardTagline": "Dakar · rails UEMOA · Remote mondial",
+    "cardTagline": "Dakar · rails UEMOA · à distance, partout",
     "statYearsValue": "4+",
     "statYears": "Années de delivery backend",
     "statSystemsValue": "11+",
@@ -1616,7 +1689,7 @@
       },
       {
         "title": "Intégrer de la capacité",
-        "description": "Embed en contrat — profondeur senior paiements/APIs dans votre équipe jusqu’à la release et la stabilisation."
+        "description": "Mission en contrat — profondeur senior paiements/APIs dans votre équipe jusqu’à la mise en production et la stabilisation."
       }
     ],
     "endCtaTitle": "Recrutement ou durcissement d’une surface paiements / APIs ?",
@@ -1716,27 +1789,28 @@
     }
   },
   "certificationsPage": {
-    "metaTitle": "Certifications & Expertise | Ingénieur Backend Senior | SAIFCORE",
-    "metaDescription": "Certifications cloud, sécurité et streaming vérifiées — uniquement une fois obtenues. La preuve de delivery est sur Expérience et Systèmes.",
+    "metaTitle": "Certifications | Vérifiées uniquement | SAIFCORE",
+    "metaDescription": "Credentials vérifiés uniquement — obtenus, avec liens émetteur. La preuve de delivery est sur Expérience et Systèmes.",
+    "kicker": "Certifications · Preuve",
     "title": "Certifications",
     "subtitle": "Certifications vérifiées avec liens émetteur. Tant qu’aucun credential n’est obtenu, cette page reste non publiée.",
     "backToHome": "Retour à l'accueil",
-    "endCtaTitle": "Besoin de profondeur d’ingénierie sur votre initiative ?",
-    "endCtaSubtitle": "Delivery production en banque, FinTech et plateformes — partagez votre contexte et calendrier.",
-    "endCtaButton": "Démarrer la conversation"
+    "endCtaTitle": "Besoin de profondeur paiements / APIs, pas d’une liste de badges ?",
+    "endCtaSubtitle": "Les certifications restent ici. La preuve de delivery est sur Expérience et Systèmes — puis un brief.",
+    "endCtaButton": "Envoyer un brief"
   },
   "aboutPage": {
-    "metaTitle": "À propos | Ingénieur Backend Senior | SAIFCORE",
-    "metaDescription": "Saïfoulaye Diallo (SAIFCORE) — ingénieur backend senior axé sur backend, systèmes distribués, APIs et architecture. Preuve la plus forte en banque & FinTech ; ouvert aux produits et plateformes. Dakar · remote mondial.",
+    "metaTitle": "À propos | Ingénieur paiements & APIs | SAIFCORE",
+    "metaDescription": "Saïfoulaye Diallo (SAIFCORE) — justesse des paiements et gestion d’APIs sur les rails UEMOA. Bank of Africa Group via Synapse ; Wave, Orange Money, Free Money. Dakar · à distance, partout.",
     "title": "À propos",
-    "subtitle": "Des backends de production qui restent corrects sous charge — Java, Spring Boot, systèmes distribués. Banque & FinTech comme preuve la plus forte. Dakar · remote mondial.",
+    "subtitle": "Justesse des paiements, APIs et rails UEMOA. Preuve la plus forte en banque et FinTech. Dakar · à distance, partout.",
     "backToHome": "Retour à l'accueil",
-    "endCtaTitle": "Envie de travailler ensemble ?",
-    "endCtaSubtitle": "Un brief de poste ou un brief de projet — je réponds avec le fit et une prochaine étape claire.",
-    "endCtaButton": "Prendre contact",
-    "experienceBridgeTitle": "Timeline complète",
-    "experienceBridgeHeading": "Rôles, contexte de livraison et preuves sont sur Expérience.",
-    "experienceBridgeBody": "Synapse → Bank of Africa Group, produits antérieurs, et le CV pour les screens recrutement.",
+    "endCtaTitle": "Recrutement ou durcissement d’une surface paiements / APIs ?",
+    "endCtaSubtitle": "Envoyez rôle + stack + périmètre, ou corridor + PSP + mode de panne — réponse de fit sous deux jours ouvrés.",
+    "endCtaButton": "Envoyer un brief",
+    "experienceBridgeTitle": "Expérience",
+    "experienceBridgeHeading": "Synapse pour Bank of Africa Group — et les rôles qui y mènent.",
+    "experienceBridgeBody": "Rôles, contexte de livraison, et le CV pour les screens recrutement.",
     "experienceBridgeCta": "Voir l’expérience"
   },
   "insights": {
@@ -1745,19 +1819,19 @@
     "viewAll": "Parcourir tous les articles",
     "blogPromoTitle": "Blog SAIFCORE",
     "blogPromoBody": "Notes longues issues de backends de production — produits, plateformes, et les problèmes de paiement qui prouvent la profondeur.",
-    "endCtaTitle": "Vous voulez cette profondeur sur votre système ?",
-    "endCtaSubtitle": "Lisez une étude de cas ou un article, puis envoyez un brief de projet.",
+    "endCtaTitle": "Vous voulez cette lecture sur une surface paiements ou APIs ?",
+    "endCtaSubtitle": "Lisez une note, puis envoyez corridor + PSP + mode de panne, ou un brief de poste.",
     "endCtaButton": "Envoyer un brief de projet",
-    "bridgeTitle": "Vous voulez cette profondeur sur votre système ?",
-    "bridgeSubtitle": "Lisez une étude de cas, puis envoyez un brief de projet.",
+    "bridgeTitle": "Vous voulez cette lecture sur une surface paiements ou APIs ?",
+    "bridgeSubtitle": "Lisez une note, puis envoyez un brief écrit.",
     "bridgeCta": "Prendre contact",
     "heading": "Notes tirées du travail"
   },
   "articlesPage": {
-    "metaTitle": "Articles & Analyses | SAIFCORE",
-    "metaDescription": "Articles d'ingénierie approfondis sur l'architecture backend, les systèmes distribués et les plateformes financières — distillés de lancements, échecs et correctifs réels.",
-    "title": "Articles & analyses",
-    "subtitle": "Leçons et techniques pratiques pour concevoir des backends distribués, des plateformes résilientes et des systèmes modernes en Afrique et au-delà.",
+    "metaTitle": "Articles | Paiements, APIs, backends de production | SAIFCORE",
+    "metaDescription": "Notes sur rails de paiement, ledgers et backends de production — des décisions qu’une autre équipe peut réutiliser. La banque est la profondeur derrière.",
+    "title": "Articles",
+    "subtitle": "Notes sur rails de paiement, ledgers et backends de production — écrites pour qu’une autre équipe réutilise la décision.",
     "backToHome": "← Retour à l'accueil",
     "readArticle": "Lire l'article",
     "readExternal": "Lire l'article complet",
@@ -1776,8 +1850,8 @@
     "adrLabelContext": "Contexte & arrière-plan",
     "adrLabelDecision": "Décision finale",
     "adrLabelConsequences": "Arbitrages & conséquences",
-    "endCtaTitle": "Vous voulez obtenir ces résultats sur votre plateforme ?",
-    "endCtaSubtitle": "Décrivez votre paysage technique et vos contraintes — je vous donnerai un avis direct s'il y a un fit technique.",
+    "endCtaTitle": "Vous voulez cette lecture sur une surface paiements ou APIs ?",
+    "endCtaSubtitle": "Lisez une note, puis envoyez corridor + PSP + mode de panne, ou un brief de poste.",
     "endCtaButton": "Envoyer un brief de projet",
     "breadcrumbLabel": "Fil d'Ariane",
     "relatedTitle": "Lectures associées",
@@ -1831,6 +1905,7 @@
   "licensePage": {
     "metaTitle": "Licence",
     "metaDescription": "Licence MIT du site portfolio SAIFCORE et du code open source.",
+    "kicker": "Légal · MIT",
     "title": "Licence",
     "backToHome": "Retour à l'accueil",
     "intro": "Ce site portfolio et son code source sont publiés sous licence MIT. Vous pouvez utiliser, modifier et distribuer le code avec attribution, selon les conditions ci-dessous.",
@@ -1841,7 +1916,8 @@
     "rights": "© {year} {owner}. Contenus et marque réservés.",
     "rightsOwner": "{name} · SAIFCORE",
     "license": "Code source du site (MIT)",
-    "tagline": "Justesse des paiements sur les rails d’Afrique de l’Ouest — de Dakar au remote mondial.",
+    "tagline": "Ingénieur paiements & APIs à Dakar. Rails UEMOA, ledgers, plateformes bancaires. À distance, partout.",
+    "builtIn": "Conçu à Dakar. © {year}",
     "linkedin": "Se connecter sur LinkedIn",
     "github": "Voir GitHub",
     "blog": "Blog SAIFCORE",
@@ -1889,17 +1965,18 @@
     "toDark": "◑ Sombre"
   },
   "systemsPage": {
-    "metaTitle": "Études de cas | Systèmes & Architecture | SAIFCORE",
-    "metaDescription": "Études de cas : produits live, labs ouverts et patterns de production — paiements, corridors PSP et FinTech comme preuve la plus forte, décrits au niveau des patterns si confidentiel.",
+    "metaTitle": "Études de cas | Paiements, PSP, ledger | SAIFCORE",
+    "metaDescription": "Produits live, labs ouverts et patterns de production — paiements, corridors PSP et FinTech comme preuve la plus forte. Le code client confidentiel reste dehors.",
+    "kicker": "Travail · Études de cas",
     "title": "Systèmes livrés et patterns réutilisables.",
     "subtitle": "Paiements, corridors PSP, ledger et backends. Le code client confidentiel reste dehors. Les décisions réutilisables restent.",
     "backToHome": "Retour à l'accueil",
-    "midCtaTitle": "Vous voulez cette profondeur dans votre équipe ?",
-    "midCtaSubtitle": "Lisez une étude de cas, puis envoyez un brief de projet.",
+    "midCtaTitle": "Recrutement, ou brief d’un problème de paiement ?",
+    "midCtaSubtitle": "Lisez une étude de cas, puis envoyez un brief de poste ou corridor + PSP + mode de panne.",
     "midCtaPrimary": "Prendre contact",
     "midCtaSecondary": "Télécharger le CV",
-    "endCtaTitle": "Vous voulez cette profondeur sur votre système ?",
-    "endCtaSubtitle": "Lisez une étude de cas ou un article, puis envoyez un brief de projet.",
+    "endCtaTitle": "Un corridor, un PSP ou un ledger qui doit rester juste ?",
+    "endCtaSubtitle": "Lisez une étude de cas, puis envoyez corridor + PSP + mode de panne.",
     "endCtaButton": "Envoyer un brief de projet",
     "filterLabel": "Filtrer les études de cas",
     "filterAll": "Tout",
@@ -2209,18 +2286,19 @@
     "endCtaButton": "Envoyer un brief de projet"
   },
   "experiencePage": {
-    "metaTitle": "Expérience | Ingénieur backend senior | SAIFCORE",
-    "metaDescription": "Expérience professionnelle sur plateformes enterprise, banque, FinTech et PSP — Synapse, ENG Technologie, et plus. Dakar · remote mondial.",
+    "metaTitle": "Expérience | Ingénieur paiements & APIs | SAIFCORE",
+    "metaDescription": "Synapse pour Bank of Africa Group, produits de paiement ENG Technologie, Mafalia. Wave, Orange Money, Free Money. Dakar · à distance, partout.",
+    "kicker": "Expérience · Rôles",
     "title": "Expérience",
-    "subtitle": "Rôles et livraisons sur plateformes enterprise, banque, FinTech et PSP.",
+    "subtitle": "Synapse pour Bank of Africa Group, puis produits de paiement et SaaS PME. Rôles nommés, rails nommés, vérifiables.",
     "backToHome": "Retour à l'accueil",
     "skillsTitle": "Stack technologique production",
     "skillsSubtitle": "Backend, paiements, PSP, livraison — et une direction IA assumée, pas une liste de buzzwords.",
-    "midCtaTitle": "Prêt pour la prochaine étape ?",
-    "midCtaSubtitle": "Téléchargez le CV, ou envoyez un brief de poste.",
+    "midCtaTitle": "Le CV, ou un brief de poste ?",
+    "midCtaSubtitle": "Ces rôles sont le document. Réponse sous deux jours ouvrés.",
     "midCtaSecondary": "Contact",
-    "endCtaTitle": "Recruter ce profil ?",
-    "endCtaSubtitle": "Ces rôles sont le document. Téléchargez le CV depuis l’en-tête, ou envoyez un brief de poste.",
+    "endCtaTitle": "Recruter un ingénieur paiements & APIs ?",
+    "endCtaSubtitle": "Envoyez rôle + stack + périmètre paiements/APIs. Réponse de fit sous deux jours ouvrés — ou un non clair.",
     "endCtaButton": "Envoyer un brief de poste"
   },
   "skillsMatrix": {
@@ -2314,5 +2392,493 @@
         "items": ["TypeScript", "Angular", "React", "Next.js"]
       }
     ]
+  },
+  "ledgerFlow": {
+    "aria": "Illustration : un prélèvement mobile-money planifié, du payeur à la réconciliation",
+    "kicker": "Flux de transaction · illustratif",
+    "currency": "XOF",
+    "caption": "Chaque étape s’ajoute au grand livre. Rien n’est modifié en place.",
+    "steps": [
+      {
+        "title": "Payeur",
+        "detail": "Autorise un débit mobile-money",
+        "status": "INITIÉ"
+      },
+      {
+        "title": "Échéance",
+        "detail": "Date et montant inscrits au grand livre",
+        "status": "25 000"
+      },
+      {
+        "title": "Rappel",
+        "detail": "SMS la veille de l’échéance",
+        "status": "J−1 · ENVOYÉ"
+      },
+      {
+        "title": "Collecte",
+        "detail": "Portefeuille débité, webhook traité une fois",
+        "status": "COLLECTÉ"
+      },
+      {
+        "title": "Réconciliation",
+        "detail": "Relevé prestataire apparié à l’écriture",
+        "status": "APPARIÉ ✓",
+        "settled": true
+      }
+    ]
+  },
+  "proofStrip": {
+    "aria": "Parcours",
+    "synapseKicker": "Depuis fév. 2025 · Synapse Groupe",
+    "synapseValue": "11+",
+    "synapseBody": "Filiales du Groupe Bank of Africa sur les plateformes bancaires que je construis.",
+    "engKicker": "Auparavant",
+    "engTitle": "FinTech & paiements",
+    "engBody": "chez ENG Technologie.",
+    "mafaliaKicker": "Auparavant",
+    "mafaliaTitle": "SaaS PME",
+    "mafaliaBody": "chez Mafalia.",
+    "domainLabel": "Profondeur métier · Afrique de l’Ouest",
+    "chips": [
+      "BCEAO",
+      "UEMOA",
+      "PI-SPI",
+      "SYSCOHADA",
+      "Wave",
+      "Orange Money",
+      "Free Money",
+      "PayDunya",
+      "XOF"
+    ]
+  },
+  "homeAbout": {
+    "label": "01 — À propos",
+    "portraitAlt": "Portrait de Saïfoulaye Diallo",
+    "caption": "Saïfoulaye Diallo · Dakar",
+    "title": "Je travaille là où l’argent change de mains, et où les systèmes sont rarement d’accord.",
+    "p1": "J’ai appris le métier dans la zone UEMOA, où un paiement unique peut passer par un wallet, un agrégateur, une banque et un tableur avant que quiconque lui fasse confiance. Cette discipline voyage : dès que l’argent traverse des systèmes, je travaille l’écart entre ce qui a été enregistré et ce qui s’est passé.",
+    "p2": "Aujourd’hui je construis des plateformes bancaires pour le Groupe Bank of Africa via Synapse, après les paiements chez ENG Technologie et le SaaS PME chez Mafalia. J’écris sur les rails et les ledgers, et je prends un nombre limité de missions d’architecture et d’intégration.",
+    "quote": "« La plupart des problèmes de paiement dans notre région ne sont pas techniques. Ce sont des problèmes de réconciliation déguisés. »"
+  },
+  "homeExpertise": {
+    "label": "02 — Expertise",
+    "title": "Le bancaire est le noyau. La méthode voyage.",
+    "viewAll": "L’expertise en détail →",
+    "items": [
+      {
+        "code": "E.01",
+        "title": "Paiements & mobile money",
+        "body": "Prestataires, wallets et agrégateurs câblés pour qu’aucun paiement ne soit perdu ni compté deux fois.",
+        "points": [
+          "Prestataires, wallets & agrégateurs",
+          "Webhooks & idempotence",
+          "Réconciliation automatisée"
+        ]
+      },
+      {
+        "code": "E.02",
+        "title": "Core banking & plateformes financières",
+        "body": "Plateformes multi-filiales où chaque solde peut s’expliquer.",
+        "points": [
+          "Architecture multi-entités",
+          "Ledgers & règles de posting",
+          "Contraintes réglementaires (BCEAO, UEMOA et au-delà)"
+        ]
+      },
+      {
+        "code": "E.03",
+        "title": "Systèmes distribués & cloud",
+        "body": "Des services qui se dégradent proprement au lieu d’échouer en silence.",
+        "points": [
+          "Conception event-driven",
+          "Retries, timeouts & résilience",
+          "Observabilité"
+        ]
+      },
+      {
+        "code": "E.04",
+        "title": "Plateformes PME & commerce",
+        "body": "Les outils du quotidien d’une petite entreprise : vendre, facturer, réapprovisionner.",
+        "points": [
+          "Point de vente",
+          "Facturation & comptabilité SYSCOHADA",
+          "Stock & SaaS multi-tenant"
+        ]
+      },
+      {
+        "code": "E.05",
+        "title": "Secteur public & systèmes de données",
+        "body": "Registres et cartes pour des données qui doivent rester justes pendant des années.",
+        "points": [
+          "Registres nationaux & identifiants",
+          "SIG avec PostGIS",
+          "Qualité des données & migration"
+        ]
+      },
+      {
+        "code": "E.06",
+        "title": "Audit d’architecture & leadership technique",
+        "body": "Une lecture claire de votre système, et un plan que l’équipe peut porter.",
+        "points": [
+          "Revues d’architecture",
+          "Décisions (ADR)",
+          "Mentorat d’équipe"
+        ]
+      }
+    ]
+  },
+  "selectedWork": {
+    "label": "03 — Réalisations",
+    "title": "Décisions, compromis, et ce que je ferais autrement.",
+    "filterAria": "Filtrer par secteur",
+    "filterAll": "Tous",
+    "filter": {
+      "fintech": "Fintech",
+      "markets": "Marchés",
+      "commerce": "Commerce",
+      "public": "Secteur public",
+      "learning": "Apprentissage"
+    },
+    "emptyFilter": "Rien dans cette catégorie pour le moment.",
+    "labels": {
+      "client": "Mission client",
+      "product": "Produit",
+      "case": "Étude de cas",
+      "concept": "Concept",
+      "lab": "Labo"
+    },
+    "sectors": {
+      "fintech": "Fintech",
+      "markets": "Marchés",
+      "commerce": "Commerce · PME",
+      "public": "Secteur public",
+      "learning": "Apprentissage"
+    }
+  },
+  "howIWork": {
+    "label": "04 — Comment je travaille",
+    "title": "Quatre règles non négociables.",
+    "engagementLabel": "Comment se déroule une mission",
+    "engagementCta": "Comment se déroule une mission",
+    "step": "ÉTAPE {n}",
+    "rules": [
+      {
+        "title": "L’argent est un entier.",
+        "body": "Les montants vivent en unités entières de la plus petite dénomination. En XOF, c’est le franc. Pas de flottants, pas de surprises d’arrondi en fin de mois."
+      },
+      {
+        "title": "Chaque requête est idempotente.",
+        "body": "Les réseaux tombent, l’utilisateur tape deux fois, l’agrégateur rejoue le webhook. Chaque opération porte une clé : la répéter ne change rien."
+      },
+      {
+        "title": "La réconciliation est une fonction, pas un rapport.",
+        "body": "Si le système ne peut pas dire quel paiement correspond à quelle écriture, il n’est pas fini. L’appariement entre dans le premier schéma, pas le dernier sprint."
+      },
+      {
+        "title": "Livrer d’abord la version ennuyeuse.",
+        "body": "Outils éprouvés, frontières simples, un chemin qui marche de bout en bout. L’astuce vient plus tard, si les chiffres le demandent."
+      }
+    ],
+    "steps": [
+      {
+        "title": "Appel de découverte",
+        "body": "Un court appel pour comprendre le système, la contrainte et ce que « terminé » signifie."
+      },
+      {
+        "title": "Diagnostic",
+        "body": "Je lis le code, les flux et les incidents. Vous recevez une évaluation écrite."
+      },
+      {
+        "title": "Construction / conseil",
+        "body": "On corrige, on construit ou on intègre, avec votre équipe ou en mission cadrée."
+      },
+      {
+        "title": "Transfert",
+        "body": "Documentation, ADR, et une équipe qui possède ce qui a été construit."
+      }
+    ]
+  },
+  "homeJournal": {
+    "label": "05 — Écrits",
+    "title": "Ce que j’écris sur les rails.",
+    "readAll": "Tous les écrits",
+    "empty": "Rien de nouveau ici pour l’instant. L’index des écrits est à jour sur le blog.",
+    "source": "Depuis blog.saifcore.tech"
+  },
+  "homeServices": {
+    "label": "06 — Travailler ensemble",
+    "title": "Trois façons de collaborer.",
+    "company": "Pour les missions au nom d’une société :",
+    "companyCta": "Manarix Solutions →",
+    "allServices": "Tous les services en détail",
+    "items": [
+      {
+        "code": "S.01 · Périmètre fixe",
+        "title": "Audit architecture & paiements",
+        "body": "Une lecture écrite, rapide, de votre architecture et de vos flux de paiement, risques classés et plan de correction.",
+        "price": "Tarif sur demande"
+      },
+      {
+        "code": "S.02 · Mission",
+        "title": "Mission de construction / intégration",
+        "body": "Paiements, ledger ou backend, cadrés ensemble et livrés en production.",
+        "price": "Tarif sur demande"
+      },
+      {
+        "code": "S.03 · Continu",
+        "title": "Conseil senior à temps partiel",
+        "body": "Un senior nommé sur les paiements, les APIs et la fiabilité — à temps partiel, jusqu’à la mise en production.",
+        "price": "Tarif sur demande"
+      }
+    ]
+  },
+  "servicesPage": {
+    "metaTitle": "Services | Paiements, APIs, architecture | SAIFCORE",
+    "metaDescription": "Audits, constructions cadrées et conseil à temps partiel pour systèmes de paiement et d’APIs. Depuis Dakar, sur les rails UEMOA.",
+    "kicker": "Services · Travailler ensemble",
+    "title": "Du travail paiements et APIs, cadré par écrit.",
+    "subtitle": "Audits, constructions et conseil à temps partiel pour les équipes qui ne peuvent pas traiter l’argent comme un ticket annexe. Depuis Dakar (UTC+0), à distance.",
+    "cta": "Démarrer une conversation →",
+    "forLabel": "Pour",
+    "audiences": [
+      "Fintechs",
+      "Banques",
+      "Microfinance (SFD)",
+      "PME",
+      "Institutions"
+    ],
+    "engagementsLabel": "01 — Missions",
+    "engagementsTitle": "Trois formes de travail. Tarif sur demande.",
+    "whatYouGet": "Ce que vous obtenez",
+    "bestWhen": "Idéal quand",
+    "duration": "Durée",
+    "rhythm": "Rythme",
+    "pricing": "Tarif",
+    "pricingValue": "Sur demande",
+    "howLabel": "02 — Déroulement",
+    "howTitle": "Quatre étapes, par écrit à chacune.",
+    "step": "ÉTAPE {n}",
+    "companyKicker": "Missions au nom d’une société",
+    "companyBody": "Besoin d’un contrat société, ou d’un périmètre plus large ? Ça passe par Manarix Solutions.",
+    "companyCta": "Manarix Solutions →",
+    "closeTitle": "Un système qui doit dire vrai sur l’argent ?",
+    "closeNote": "Réponse sous 48 h en général.",
+    "items": [
+      {
+        "code": "S.01",
+        "title": "Audit architecture & paiements",
+        "body": "Périmètre fixe, rapide. Une lecture écrite de votre architecture et de vos flux, risques classés et plan de correction.",
+        "deliverables": [
+          "Revue des flux de paiement, du ledger et du modèle de données",
+          "Écarts de réconciliation et d’idempotence, trouvés et classés",
+          "Rapport écrit avec ADR et plan de correction",
+          "Restitution avec votre équipe"
+        ],
+        "bestWhen": "Avant un lancement, après un incident, ou avant de choisir un prestataire.",
+        "timingLabel": "duration",
+        "timing": "Forfait selon le périmètre"
+      },
+      {
+        "code": "S.02",
+        "title": "Mission de construction / intégration",
+        "body": "Une mission cadrée pour livrer paiements, ledger ou backend en production, avec votre équipe ou pour elle.",
+        "deliverables": [
+          "Intégrations prestataires, mobile-money et agrégateurs",
+          "Ledger, règles de posting et réconciliation",
+          "Services backend et pipelines d’événements",
+          "Tests, runbooks et documentation de transfert"
+        ],
+        "bestWhen": "Vous savez quoi construire et il doit tenir en production.",
+        "timingLabel": "duration",
+        "timing": "Jalons convenus d’avance"
+      },
+      {
+        "code": "S.03",
+        "title": "Conseil senior à temps partiel",
+        "body": "Un senior nommé sur les paiements, les APIs et la fiabilité — à temps partiel, jusqu’à la mise en production.",
+        "deliverables": [
+          "Revues d’architecture et ADR",
+          "Aide au recrutement des ingénieurs backend",
+          "Mentorat de vos ingénieurs",
+          "Un second avis avant les gros paris"
+        ],
+        "bestWhen": "Votre équipe livre, mais personne ne porte l’architecture.",
+        "timingLabel": "rhythm",
+        "timing": "Mensuel, renouvelable"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Appel de découverte",
+        "body": "On parle du système, de la contrainte et de « terminé ». Vous repartez avec une forme de mission recommandée."
+      },
+      {
+        "title": "Diagnostic",
+        "body": "Je lis le code, les flux et les incidents, puis j’envoie une évaluation écrite et une proposition cadrée."
+      },
+      {
+        "title": "Construction / conseil",
+        "body": "Travail par jalons, décisions consignées, avancement vérifiable."
+      },
+      {
+        "title": "Transfert",
+        "body": "Documentation, runbooks et ADR, pour que votre équipe possède ce qui a été construit."
+      }
+    ]
+  },
+  "caseStudyXaalis": {
+    "metaTitle": "Xaalis | Finance personnelle en partie double · UEMOA | SAIFCORE",
+    "metaDescription": "Finance personnelle pour la zone UEMOA, sur un grand livre en partie double, append-only, en XOF — SMS, notifications et relevés là où l’open banking n’existe pas.",
+    "backToWork": "Réalisations",
+    "eyebrow": "Fintech · Finance personnelle · UEMOA",
+    "kind": "Labo",
+    "title": "Xaalis",
+    "subtitle": "Finance personnelle pour la zone UEMOA, sur un grand livre en partie double, append-only, en XOF.",
+    "roleLabel": "Rôle",
+    "role": "Architecture & backend",
+    "periodLabel": "Période",
+    "period": "En développement",
+    "statusLabel": "Statut",
+    "status": "Lab · en développement",
+    "currencyLabel": "Devise",
+    "currency": "XOF · francs entiers",
+    "tocLabel": "Sur cette page",
+    "toc": {
+      "context": "Contexte",
+      "constraint": "La contrainte",
+      "decisions": "Décisions clés",
+      "architecture": "Architecture",
+      "outcome": "Résultat",
+      "stack": "Stack",
+      "differently": "Ce que je ferais autrement"
+    },
+    "contextLabel": "01 — Contexte",
+    "contextP1": "À Dakar, l’argent d’un foyer est rarement au même endroit. Une part dans Wave, une part dans Orange Money ou Free Money, une part en banque, une part en cash. Chacun détient un fragment, et aucun ne parle aux autres.",
+    "contextP2": "Xaalis donne à cet argent un seul livre de comptes fiable : chaque franc qui entre, chaque franc qui sort, en XOF, et des budgets qui tiennent en fin de mois.",
+    "constraintLabel": "02 — La contrainte",
+    "constraintTitle": "Il n’y a pas d’open banking auquel se brancher.",
+    "constraintBody": "Dans la zone UEMOA, il n’existe pas d’API standard pour lire soldes et transactions. Les données viennent de ce que le téléphone reçoit déjà.",
+    "sources": [
+      {
+        "code": "SMS",
+        "body": "Messages de confirmation opérateur, parsés en transactions."
+      },
+      {
+        "code": "NTF",
+        "body": "Notifications Android des apps wallet, captées sur l’appareil."
+      },
+      {
+        "code": "STM",
+        "body": "Relevés bancaires, importés par l’utilisateur."
+      }
+    ],
+    "constraintClose": "Trois sources, trois formats, et le même paiement peut arriver plus d’une fois. Le grand livre doit rester juste quand même.",
+    "decisionsLabel": "03 — Décisions & compromis",
+    "decisionsTitle": "Quatre décisions, écrites comme des ADR.",
+    "accepted": "ACCEPTÉ",
+    "decisionWord": "Décision",
+    "whyWord": "Pourquoi",
+    "tradeoffWord": "Compromis",
+    "decisions": [
+      {
+        "title": "D1 · Grand livre en partie double, append-only",
+        "decision": "Chaque mouvement est une écriture équilibrée sur deux comptes ou plus. Les écritures ne sont jamais modifiées ni supprimées.",
+        "why": "Tout solde s’explique ligne à ligne, et un mauvais import se reverse sans perdre l’historique.",
+        "tradeoff": "Les corrections deviennent des contre-passations : le journal ne fait que grandir. Les soldes sont des projections à maintenir."
+      },
+      {
+        "title": "D2 · Montants XOF en entiers seulement",
+        "decision": "Les montants sont stockés en francs entiers. Aucun flottant sur le chemin de l’argent.",
+        "why": "Le XOF n’a pas d’unité mineure en pratique. Les entiers rendent chaque somme exacte et chaque comparaison sûre.",
+        "tradeoff": "Une seconde devise avec des centimes exige un exposant par devise. C’est pourquoi D4 existe."
+      },
+      {
+        "title": "D3 · Les poches sont des comptes virtuels",
+        "decision": "Les enveloppes (« poches ») sont des comptes du même grand livre. Déplacer de l’argent entre poches est une écriture.",
+        "why": "Les budgets obéissent aux mêmes règles que l’argent : ils s’additionnent toujours à ce que vous tenez vraiment.",
+        "tradeoff": "Plus de comptes et plus d’écritures par utilisateur, pour un modèle qui ne dérive jamais."
+      },
+      {
+        "title": "D4 · Façonner le schéma v1 pour la v2",
+        "decision": "Les colonnes devise et foyer existent déjà en v1, même si v1 est mono-devise et mono-utilisateur.",
+        "why": "Les ajouter plus tard, c’est migrer un journal append-only. Les ajouter maintenant, c’est deux colonnes.",
+        "tradeoff": "Un peu de schéma que v1 n’utilise pas encore, et qu’il faut tenir honnête par des tests."
+      }
+    ],
+    "architectureLabel": "04 — Architecture",
+    "architectureTitle": "Des entrées non fiables, des écritures équilibrées.",
+    "archCaption": "Seul POST écrit. Tout à sa droite est une projection reconstructible depuis le journal.",
+    "stages": [
+      {
+        "code": "IN",
+        "body": "SMS · notifications · relevés"
+      },
+      {
+        "code": "PARSE",
+        "body": "Normaliser en écritures candidates"
+      },
+      {
+        "code": "MATCH",
+        "body": "Écarter les doublons entre sources"
+      },
+      {
+        "code": "POST",
+        "body": "Journal append-only"
+      },
+      {
+        "code": "READ",
+        "body": "Soldes, poches, rapports"
+      }
+    ],
+    "tableIntro": "À quoi ressemble un paiement posté. Un achat mobile-money, puis un transfert de poche :",
+    "tableNote": "Écritures illustratives, montants en XOF. Pas de données utilisateur.",
+    "colEntry": "ÉCRITURE",
+    "colAccount": "COMPTE",
+    "colDebit": "DÉBIT",
+    "colCredit": "CRÉDIT",
+    "balanced": "ÉQUILIBRÉ ✓",
+    "rows": [
+      {
+        "entry": "E-01",
+        "account": "Charges : Courses",
+        "debit": "15 000",
+        "credit": ""
+      },
+      {
+        "entry": "E-01",
+        "account": "Actifs : Wallet Wave",
+        "debit": "",
+        "credit": "15 000"
+      },
+      {
+        "entry": "E-02",
+        "account": "Poche : Alimentation",
+        "debit": "50 000",
+        "credit": ""
+      },
+      {
+        "entry": "E-02",
+        "account": "Poche : Non alloué",
+        "debit": "",
+        "credit": "50 000"
+      }
+    ],
+    "totals": {
+      "debit": "65 000",
+      "credit": "65 000"
+    },
+    "outcomeLabel": "05 — Résultat",
+    "outcomeNote": "En développement. Pas de fiche store publique — rien d’inventé ici.",
+    "ledgerLink": "Moteur ledger open source →",
+    "stackLabel": "06 — Stack",
+    "stacks": [
+      "Journal en partie double",
+      "XOF entier",
+      "Ingest SMS / notifications",
+      "Appariement anti-doublon",
+      "Comptes poches"
+    ],
+    "differentlyLabel": "07 — Ce que je ferais autrement",
+    "differently": "Rendre les parseurs d’ingest plus stricts plus tôt. Traiter le SMS et la notification en double comme le cas normal, pas l’exception. Écrire les tests d’appariement avant que le premier importateur ait l’air malin."
   }
 }

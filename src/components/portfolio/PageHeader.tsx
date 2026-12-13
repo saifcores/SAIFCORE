@@ -4,12 +4,12 @@ import {
   RecruiterActionBar,
   type ActionBarVariant,
 } from "./RecruiterActionBar";
-import { Reveal } from "./Reveal";
 
 type Props = {
   title: string;
   subtitle: string;
   backLabel: string;
+  kicker?: string;
   showFacts?: boolean;
   actionVariant?: ActionBarVariant | "none";
 };
@@ -18,36 +18,41 @@ export async function PageHeader({
   title,
   subtitle,
   backLabel,
+  kicker,
   showFacts = false,
   actionVariant = "balanced",
 }: Props) {
   return (
-    <section className="border-b border-[var(--border-subtle)] py-10 sm:py-12 md:py-16">
-      <div className="page-container">
-        <Reveal>
-          <Link
-            href="/"
-            className="link-more min-h-11"
-          >
-            ← {backLabel}
-          </Link>
-          <h1 className="mt-5 max-w-[20ch] font-display text-pretty text-[clamp(1.85rem,4.2vw,3.25rem)] font-semibold leading-[1.08] tracking-tight text-[var(--text-primary)] sm:mt-6">
-            {title}
-          </h1>
-          <p className="mt-3 max-w-2xl text-pretty text-base leading-relaxed text-[var(--text-secondary)] sm:text-lg">
-            {subtitle}
+    <header className="relative overflow-hidden">
+      <div
+        aria-hidden
+        className="pointer-events-none absolute -right-[15%] -top-[40%] h-[160%] w-[60%] bg-[radial-gradient(closest-side,var(--glow-primary),transparent)]"
+      />
+      <div className="page-container relative flex flex-col gap-7 py-[clamp(48px,7vw,96px)] pb-[clamp(56px,7vw,88px)]">
+        <Link
+          href="/"
+          className="inline-flex min-h-11 self-start items-center font-mono text-[13px]"
+        >
+          ← {backLabel}
+        </Link>
+        {kicker ? (
+          <p className="m-0 font-mono text-xs uppercase tracking-[0.12em] text-[var(--text-muted)]">
+            {kicker}
           </p>
+        ) : null}
+        <h1 className="m-0 max-w-[20ch] text-balance font-display text-[clamp(42px,5.6vw,76px)] font-normal leading-[1.03] tracking-[-0.025em]">
+          {title}
+        </h1>
+        <p className="m-0 max-w-[52ch] text-[clamp(17px,1.5vw,20px)] leading-snug text-[var(--text-muted)]">
+          {subtitle}
+        </p>
 
-          {showFacts ? <ProfileFactChips className="mt-5 sm:mt-6" /> : null}
+        {showFacts ? <ProfileFactChips /> : null}
 
-          {actionVariant === "none" ? null : (
-            <RecruiterActionBar
-              className="mt-6 sm:mt-8"
-              variant={actionVariant}
-            />
-          )}
-        </Reveal>
+        {actionVariant === "none" ? null : (
+          <RecruiterActionBar variant={actionVariant} />
+        )}
       </div>
-    </section>
+    </header>
   );
 }

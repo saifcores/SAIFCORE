@@ -4,17 +4,17 @@ import {
   setRequestLocale,
 } from "next-intl/server";
 import type { Locale } from "next-intl";
-import { AudiencePaths } from "@/components/portfolio/AudiencePaths";
-import { ExperienceTeaser } from "@/components/portfolio/ExperienceTeaser";
-import { ExpertiseTeaser } from "@/components/portfolio/ExpertiseTeaser";
-import { FeaturedProjectsTeaser } from "@/components/portfolio/FeaturedProjectsTeaser";
 import { Footer } from "@/components/portfolio/Footer";
 import { Hero } from "@/components/portfolio/Hero";
+import { HomeAbout } from "@/components/portfolio/HomeAbout";
 import { HomeContact } from "@/components/portfolio/HomeContact";
-import { HomeLabWriting } from "@/components/portfolio/HomeLabWriting";
+import { HomeExpertiseGrid } from "@/components/portfolio/HomeExpertiseGrid";
+import { HomeJournal } from "@/components/portfolio/HomeJournal";
+import { HomeServices } from "@/components/portfolio/HomeServices";
+import { HowIWork } from "@/components/portfolio/HowIWork";
 import { Navbar } from "@/components/portfolio/Navbar";
-import { OffersHome } from "@/components/portfolio/OffersHome";
-import { Principles } from "@/components/portfolio/Principles";
+import { ProofStrip } from "@/components/portfolio/ProofStrip";
+import { SelectedWork } from "@/components/portfolio/SelectedWork";
 import { fetchRecentArticles } from "@/blog/recent-articles";
 import {
   buildArticleItemListJsonLd,
@@ -184,19 +184,13 @@ export default async function Home({ params }: Props) {
         tabIndex={-1}
       >
         <Hero />
-        <ExpertiseTeaser />
-        <AudiencePaths
-          recruiter={<ExperienceTeaser />}
-          depth={
-            <>
-              <FeaturedProjectsTeaser />
-              <Principles />
-              <HomeLabWriting />
-            </>
-          }
-          client={null}
-        />
-        <OffersHome />
+        <ProofStrip />
+        <HomeAbout />
+        <HomeExpertiseGrid />
+        <SelectedWork items={[...messages.featuredProjects.items]} />
+        <HowIWork />
+        <HomeJournal />
+        <HomeServices />
         <HomeContact />
       </main>
       <Footer />

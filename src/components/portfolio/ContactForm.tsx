@@ -166,24 +166,24 @@ export function ContactForm({
     >
       {isSuccess ? (
         <div
-          className="surface-panel rounded-[16px] p-5 text-left sm:p-8"
+          className="border-t border-[var(--text-primary)] pt-7 text-left"
           role="status"
           aria-live="polite"
         >
-          <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[var(--accent-strong)]">
+          <p className="m-0 font-mono text-xs uppercase tracking-[0.12em] text-[var(--signal-ink)]">
             SAIFCORE
           </p>
-          <h3 className="mt-3 text-pretty text-lg font-semibold tracking-tight text-[var(--text-primary)] sm:text-xl">
+          <h3 className="mt-3 m-0 text-pretty font-display text-[clamp(24px,2.6vw,32px)] font-normal tracking-[-0.015em]">
             {formSuccess}
           </h3>
-          <p className="mt-3 text-pretty text-sm leading-relaxed text-[var(--text-secondary)]">
+          <p className="mt-3 m-0 text-pretty text-[15px] leading-relaxed text-[var(--text-muted)]">
             {formSuccessHint}
           </p>
-          <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
+          <div className="mt-6">
             <button
               type="button"
               onClick={resetForm}
-              className="btn-outline inline-flex min-h-12 items-center justify-center px-6 text-sm"
+              className="btn-outline inline-flex h-[52px] items-center justify-center px-[22px] text-base"
             >
               {formSendAnother}
             </button>
@@ -193,7 +193,7 @@ export function ContactForm({
         <form
           id={formDomId}
           onSubmit={handleSubmit}
-          className="surface-panel rounded-[16px] p-5 text-left sm:p-8"
+          className="p-0 text-left"
           aria-label={formSubmit}
           aria-busy={isSending}
         >
@@ -297,7 +297,11 @@ export function ContactForm({
                   return (
                     <label
                       key={value}
-                      className={`chip cursor-pointer ${selected ? "chip-active" : ""} ${
+                      className={`inline-flex h-11 cursor-pointer items-center rounded-full px-3.5 font-mono text-xs tracking-[0.04em] ${
+                        selected
+                          ? "border border-[var(--text-primary)] bg-[var(--text-primary)] text-[var(--bg-base)]"
+                          : "border border-[var(--border-strong)] bg-transparent text-[var(--text-primary)]"
+                      } ${
                         !formEnabled || isSending
                           ? "pointer-events-none opacity-60"
                           : ""
@@ -352,7 +356,7 @@ export function ContactForm({
               type="submit"
               disabled={!formEnabled || isSending}
               aria-describedby={noteId}
-              className="btn-primary inline-flex min-h-12 w-full items-center justify-center px-6 text-sm sm:w-auto sm:px-8"
+              className="btn-primary inline-flex h-[52px] w-full items-center justify-center px-[22px] text-base sm:w-auto"
             >
               {isSending ? formSending : formSubmit}
             </button>
@@ -361,7 +365,9 @@ export function ContactForm({
               role={status === "error" ? "alert" : undefined}
               aria-live={status === "error" ? "assertive" : "polite"}
               className={`mt-3 text-pretty text-xs leading-relaxed ${
-                status === "error" ? "text-red-400" : "text-[var(--text-muted)]"
+                status === "error"
+                  ? "text-[var(--accent-ink)]"
+                  : "text-[var(--text-muted)]"
               }`}
             >
               {statusMessage}
@@ -372,11 +378,11 @@ export function ContactForm({
 
       {showAside && (linkedinUrl || githubUrl || directMail) ? (
         <aside>
-          <div className="surface-panel rounded-[16px] p-5 sm:p-6">
-            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[var(--text-muted)]">
+          <div className="border-t border-[var(--text-primary)] pt-6">
+            <p className="m-0 font-mono text-[11px] uppercase tracking-[0.1em] text-[var(--text-muted)]">
               {socialTitle}
             </p>
-            <ul className="mt-4 space-y-1">
+            <ul className="mt-4 m-0 list-none space-y-0 p-0">
               {linkedinUrl ? (
                 <li>
                   <a

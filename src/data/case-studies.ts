@@ -15,13 +15,19 @@ export const DOUBLE_ENTRY_LEDGER_CASE_STUDY_ID = "double-entry-ledger-platform";
 export const DOUBLE_ENTRY_LEDGER_CASE_STUDY_PATH =
   "/systems/double-entry-ledger-platform" as const satisfies SitePath;
 
+export const XAALIS_CASE_STUDY_ID = "xaalis";
+export const XAALIS_CASE_STUDY_PATH =
+  "/systems/xaalis" as const satisfies SitePath;
+
 const dedicatedCaseStudyPaths: Record<string, SitePath> = {
   [ECOM_360_CASE_STUDY_ID]: ECOM_360_CASE_STUDY_PATH,
   [PAYMENT_DISASTER_LAB_CASE_STUDY_ID]: PAYMENT_DISASTER_LAB_CASE_STUDY_PATH,
   [DOUBLE_ENTRY_LEDGER_CASE_STUDY_ID]: DOUBLE_ENTRY_LEDGER_CASE_STUDY_PATH,
+  [XAALIS_CASE_STUDY_ID]: XAALIS_CASE_STUDY_PATH,
 };
 
 const DEDICATED_CASE_STUDY_ORDER = [
+  XAALIS_CASE_STUDY_ID,
   ECOM_360_CASE_STUDY_ID,
   PAYMENT_DISASTER_LAB_CASE_STUDY_ID,
   DOUBLE_ENTRY_LEDGER_CASE_STUDY_ID,
@@ -178,6 +184,7 @@ const HOME_TEASER_IDS = [
   "unified-api-gateway",
   ECOM_360_CASE_STUDY_ID,
   PAYMENT_DISASTER_LAB_CASE_STUDY_ID,
+  XAALIS_CASE_STUDY_ID,
 ] as const;
 
 export function sortProjectsForHomeTeaser(

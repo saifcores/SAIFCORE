@@ -44,25 +44,28 @@ export async function ProfileExploreLinks({
     <nav aria-label={t("label")} className={className}>
       <Reveal delay={compact ? 0 : 80}>
         {!compact ? (
-          <p className="mb-3 text-xs font-medium uppercase tracking-[0.18em] text-[var(--text-muted)]">
+          <p className="mb-3 m-0 font-mono text-[11px] uppercase tracking-[0.1em] text-[var(--text-muted)]">
             {t("title")}
           </p>
         ) : null}
         <ul
           className={
             compact
-              ? "flex flex-wrap gap-2"
-              : "grid gap-2 sm:grid-cols-2 lg:grid-cols-3"
+              ? "m-0 flex list-none flex-wrap gap-x-5 gap-y-1 p-0"
+              : "m-0 grid list-none gap-0 border-t border-[var(--text-primary)] p-0 sm:grid-cols-2 lg:grid-cols-3"
           }
         >
           {links.map((link) => (
-            <li key={link.href}>
+            <li
+              key={link.href}
+              className={compact ? undefined : "border-b border-[var(--border-subtle)]"}
+            >
               <Link
                 href={link.href}
                 className={
                   compact
-                    ? "inline-flex min-h-10 items-center rounded-full border border-[var(--border-subtle)] bg-[var(--bg-elevated)]/40 px-3.5 text-xs font-medium text-[var(--text-secondary)] transition hover:border-[var(--border-hover)] hover:text-[var(--text-primary)] sm:text-sm"
-                    : "flex min-h-11 items-center justify-between rounded-[12px] border border-[var(--border-subtle)] bg-[var(--bg-elevated)]/25 px-4 py-3 text-sm font-medium text-[var(--text-secondary)] transition hover:border-[var(--border-hover)] hover:bg-[var(--bg-elevated)]/40 hover:text-[var(--text-primary)]"
+                    ? "inline-flex min-h-11 items-center font-mono text-[13px] text-[var(--text-muted)] hover:text-[var(--accent-ink)]"
+                    : "flex min-h-11 items-center justify-between px-0 py-3 text-[15px] font-medium text-[var(--text-primary)] hover:text-[var(--accent-ink)]"
                 }
               >
                 {link.label}

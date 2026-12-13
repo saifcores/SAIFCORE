@@ -9,53 +9,52 @@ export async function HowIThink() {
   return (
     <section
       id="how-i-think"
-      className="border-b border-[var(--border-subtle)] py-14 sm:py-16 lg:py-20"
+      className="border-t border-[var(--border-subtle)]"
     >
-      <div className="page-container">
+      <div className="page-container section-y">
         <Reveal>
-          <p className="site-kicker mb-3">{t("title")}</p>
-          <h2 className="section-heading max-w-2xl">{t("subtitle")}</h2>
+          <p className="section-label">{t("title")}</p>
+          <h2 className="mt-6 max-w-[22ch] text-balance font-display text-[clamp(32px,3.8vw,50px)] font-normal leading-[1.08] tracking-[-0.02em]">
+            {t("subtitle")}
+          </h2>
         </Reveal>
 
-        <div className="mt-8 grid gap-4 md:mt-10 md:grid-cols-2 md:gap-6">
+        <div className="mt-12 grid gap-12 md:grid-cols-2 md:gap-16">
           <Reveal>
-            <ol className="space-y-4 rounded-[16px] border border-[var(--border-subtle)] bg-[var(--bg-elevated)]/20 p-5 sm:p-6">
-              {steps.map((step, i) => {
-                const stepId = String(i + 1).padStart(2, "0");
-                return (
-                  <li key={stepId} className="flex gap-3">
-                    <span className="font-display flex h-7 w-7 shrink-0 items-center justify-center text-[11px] font-medium text-[var(--text-muted)]">
-                      {stepId}
-                    </span>
-                    <div className="min-w-0">
-                      <h3 className="text-sm font-semibold text-[var(--text-primary)]">
-                        {step.title}
-                      </h3>
-                      <p className="mt-1 text-sm leading-relaxed text-[var(--text-secondary)]">
-                        {step.body}
-                      </p>
-                    </div>
-                  </li>
-                );
-              })}
+            <ol className="m-0 grid list-none gap-8 p-0">
+              {steps.map((step, i) => (
+                <li
+                  key={step.title}
+                  className="flex flex-col gap-2 border-t border-[var(--text-primary)] pt-5"
+                >
+                  <span className="num text-[13px] text-[var(--accent-ink)]">
+                    {String(i + 1).padStart(2, "0")}
+                  </span>
+                  <h3 className="m-0 font-display text-[22px] font-normal leading-snug">
+                    {step.title}
+                  </h3>
+                  <p className="m-0 text-[15px] leading-relaxed text-[var(--text-muted)]">
+                    {step.body}
+                  </p>
+                </li>
+              ))}
             </ol>
           </Reveal>
 
           <Reveal delay={80}>
-            <div className="rounded-[16px] border border-[var(--border-subtle)] bg-[var(--bg-elevated)]/20 p-5 sm:p-6">
-              <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[var(--text-muted)]">
+            <div className="border-t border-[var(--text-primary)] pt-5">
+              <p className="m-0 font-mono text-[11px] uppercase tracking-[0.1em] text-[var(--text-muted)]">
                 {t("operatingModel")}
               </p>
-              <p className="mt-3 text-sm font-medium leading-relaxed text-[var(--text-primary)]">
+              <p className="mt-4 m-0 font-display text-[clamp(22px,2.2vw,28px)] font-light italic leading-snug tracking-[-0.01em]">
                 {t("operatingBody")}
               </p>
-              <ul className="mt-5 space-y-2.5 text-sm text-[var(--text-secondary)]">
-                {bullets.map((line, bi) => (
-                  <li key={bi} className="flex gap-2.5">
-                    <span
-                      className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--accent-strong)]"
-                      aria-hidden
-                    />
+              <ul className="mt-6 m-0 list-none border-t border-[var(--border-subtle)] p-0">
+                {bullets.map((line) => (
+                  <li
+                    key={line}
+                    className="border-b border-[var(--border-subtle)] py-3 text-[15px] leading-relaxed"
+                  >
                     {line}
                   </li>
                 ))}

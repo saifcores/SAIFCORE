@@ -10,33 +10,29 @@ export async function SkillsMatrix() {
     <section
       id="stack"
       aria-labelledby="skills-heading"
-      className="scroll-mt-24 border-t border-[var(--border-subtle)] py-14 sm:py-16 lg:py-20 xl:scroll-mt-28"
+      className="scroll-mt-24 border-t border-[var(--border-subtle)] xl:scroll-mt-28"
     >
-      <div className="page-container">
+      <div className="page-container section-y">
         <Reveal>
-          <p className="site-kicker mb-3">{t("skillsTitle")}</p>
-          <h2 id="skills-heading" className="section-heading max-w-2xl">
+          <p className="section-label">{t("skillsTitle")}</p>
+          <h2
+            id="skills-heading"
+            className="mt-6 max-w-[22ch] text-balance font-display text-[clamp(32px,3.8vw,50px)] font-normal leading-[1.08] tracking-[-0.02em]"
+          >
             {t("skillsSubtitle")}
           </h2>
         </Reveal>
 
-        <div className="mt-8 grid gap-4 sm:mt-10 sm:grid-cols-2 lg:grid-cols-4 lg:gap-5">
+        <div className="mt-12 grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
           {groups.map((group, gi) => (
             <Reveal key={group.label} delay={gi * 40}>
-              <div className="h-full rounded-[16px] border border-[var(--border-subtle)] bg-[var(--bg-elevated)]/25 p-5">
-                <p className="mb-4 text-[11px] font-semibold uppercase tracking-[0.18em] text-[var(--text-muted)]">
+              <div className="border-t border-[var(--text-primary)] pt-5">
+                <p className="m-0 font-mono text-[11px] uppercase tracking-[0.1em] text-[var(--text-muted)]">
                   {group.label}
                 </p>
-                <div className="flex flex-wrap gap-2">
-                  {group.items.map((skill, si) => (
-                    <span
-                      key={`${group.label}-${skill}-${si}`}
-                      className="rounded-full border border-[var(--border-subtle)] bg-[var(--bg-base)]/50 px-3 py-1 text-xs font-medium text-[var(--text-secondary)] transition hover:border-[var(--border-hover)] hover:text-[var(--text-primary)]"
-                    >
-                      {skill}
-                    </span>
-                  ))}
-                </div>
+                <p className="mt-4 m-0 font-mono text-[13px] leading-relaxed">
+                  {group.items.join(" · ")}
+                </p>
               </div>
             </Reveal>
           ))}

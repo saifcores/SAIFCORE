@@ -7,159 +7,124 @@ import {
   getLinkedinUrl,
   getProfileDisplayName,
 } from "@/site";
-import {
-  getResumeUrl,
-  getResumeDownloadFilename,
-  isLocalResume,
-} from "@/server/resume";
 
 export async function Footer() {
   const t = await getTranslations("footer");
+  const tNav = await getTranslations("nav");
   const tCommon = await getTranslations("common");
   const locale = await getLocale();
   const loc = locale === "fr" ? "fr" : "en";
   const year = new Date().getFullYear();
-  const resumeUrl = getResumeUrl(locale);
-  const resumeDownload = getResumeDownloadFilename(locale);
   const profileName = getProfileDisplayName();
+  const displayName =
+    profileName === "SAIFCORE" ? tNav("brandName") : profileName;
   const blogIndexUrl = getBlogIndexUrl(loc);
   const linkedinUrl = getLinkedinUrl();
   const githubUrl = getGithubUrl();
   const opensInNewTab = tCommon("opensInNewTab");
-  const ownerLabel =
-    profileName !== "SAIFCORE"
-      ? t("rightsOwner", { name: profileName })
-      : "SAIFCORE";
 
-  const explore: { href: SitePath; label: string }[] = [
-    { href: "/systems", label: t("systems") },
+  const site: { href: SitePath; label: string }[] = [
+    { href: "/systems", label: t("work") },
     { href: "/expertise", label: t("expertise") },
-    { href: "/lab", label: t("lab") },
     { href: "/experience", label: t("experience") },
+    { href: "/lab", label: t("lab") },
     { href: "/about", label: t("about") },
+    { href: "/services", label: t("services") },
   ];
 
   return (
-    <footer className="border-t border-[var(--border-subtle)]">
-      <div className="page-container grid gap-10 py-12 lg:grid-cols-[minmax(0,1.2fr)_repeat(2,minmax(0,1fr))]">
-        <div className="flex max-w-sm flex-col gap-3 text-[13px] text-[var(--text-muted)]">
-          <span className="text-base font-semibold text-[var(--text-primary)]">
-            SAIF<span className="text-[var(--accent)]">CORE</span>
-          </span>
-          <span>{t("tagline")}</span>
-          <Link
-            href="/contact"
-            className="link-more w-fit text-[var(--text-primary)]"
-            data-arrow
+    <footer className="on-dark">
+      <div className="page-container flex flex-col gap-12 pb-10 pt-[72px]">
+        <div className="flex flex-wrap justify-between gap-10">
+          <div className="flex max-w-[420px] flex-1 basis-[320px] flex-col gap-3">
+            <span className="font-display text-[26px]">{displayName}</span>
+            <span className="text-[15px] leading-relaxed text-[var(--text-muted)]">
+              {t("tagline")}
+            </span>
+          </div>
+          <nav
+            aria-label={t("pagesLabel")}
+            className="flex flex-wrap gap-10 text-[15px] sm:gap-16"
           >
-            {t("contact")}
-          </Link>
-          <span>
-            {t("rights", { year, owner: ownerLabel })}{" "}
-            <span aria-hidden>·</span>{" "}
-            <Link
-              href="/license"
-              className="rounded-sm hover:text-[var(--text-primary)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--focus-ring)]"
-            >
-              {t("license")}
-            </Link>
-          </span>
-        </div>
-
-        <nav aria-label={t("pagesLabel")}>
-          <p className="mb-3 font-mono text-[11px] uppercase tracking-[0.08em] text-[var(--text-muted)]">
-            {t("pagesLabel")}
-          </p>
-          <ul className="flex flex-col gap-2 text-[13px] text-[var(--text-muted)]">
-            {explore.map((item) => (
-              <li key={item.href}>
+            <div className="flex flex-col gap-2.5">
+              <span className="font-mono text-[11px] uppercase tracking-[0.1em] text-[var(--text-muted)]">
+                {t("pagesLabel")}
+              </span>
+              {site.map((item) => (
                 <Link
+                  key={item.href}
                   href={item.href}
-                  className="rounded-sm hover:text-[var(--text-primary)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--focus-ring)]"
+                  className="text-[var(--text-primary)] hover:text-[var(--accent-ink)]"
                 >
                   {item.label}
                 </Link>
-              </li>
-            ))}
-            {blogIndexUrl ? (
-              <li>
+              ))}
+              {blogIndexUrl ? (
                 <a
                   href={blogIndexUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label={`${t("blog")} (${opensInNewTab})`}
-                  className="rounded-sm hover:text-[var(--text-primary)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--focus-ring)]"
+                  aria-label={`${t("insights")} (${opensInNewTab})`}
+                  className="text-[var(--text-primary)] hover:text-[var(--accent-ink)]"
                 >
                   {t("insights")}
                 </a>
-              </li>
-            ) : (
-              <li>
+              ) : (
                 <Link
                   href="/articles"
-                  className="rounded-sm hover:text-[var(--text-primary)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--focus-ring)]"
+                  className="text-[var(--text-primary)] hover:text-[var(--accent-ink)]"
                 >
-                  {t("articles")}
+                  {t("insights")}
                 </Link>
-              </li>
-            )}
-          </ul>
-        </nav>
-
-        <nav aria-label={t("connectLabel")}>
-          <p className="mb-3 font-mono text-[11px] uppercase tracking-[0.08em] text-[var(--text-muted)]">
-            {t("connectLabel")}
-          </p>
-          <ul className="flex flex-col gap-2 text-[13px] text-[var(--text-muted)]">
-            <li>
-              <Link
-                href="/contact"
-                className="rounded-sm hover:text-[var(--text-primary)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--focus-ring)]"
-              >
-                {t("contact")}
-              </Link>
-            </li>
-            {linkedinUrl ? (
-              <li>
+              )}
+            </div>
+            <div className="flex flex-col gap-2.5">
+              <span className="font-mono text-[11px] uppercase tracking-[0.1em] text-[var(--text-muted)]">
+                {t("connectLabel")}
+              </span>
+              {linkedinUrl ? (
                 <a
                   href={linkedinUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label={`${t("linkedin")} (${opensInNewTab})`}
-                  className="rounded-sm hover:text-[var(--text-primary)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--focus-ring)]"
+                  aria-label={`LinkedIn (${opensInNewTab})`}
+                  className="text-[var(--text-primary)] hover:text-[var(--accent-ink)]"
                 >
                   LinkedIn
                 </a>
-              </li>
-            ) : null}
-            {githubUrl ? (
-              <li>
+              ) : null}
+              {githubUrl ? (
                 <a
                   href={githubUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label={`${t("github")} (${opensInNewTab})`}
-                  className="rounded-sm hover:text-[var(--text-primary)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--focus-ring)]"
+                  aria-label={`GitHub (${opensInNewTab})`}
+                  className="text-[var(--text-primary)] hover:text-[var(--accent-ink)]"
                 >
                   GitHub
                 </a>
-              </li>
-            ) : null}
-            {resumeUrl ? (
-              <li>
-                <a
-                  href={resumeUrl}
-                  className="rounded-sm hover:text-[var(--text-primary)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--focus-ring)]"
-                  {...(isLocalResume(resumeUrl)
-                    ? { download: resumeDownload }
-                    : { target: "_blank", rel: "noopener noreferrer" })}
-                >
-                  {t("resume")}
-                </a>
-              </li>
-            ) : null}
-          </ul>
-        </nav>
+              ) : null}
+              <a
+                href="https://manarix-solutions.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`Manarix Solutions (${opensInNewTab})`}
+                className="text-[var(--text-primary)] hover:text-[var(--accent-ink)]"
+              >
+                Manarix Solutions
+              </a>
+            </div>
+          </nav>
+        </div>
+        <div className="flex flex-wrap items-center justify-between gap-4 border-t border-[var(--border-subtle)] pt-6 font-mono text-xs text-[var(--text-muted)]">
+          <span>{t("builtIn", { year })}</span>
+          <Link
+            href="/license"
+            className="text-[var(--text-primary)] hover:text-[var(--accent-ink)]"
+          >
+            {t("license")}
+          </Link>
+        </div>
       </div>
     </footer>
   );

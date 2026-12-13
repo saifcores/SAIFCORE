@@ -6,12 +6,12 @@ const nextConfig: NextConfig = {
     return [
       {
         source: "/collaborate",
-        destination: "/",
+        destination: "/services",
         permanent: true,
       },
       {
         source: "/fr/collaborate",
-        destination: "/fr",
+        destination: "/fr/services",
         permanent: true,
       },
     ];

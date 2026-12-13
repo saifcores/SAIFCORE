@@ -170,7 +170,7 @@ function shortCompany(company: string): string {
 
 function CurrentBadge({ label }: { label: string }) {
   return (
-    <span className="inline-flex items-center gap-1.5 rounded-full border border-[color-mix(in_srgb,var(--accent-strong)_35%,var(--border-subtle))] bg-[color-mix(in_srgb,var(--accent-strong)_10%,transparent)] px-2 py-0.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-[var(--accent-strong)]">
+    <span className="work-label-lab inline-flex items-center gap-1.5 rounded px-2 py-0.5 font-mono text-[11px] uppercase tracking-[0.08em]">
       <span
         className="h-1.5 w-1.5 rounded-full bg-[var(--accent-strong)] motion-safe:animate-pulse"
         aria-hidden
@@ -193,7 +193,7 @@ function RoleLogo({
 
   return (
     <div
-      className={`relative z-[1] flex h-11 w-11 shrink-0 items-center justify-center overflow-hidden rounded-[12px] border bg-[var(--bg-base)] sm:h-12 sm:w-12 ${
+      className={`relative z-[1] flex h-11 w-11 shrink-0 items-center justify-center overflow-hidden rounded-lg border bg-[var(--bg-base)] sm:h-12 sm:w-12 ${
         featured
           ? "border-[var(--accent-strong)] shadow-[0_0_0_3px_color-mix(in_srgb,var(--accent-strong)_20%,transparent)]"
           : "border-[var(--border-subtle)]"
@@ -259,16 +259,7 @@ function RoleRow({
         aria-current={isCurrent ? "true" : undefined}
         className="group relative scroll-mt-28 py-7 sm:py-8 xl:scroll-mt-24"
       >
-        <div
-          className={`pointer-events-none absolute inset-y-1.5 -inset-x-3 rounded-[16px] transition duration-300 sm:inset-y-2 sm:-inset-x-4 ${
-            isCurrent
-              ? "bg-[var(--bg-elevated)]/35"
-              : "group-hover:bg-[var(--bg-elevated)]/20"
-          }`}
-          aria-hidden
-        />
-
-        <div className="relative z-[1] flex gap-4 sm:gap-5 lg:gap-8">
+        <div className="relative z-[1] flex gap-4 border-t border-[var(--border-subtle)] sm:gap-5 lg:gap-8">
           <div className="flex shrink-0 flex-col items-center pt-0.5">
             <RoleLogo
               logo={item.logo}
@@ -281,13 +272,13 @@ function RoleRow({
             <header className="min-w-0">
               <h3
                 id={titleId}
-                className="font-display text-pretty text-lg font-medium tracking-tight text-[var(--text-primary)] sm:text-xl"
+                className="m-0 font-display text-pretty text-[22px] font-normal tracking-[-0.015em] sm:text-[26px]"
               >
                 {item.role}
               </h3>
 
               <p className="mt-1.5 flex flex-wrap items-center gap-x-2 gap-y-1 text-sm leading-snug">
-                <span className="font-semibold text-[var(--text-primary)]">
+                <span className="text-[var(--text-primary)]">
                   {item.company}
                 </span>
                 {isCurrent ? <CurrentBadge label={currentRoleLabel} /> : null}
@@ -300,7 +291,7 @@ function RoleRow({
 
               {client ? (
                 <p className="mt-1 text-sm leading-snug text-[var(--text-secondary)]">
-                  <span className="text-[10px] font-semibold uppercase tracking-[0.14em] text-[var(--text-muted)]">
+                  <span className="font-mono text-[11px] uppercase tracking-[0.1em] text-[var(--text-muted)]">
                     {clientLabel}
                   </span>{" "}
                   {client}
@@ -353,24 +344,16 @@ function RoleRow({
 
             {highlights.length > 0 ? (
               <div className="mt-4 sm:mt-5">
-                <p className="text-[10px] font-semibold uppercase tracking-[0.14em] text-[var(--text-muted)]">
+                <p className="m-0 font-mono text-[11px] uppercase tracking-[0.1em] text-[var(--text-muted)]">
                   {contributionsLabel}
                 </p>
-                <ul className="mt-2.5 space-y-2.5">
+                <ul className="mt-2.5 m-0 list-none border-t border-[var(--text-primary)] p-0">
                   {highlights.map((text) => (
                     <li
                       key={text}
-                      className="grid grid-cols-[auto_1fr] gap-3 text-sm leading-relaxed text-[var(--text-secondary)] sm:text-[15px] sm:leading-7"
+                      className="border-b border-[var(--border-subtle)] py-2.5 text-[15px] leading-relaxed"
                     >
-                      <span
-                        className={`mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full ${
-                          isCurrent
-                            ? "bg-[var(--accent-strong)]"
-                            : "bg-[var(--text-muted)]"
-                        }`}
-                        aria-hidden
-                      />
-                      <span className="min-w-0 text-pretty">{text}</span>
+                      {text}
                     </li>
                   ))}
                 </ul>
@@ -384,7 +367,7 @@ function RoleRow({
               >
                 {stack.map((tech) => (
                   <li key={tech}>
-                    <span className="inline-flex rounded-full border border-[var(--border-subtle)] bg-[var(--bg-base)]/70 px-2.5 py-1 text-[11px] font-medium text-[var(--text-secondary)] sm:text-xs">
+                    <span className="font-mono text-[12px] text-[var(--text-muted)]">
                       {tech}
                     </span>
                   </li>
@@ -476,10 +459,10 @@ export async function Experience({ showHeading = true }: ExperienceProps) {
                     <a
                       href={`#experience-role-${index}`}
                       aria-current={current ? "true" : undefined}
-                      className={`inline-flex min-h-9 items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-medium transition duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--focus-ring)] ${
+                      className={`inline-flex h-11 items-center gap-1.5 rounded-full px-3.5 font-mono text-xs tracking-[0.04em] ${
                         current
-                          ? "border-[color-mix(in_srgb,var(--accent-strong)_40%,var(--border-subtle))] bg-[color-mix(in_srgb,var(--accent-strong)_10%,transparent)] text-[var(--text-primary)]"
-                          : "border-[var(--border-subtle)] text-[var(--text-secondary)] hover:border-[var(--border-hover)] hover:text-[var(--text-primary)]"
+                          ? "border border-[var(--text-primary)] bg-[var(--text-primary)] text-[var(--bg-base)]"
+                          : "border border-[var(--border-strong)] text-[var(--text-primary)] hover:border-[var(--accent)]"
                       }`}
                     >
                       {current ? (
@@ -489,9 +472,7 @@ export async function Experience({ showHeading = true }: ExperienceProps) {
                         />
                       ) : null}
                       {year ? (
-                        <span className="font-mono tabular-nums text-[10px] text-[var(--text-muted)]">
-                          {year}
-                        </span>
+                        <span className="num text-[10px]">{year}</span>
                       ) : null}
                       {label}
                     </a>

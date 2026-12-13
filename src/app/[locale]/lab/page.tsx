@@ -55,21 +55,32 @@ export default async function LabPage({ params }: Props) {
         className="flex-1 pb-28 outline-none focus-visible:ring-2 focus-visible:ring-[var(--focus-ring)] focus-visible:ring-offset-2 focus-visible:ring-offset-bg-base xl:pb-0"
         tabIndex={-1}
       >
-        <section className="py-12 sm:py-16 lg:py-24">
-          <div className="page-container">
-            <Link href="/" className="link-more min-h-11">
+        <section className="relative overflow-hidden">
+          <div
+            aria-hidden
+            className="pointer-events-none absolute -right-[15%] -top-[40%] h-[160%] w-[60%] bg-[radial-gradient(closest-side,var(--glow-primary),transparent)]"
+          />
+          <div className="page-container relative flex flex-col gap-7 py-[clamp(48px,7vw,96px)] pb-8">
+            <Link
+              href="/"
+              className="inline-flex min-h-11 self-start items-center font-mono text-[13px]"
+            >
               ← {t("backToHome")}
             </Link>
-            <p className="site-kicker mb-3.5 mt-5">{t("label")}</p>
-            <h1 className="mb-4 max-w-[20ch] text-pretty font-display text-[clamp(1.85rem,4.2vw,3.25rem)] font-semibold leading-[1.08] tracking-tight text-[var(--text-primary)]">
+            <p className="m-0 font-mono text-xs uppercase tracking-[0.12em] text-[var(--text-muted)]">
+              {t("label")}
+            </p>
+            <h1 className="m-0 max-w-[20ch] text-balance font-display text-[clamp(42px,5.6vw,76px)] font-normal leading-[1.03] tracking-[-0.025em]">
               {t("title")}
             </h1>
-            <p className="mb-3 max-w-[62ch] text-lg text-[var(--text-muted)]">
+            <p className="m-0 max-w-[52ch] text-[clamp(17px,1.5vw,20px)] leading-snug text-[var(--text-muted)]">
               {t("subtitle")}
             </p>
-            <p className="mb-8 max-w-[62ch] text-sm leading-relaxed text-[var(--text-secondary)]">
+            <p className="m-0 max-w-[52ch] text-[15px] leading-relaxed text-[var(--text-muted)]">
               {tDirection("direction")}
             </p>
+          </div>
+          <div className="page-container pb-8">
             <LabCatalog
               allLabel={t("all")}
               filterLabel={t("filterLabel")}

@@ -1,5 +1,4 @@
 import { getTranslations } from "next-intl/server";
-import { ArrowUpRight } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { MotionReveal } from "@/components/portfolio/motion/MotionReveal";
 
@@ -18,28 +17,27 @@ export async function DepthTeaser({ withAnchor = false }: Props) {
   return (
     <section
       id={withAnchor ? "expertise" : undefined}
-      className="border-b border-[var(--border-subtle)] py-10 sm:py-12"
+      className="border-t border-[var(--border-subtle)] py-10 sm:py-12"
     >
       <div className="page-container">
         <MotionReveal>
-          <div className="flex flex-col gap-4 rounded-[16px] border border-[var(--border-subtle)] bg-[var(--bg-elevated)]/25 px-5 py-6 sm:flex-row sm:items-center sm:justify-between sm:px-8 sm:py-7">
-            <div className="min-w-0">
-              <p className="text-xs font-medium uppercase tracking-[0.18em] text-[var(--text-muted)]">
+          <div className="flex flex-col gap-6 border-t border-[var(--text-primary)] pt-8 sm:flex-row sm:items-end sm:justify-between">
+            <div className="min-w-0 max-w-[52ch]">
+              <p className="m-0 font-mono text-[11px] uppercase tracking-[0.1em] text-[var(--text-muted)]">
                 {t("title")}
               </p>
-              <h2 className="mt-2 max-w-xl font-display text-pretty text-lg font-medium tracking-tight text-[var(--text-primary)] sm:text-xl">
+              <h2 className="mt-3 m-0 max-w-xl font-display text-pretty text-[clamp(24px,2.6vw,32px)] font-normal tracking-[-0.015em]">
                 {t("heading")}
               </h2>
-              <p className="mt-1.5 max-w-lg text-sm leading-relaxed text-[var(--text-secondary)]">
+              <p className="mt-2 m-0 max-w-lg text-[15px] leading-relaxed text-[var(--text-muted)]">
                 {t("body")}
               </p>
             </div>
             <Link
               href="/expertise"
-              className="btn-outline inline-flex min-h-11 shrink-0 items-center justify-center gap-2 px-5 text-sm font-medium"
+              className="btn-outline inline-flex h-[52px] shrink-0 items-center justify-center px-[22px] text-base font-medium"
             >
-              {t("cta")}
-              <ArrowUpRight className="h-4 w-4" aria-hidden />
+              {t("cta")} →
             </Link>
           </div>
         </MotionReveal>
