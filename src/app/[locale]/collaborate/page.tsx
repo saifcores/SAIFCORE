@@ -25,5 +25,7 @@ export async function generateMetadata(): Promise<Metadata> {
 export default async function CollaboratePage({ params }: Props) {
   const { locale } = await params;
   setRequestLocale(locale as Locale);
-  permanentRedirect(getPathname({ href: "/", locale: locale as Locale }));
+  permanentRedirect(
+    getPathname({ href: "/services", locale: locale as Locale }),
+  );
 }

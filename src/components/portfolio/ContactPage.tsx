@@ -16,6 +16,7 @@ export async function ContactPage({ initialIntent = "" }: Props) {
   const t = await getTranslations("contactPage");
   const tCta = await getTranslations("cta");
   const tFooter = await getTranslations("footer");
+  const tCommon = await getTranslations("common");
   const locale = await getLocale();
   const resumeUrl = getResumeUrl(locale);
   const resumeDownload = getResumeDownloadFilename(locale);
@@ -23,11 +24,16 @@ export async function ContactPage({ initialIntent = "" }: Props) {
   const mailto = getContactMailto("[SAIFCORE] Contact");
   const linkedinUrl = getLinkedinUrl();
   const githubUrl = getGithubUrl();
+  const opensInNewTab = tCommon("opensInNewTab");
 
   const links = [
     mailto ? { href: mailto, label: t("email"), hint: t("emailHint") } : null,
-    linkedinUrl ? { href: linkedinUrl, label: t("linkedin"), hint: "↗" } : null,
-    githubUrl ? { href: githubUrl, label: t("github"), hint: "↗" } : null,
+    linkedinUrl
+      ? { href: linkedinUrl, label: t("linkedin"), hint: "↗", external: true }
+      : null,
+    githubUrl
+      ? { href: githubUrl, label: t("github"), hint: "↗", external: true }
+      : null,
     resumeUrl
       ? {
           href: resumeUrl,
@@ -39,17 +45,23 @@ export async function ContactPage({ initialIntent = "" }: Props) {
   ].filter((link): link is NonNullable<typeof link> => link != null);
 
   return (
-    <section id="contact" className="py-12 sm:py-16 lg:py-24">
-      <div className="page-container grid gap-10 lg:grid-cols-2 lg:gap-20">
-        <div className="flex flex-col gap-5">
-          <p className="site-kicker">{t("label")}</p>
-          <h1 className="text-pretty font-display text-[clamp(2.125rem,4.6vw,3.5rem)] font-semibold leading-[1.05] tracking-tight text-[var(--text-primary)]">
+    <section id="contact" className="relative overflow-hidden">
+      <div
+        aria-hidden
+        className="pointer-events-none absolute -right-[15%] -top-[40%] h-[160%] w-[60%] bg-[radial-gradient(closest-side,var(--glow-primary),transparent)]"
+      />
+      <div className="page-container relative grid gap-12 py-[clamp(48px,7vw,96px)] lg:grid-cols-2 lg:gap-20">
+        <div className="flex flex-col gap-7">
+          <p className="m-0 font-mono text-xs uppercase tracking-[0.12em] text-[var(--text-muted)]">
+            {t("label")}
+          </p>
+          <h1 className="m-0 max-w-[16ch] text-balance font-display text-[clamp(42px,5.6vw,76px)] font-normal leading-[1.03] tracking-[-0.025em]">
             {t("title")}
           </h1>
-          <p className="max-w-[44ch] text-lg text-[var(--text-muted)]">
+          <p className="m-0 max-w-[44ch] text-[clamp(17px,1.5vw,20px)] leading-snug text-[var(--text-muted)]">
             {t("subtitle")}
           </p>
-          <div className="flex flex-col border-t border-[var(--border-subtle)]">
+          <ul className="m-0 flex list-none flex-col border-t border-[var(--text-primary)] p-0">
             {links.map((link) => {
               const isDownload =
                 "download" in link &&
@@ -57,25 +69,35 @@ export async function ContactPage({ initialIntent = "" }: Props) {
                 Boolean(resumeUrl) &&
                 isLocalResume(resumeUrl);
               const isMailto = link.href.startsWith("mailto:");
+              const isExternal = "external" in link && link.external;
               return (
-                <a
+                <li
                   key={link.label}
-                  href={link.href}
-                  className="flex justify-between border-b border-[var(--border-subtle)] py-3.5 text-[15px] text-[var(--text-primary)] transition-colors hover:text-[var(--accent)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--focus-ring)]"
-                  {...(isDownload
-                    ? { download: link.download }
-                    : isMailto
-                      ? {}
-                      : { target: "_blank", rel: "noopener noreferrer" })}
+                  className="border-b border-[var(--border-subtle)]"
                 >
-                  {link.label}
-                  <span className="font-mono text-[13px] text-[var(--text-muted)]">
-                    {link.hint}
-                  </span>
-                </a>
+                  <a
+                    href={link.href}
+                    className="flex min-h-[60px] items-center justify-between gap-4 text-[15px] text-[var(--text-primary)] hover:text-[var(--accent-ink)]"
+                    aria-label={
+                      isExternal
+                        ? `${link.label} (${opensInNewTab})`
+                        : undefined
+                    }
+                    {...(isDownload
+                      ? { download: link.download }
+                      : isMailto
+                        ? {}
+                        : { target: "_blank", rel: "noopener noreferrer" })}
+                  >
+                    {link.label}
+                    <span className="font-mono text-[13px] text-[var(--text-muted)]">
+                      {link.hint}
+                    </span>
+                  </a>
+                </li>
               );
             })}
-          </div>
+          </ul>
         </div>
         <ContactForm
           initialIntent={initialIntent}

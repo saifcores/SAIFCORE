@@ -28,10 +28,14 @@ export async function About() {
   ];
 
   return (
-    <section className="py-12 sm:py-16 lg:py-24">
-      <div className="page-container grid gap-10 lg:grid-cols-[minmax(0,380px)_minmax(0,1fr)] lg:gap-20">
+    <section className="relative overflow-hidden py-[clamp(48px,7vw,96px)]">
+      <div
+        aria-hidden
+        className="pointer-events-none absolute -right-[15%] -top-[40%] h-[160%] w-[60%] bg-[radial-gradient(closest-side,var(--glow-primary),transparent)]"
+      />
+      <div className="page-container relative grid gap-10 lg:grid-cols-[minmax(0,380px)_minmax(0,1fr)] lg:gap-20">
         <div className="flex max-w-[380px] flex-col gap-4">
-          <div className="relative aspect-[4/5] overflow-hidden rounded-[14px] border border-[var(--border-subtle)]">
+          <div className="relative aspect-[4/5] overflow-hidden rounded-lg border border-[var(--border-subtle)]">
             <Image
               src="/profile.png"
               alt={displayName}
@@ -54,8 +58,8 @@ export async function About() {
         </div>
 
         <div className="flex max-w-[720px] flex-col gap-6">
-          <p className="site-kicker">{t("title")}</p>
-          <h1 className="text-pretty font-display text-[clamp(2rem,4.4vw,3.25rem)] font-semibold leading-[1.06] tracking-tight text-[var(--text-primary)]">
+          <p className="section-label">{t("title")}</p>
+          <h1 className="m-0 text-balance font-display text-[clamp(42px,5.2vw,64px)] font-normal leading-[1.03] tracking-[-0.025em] text-[var(--text-primary)]">
             {t("p1")}
           </h1>
           <p className="text-pretty text-lg text-[var(--text-muted)]">
@@ -68,13 +72,22 @@ export async function About() {
           <p className="text-pretty text-lg text-[var(--text-muted)]">
             {t("p3")}
           </p>
-          <div className="rounded-xl border border-[var(--border-subtle)] p-5">
-            <div className="mb-1 font-semibold text-[var(--text-primary)]">
+          <p className="text-pretty text-lg text-[var(--text-muted)]">
+            {t("p5")}
+          </p>
+          <p className="text-pretty text-lg text-[var(--text-muted)]">
+            {t("p6")}
+          </p>
+          <p className="m-0 border-t border-[var(--text-primary)] pt-5 text-pretty text-[15px] leading-relaxed">
+            {t("collaboration")}
+          </p>
+          <div className="border-t border-[var(--border-subtle)] pt-5">
+            <p className="m-0 font-mono text-[11px] uppercase tracking-[0.1em] text-[var(--text-muted)]">
               {tSpec("saifcoreTitle")}
-            </div>
-            <div className="text-sm text-[var(--text-muted)]">
+            </p>
+            <p className="mt-2 m-0 text-[15px] leading-relaxed text-[var(--text-muted)]">
               {tSpec("saifcoreBody")}
-            </div>
+            </p>
           </div>
           <div className="flex flex-wrap gap-3">
             {linkedinUrl ? (

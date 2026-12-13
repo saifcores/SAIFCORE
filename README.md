@@ -2,27 +2,35 @@
 
 Bilingual portfolio and lead-generation site for **SAIFCORE** — payment correctness, APIs, and West Africa rails (Wave, Orange Money, Free Money, multi-entity banking APIs). Built with **Next.js 16**, **React 19**, and **next-intl** (English / French).
 
-**Positioning:** Senior backend / payments / tech-lead seats and freelance briefs where money flows must stay correct under failure — not generic Java CV output.
-
-**Copy guardrails:** [`saifcore-alignment-prompt.md`](saifcore-alignment-prompt.md) · LinkedIn paste kit: [`linkedin-copy.md`](linkedin-copy.md) (owner only).
+**Positioning:** Senior backend / payments / tech-lead seats and freelance briefs where money flows must stay correct under failure
 
 ---
 
 ## Table of contents
 
-- [Features](#features)
-- [Tech stack](#tech-stack)
-- [Getting started](#getting-started)
-- [Scripts](#scripts)
-- [Environment variables](#environment-variables)
-- [Project structure](#project-structure)
-- [Routing & pages](#routing--pages)
-- [Internationalization](#internationalization)
-- [Content & copy](#content--copy)
-- [SEO & metadata](#seo--metadata)
-- [Theming & UI](#theming--ui)
-- [Deployment](#deployment)
-- [License](#license)
+- [SAIFCORE](#saifcore)
+  - [Table of contents](#table-of-contents)
+  - [Features](#features)
+  - [Tech stack](#tech-stack)
+  - [Getting started](#getting-started)
+    - [Prerequisites](#prerequisites)
+    - [Install \& run](#install--run)
+    - [Production build locally](#production-build-locally)
+  - [Scripts](#scripts)
+  - [Environment variables](#environment-variables)
+  - [Project structure](#project-structure)
+  - [Routing \& pages](#routing--pages)
+  - [Internationalization](#internationalization)
+  - [Content \& copy](#content--copy)
+    - [Positioning](#positioning)
+    - [LinkedIn (owner paste)](#linkedin-owner-paste)
+    - [Case studies](#case-studies)
+    - [Certifications](#certifications)
+    - [Blog](#blog)
+  - [SEO \& metadata](#seo--metadata)
+  - [Theming \& UI](#theming--ui)
+  - [Deployment](#deployment)
+  - [License](#license)
 
 ---
 
@@ -171,7 +179,7 @@ Middleware: [`src/proxy.ts`](src/proxy.ts) (next-intl).
 | `/certifications`               | Credentials (gated until obtained)                           |
 | `/license`                      | MIT license (EN / FR)                                        |
 | `/articles`, `/articles/[slug]` | Permanent redirect → SAIFCORE Blog                           |
-| `/collaborate`                  | Permanent redirect → home (legacy)                           |
+| `/collaborate`                  | Permanent redirect → `/services` (legacy)                    |
 
 **Home anchors:** `#paths`, `#offers`, `#experience`, `#work`, `#lab`, `#contact`.
 

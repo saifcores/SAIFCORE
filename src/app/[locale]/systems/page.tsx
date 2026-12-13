@@ -95,6 +95,7 @@ export default async function SystemsPage({ params }: Props) {
         tabIndex={-1}
       >
         <PageHeader
+          kicker={t("kicker")}
           title={t("title")}
           subtitle={t("subtitle")}
           backLabel={t("backToHome")}

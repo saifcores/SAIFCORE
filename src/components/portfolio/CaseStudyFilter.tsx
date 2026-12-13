@@ -39,7 +39,7 @@ export function CaseStudyFilter({ label, labels, counts, children }: Props) {
         role="tablist"
         aria-label={label}
       >
-        {FILTERS.map((id) => {
+        {FILTERS.filter((id) => id === "all" || counts[id] > 0).map((id) => {
           const selected = filter === id;
           return (
             <button
@@ -48,14 +48,14 @@ export function CaseStudyFilter({ label, labels, counts, children }: Props) {
               role="tab"
               aria-selected={selected}
               onClick={() => setFilter(id)}
-              className={`chip text-xs sm:min-h-9 sm:text-sm ${
-                selected ? "chip-active" : ""
+              className={`h-11 rounded-full px-3.5 font-mono text-xs tracking-[0.04em] ${
+                selected
+                  ? "border border-[var(--text-primary)] bg-[var(--text-primary)] text-[var(--bg-base)]"
+                  : "border border-[var(--border-strong)] bg-transparent text-[var(--text-primary)]"
               }`}
             >
               {labels[id]}
-              <span className="ml-1.5 tabular-nums text-[var(--text-muted)]">
-                {counts[id]}
-              </span>
+              <span className="num ml-1.5">{counts[id]}</span>
             </button>
           );
         })}

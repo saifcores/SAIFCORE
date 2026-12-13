@@ -25,8 +25,8 @@ const ThemeContext = createContext<{
 } | null>(null);
 
 const SERVER_THEME_STATE: ThemeState = {
-  preference: "dark",
-  theme: "dark",
+  preference: "light",
+  theme: "light",
 };
 
 let cachedSnapshot: ThemeState = SERVER_THEME_STATE;
@@ -47,7 +47,7 @@ function readStoredPreference(): ThemePreference {
   } catch {
     // localStorage unavailable
   }
-  return "dark";
+  return "light";
 }
 
 function resolveTheme(preference: ThemePreference): ResolvedTheme {

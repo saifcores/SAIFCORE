@@ -64,7 +64,7 @@ export function StickyActionBar() {
     <div
       role="region"
       aria-label={barLabel}
-      className={`fixed inset-x-0 bottom-0 z-40 border-t border-[var(--border-subtle)] bg-[var(--bg-base)]/90 pb-[max(0.625rem,env(safe-area-inset-bottom))] pt-2 shadow-[0_-12px_32px_rgba(0,0,0,0.18)] backdrop-blur-xl transition-transform duration-300 xl:hidden ${
+      className={`fixed inset-x-0 bottom-0 z-40 border-t border-[var(--border-subtle)] bg-[var(--bg-base)]/90 pb-[max(0.625rem,env(safe-area-inset-bottom))] pt-2 backdrop-blur-xl transition-transform duration-300 xl:hidden ${
         show ? "translate-y-0" : "translate-y-full"
       }`}
       aria-hidden={!show}

@@ -25,6 +25,7 @@ export async function RecruiterActionBar({
 }: Props) {
   const t = await getTranslations("pageHeader");
   const tNav = await getTranslations("nav");
+  const tCommon = await getTranslations("common");
   const locale = await getLocale();
   const resumeUrl = getResumeUrl(locale);
   const resumeDownload = getResumeDownloadFilename(locale);
@@ -55,7 +56,8 @@ export async function RecruiterActionBar({
           href={linkedinUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="btn-outline inline-flex min-h-11 w-full items-center justify-center rounded-xl px-5 text-sm font-semibold xs:w-auto"
+          aria-label={`${t("linkedin")} (${tCommon("opensInNewTab")})`}
+          className="btn-outline inline-flex min-h-11 w-full items-center justify-center px-5 text-sm xs:w-auto"
         >
           {t("linkedin")}
         </a>
@@ -72,7 +74,7 @@ export async function RecruiterActionBar({
           {resumeUrl && resumeProps ? (
             <a
               href={resumeUrl}
-              className="btn-outline inline-flex min-h-11 w-full items-center justify-center rounded-xl px-5 text-sm font-semibold xs:w-auto"
+              className="btn-outline inline-flex min-h-11 w-full items-center justify-center px-5 text-sm xs:w-auto"
               {...resumeProps}
             >
               {tNav("resume")}
@@ -92,7 +94,7 @@ export async function RecruiterActionBar({
           {resumeUrl && resumeProps ? (
             <a
               href={resumeUrl}
-              className="btn-outline inline-flex min-h-11 w-full items-center justify-center rounded-xl px-5 text-sm font-semibold xs:w-auto"
+              className="btn-outline inline-flex min-h-11 w-full items-center justify-center px-5 text-sm xs:w-auto"
               {...resumeProps}
             >
               {tNav("resume")}

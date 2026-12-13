@@ -86,6 +86,7 @@ export default async function ExperiencePage({ params }: Props) {
         tabIndex={-1}
       >
         <PageHeader
+          kicker={t("kicker")}
           title={t("title")}
           subtitle={t("subtitle")}
           backLabel={t("backToHome")}

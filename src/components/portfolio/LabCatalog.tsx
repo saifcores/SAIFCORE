@@ -36,11 +36,13 @@ export function LabCatalog({
 
   const tabs = [
     { id: "all", label: allLabel, count: items.length },
-    ...cats.map((c) => ({
-      id: c,
-      label: c,
-      count: items.filter((item) => item.cat === c).length,
-    })),
+    ...cats
+      .map((c) => ({
+        id: c,
+        label: c,
+        count: items.filter((item) => item.cat === c).length,
+      }))
+      .filter((tab) => tab.count > 0),
   ];
 
   return (
@@ -48,7 +50,7 @@ export function LabCatalog({
       <div
         role="tablist"
         aria-label={filterLabel}
-        className="mb-6 flex flex-wrap gap-2"
+        className="mb-8 flex flex-wrap gap-2"
       >
         {tabs.map((tab) => {
           const selected = cat === tab.id;
@@ -59,20 +61,22 @@ export function LabCatalog({
               role="tab"
               aria-selected={selected}
               onClick={() => setCat(tab.id)}
-              className={`chip gap-1.5 ${selected ? "chip-active" : ""}`}
+              className={`h-11 rounded-full px-3.5 font-mono text-xs tracking-[0.04em] ${
+                selected
+                  ? "border border-[var(--text-primary)] bg-[var(--text-primary)] text-[var(--bg-base)]"
+                  : "border border-[var(--border-strong)] bg-transparent text-[var(--text-primary)]"
+              }`}
             >
-              {tab.label}{" "}
-              <span className="font-mono opacity-70">{tab.count}</span>
+              {tab.label}
+              <span className="num ml-1.5">{tab.count}</span>
             </button>
           );
         })}
       </div>
       {visible.length === 0 ? (
-        <p className="rounded-xl border border-[var(--border-subtle)] px-5 py-8 text-sm text-[var(--text-muted)]">
-          {emptyLabel}
-        </p>
+        <p className="m-0 text-[15px] text-[var(--text-muted)]">{emptyLabel}</p>
       ) : (
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {visible.map((item) => (
             <a
               key={`${item.cat}-${item.title}`}
@@ -80,21 +84,21 @@ export function LabCatalog({
               target="_blank"
               rel="noopener noreferrer"
               aria-label={`${item.cta}: ${item.title} (${opensInNewTab})`}
-              className="card-interactive flex flex-col gap-2.5 rounded-xl bg-[var(--bg-elevated)] p-[22px] hover:text-[var(--text-primary)] focus-visible:outline-none"
+              className="lift flex min-h-[220px] flex-col gap-3 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-card)] p-7 text-[var(--text-primary)] no-underline"
             >
-              <div className="flex justify-between font-mono text-[11px] text-[var(--text-muted)]">
+              <div className="flex justify-between font-mono text-[11px] uppercase tracking-[0.08em] text-[var(--text-muted)]">
                 <span>{item.cat}</span>
-                <span className="text-[var(--cyan)]">{item.type}</span>
+                <span>{item.type}</span>
               </div>
-              <div className="text-lg font-semibold tracking-tight text-[var(--text-primary)]">
+              <h3 className="m-0 font-display text-[22px] font-normal leading-snug tracking-[-0.01em]">
                 {item.title}
-              </div>
-              <div className="text-pretty text-sm text-[var(--text-muted)]">
+              </h3>
+              <p className="m-0 text-pretty text-[15px] leading-relaxed text-[var(--text-muted)]">
                 {item.description}
-              </div>
-              <div className="mt-auto text-[13px] text-[var(--accent)]">
+              </p>
+              <span className="mt-auto border-t border-[var(--border-subtle)] pt-4 text-[15px] font-medium">
                 {item.cta} ↗
-              </div>
+              </span>
             </a>
           ))}
         </div>

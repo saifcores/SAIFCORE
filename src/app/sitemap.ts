@@ -4,6 +4,7 @@ import {
   DOUBLE_ENTRY_LEDGER_CASE_STUDY_PATH,
   ECOM_360_CASE_STUDY_PATH,
   PAYMENT_DISASTER_LAB_CASE_STUDY_PATH,
+  XAALIS_CASE_STUDY_PATH,
 } from "@/data/case-studies";
 import { hasObtainedCertifications } from "@/data/certifications";
 import { routing } from "@/i18n/routing";
@@ -100,6 +101,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
       },
     });
 
+    const xaalisCaseUrl = `${base}${prefix}${XAALIS_CASE_STUDY_PATH}`;
+    entries.push({
+      url: xaalisCaseUrl,
+      lastModified: new Date(),
+      changeFrequency: "monthly",
+      priority: 0.9,
+      alternates: {
+        languages: localeAlternates(base, XAALIS_CASE_STUDY_PATH),
+      },
+    });
+
     const experienceUrl = `${base}${prefix}/experience`;
     entries.push({
       url: experienceUrl,
@@ -122,7 +134,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       },
     });
 
-    for (const path of ["/expertise", "/lab", "/contact"] as const) {
+    for (const path of [
+      "/expertise",
+      "/lab",
+      "/contact",
+      "/services",
+    ] as const) {
       entries.push({
         url: `${base}${prefix}${path}`,
         lastModified: new Date(),

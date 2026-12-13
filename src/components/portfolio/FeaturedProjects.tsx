@@ -53,17 +53,15 @@ export async function FeaturedProjects({ showDetail = false }: Props) {
         <article
           id={`case-${projectCaseStudyId(item)}`}
           data-kind={kind}
-          className={`group relative scroll-mt-28 overflow-hidden rounded-[16px] border bg-[var(--bg-elevated)]/25 transition duration-300 hover:border-[var(--border-hover)] xl:scroll-mt-24 ${
+          className={`lift group relative scroll-mt-28 overflow-hidden rounded-lg border bg-[var(--bg-card)] xl:scroll-mt-24 ${
             isFeatured || showDeepCta
-              ? "border-[var(--border-hover)]"
+              ? "border-[var(--text-primary)]"
               : "border-[var(--border-subtle)]"
           }`}
         >
           <div
-            className={`absolute inset-y-0 left-0 w-[2px] bg-[var(--text-primary)] transition duration-300 ${
-              isFeatured || isLive
-                ? "opacity-100"
-                : "opacity-0 group-hover:opacity-100"
+            className={`absolute inset-y-0 left-0 w-[2px] bg-[var(--accent-ink)] ${
+              isFeatured || isLive ? "opacity-100" : "opacity-0"
             }`}
             aria-hidden
           />
@@ -84,10 +82,10 @@ export async function FeaturedProjects({ showDetail = false }: Props) {
             <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
               <div className="min-w-0">
                 <h3
-                  className={`font-display font-medium tracking-tight text-[var(--text-primary)] ${
+                  className={`m-0 font-display font-normal tracking-[-0.015em] text-[var(--text-primary)] ${
                     isFeatured
-                      ? "text-xl sm:text-2xl md:text-3xl"
-                      : "text-lg sm:text-xl"
+                      ? "text-[clamp(22px,2.4vw,32px)]"
+                      : "text-[22px] leading-snug"
                   }`}
                 >
                   {item.title}
@@ -127,7 +125,7 @@ export async function FeaturedProjects({ showDetail = false }: Props) {
                   {item.stacks.slice(0, isFeatured ? 5 : 4).map((tech) => (
                     <span
                       key={tech}
-                      className="rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-base)]/80 px-2.5 py-1 text-xs font-medium text-[var(--text-muted)]"
+                      className="font-mono text-[11px] uppercase tracking-[0.06em] text-[var(--text-muted)]"
                     >
                       {tech}
                     </span>
@@ -165,7 +163,7 @@ export async function FeaturedProjects({ showDetail = false }: Props) {
             </p>
 
             {isFeatured && item.architectureFlow.length > 0 ? (
-              <div className="relative mt-6 overflow-hidden rounded-[16px] border border-[var(--border-subtle)] bg-[var(--bg-base)]/50 px-4 py-4 sm:px-5 sm:py-5">
+              <div className="relative mt-6 overflow-hidden rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-4 py-4 sm:px-5 sm:py-5">
                 <p className="text-[10px] font-semibold uppercase tracking-[0.18em] text-[var(--text-muted)]">
                   {t("architectureFlowLabel")}
                 </p>
@@ -175,7 +173,7 @@ export async function FeaturedProjects({ showDetail = false }: Props) {
                       key={`${step}-${stepIndex}`}
                       className="flex items-center gap-2"
                     >
-                      <span className="inline-flex items-center gap-2 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-elevated)]/80 px-3 py-1.5 text-xs font-medium text-[var(--text-primary)]">
+                      <span className="inline-flex items-center gap-2 border-b border-[var(--border-subtle)] py-1.5 text-[13px] font-medium text-[var(--text-primary)]">
                         <span className="font-mono text-[10px] tabular-nums text-[var(--accent-strong)]">
                           {String(stepIndex + 1).padStart(2, "0")}
                         </span>

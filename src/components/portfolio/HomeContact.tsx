@@ -1,65 +1,115 @@
-import { getLocale, getMessages, getTranslations } from "next-intl/server";
-import { getPathname } from "@/i18n/navigation";
-import { Reveal } from "./Reveal";
+import { getTranslations } from "next-intl/server";
+import { ContactForm } from "@/components/portfolio/ContactForm";
+import {
+  getContactEmail,
+  getContactMailto,
+  getGithubUrl,
+  getLinkedinUrl,
+} from "@/site";
+import { isContactFormConfigured } from "@/server/contact-mail";
 
 export async function HomeContact() {
   const t = await getTranslations("homeContact");
-  const messages = await getMessages();
-  const locale = await getLocale();
-  const contactPath = getPathname({
-    href: "/contact",
-    locale: locale === "fr" ? "fr" : "en",
-  });
+  const tCta = await getTranslations("cta");
+  const tCommon = await getTranslations("common");
+  const opensInNewTab = tCommon("opensInNewTab");
+  const formEnabled = isContactFormConfigured();
+  const email = getContactEmail();
+  const mailto = getContactMailto("[SAIFCORE] Contact");
+  const linkedinUrl = getLinkedinUrl();
+  const githubUrl = getGithubUrl();
 
   return (
     <section
       id="contact"
       aria-labelledby="home-contact-heading"
-      className="section-home scroll-mt-24 pb-14 sm:pb-16 lg:pb-20 xl:scroll-mt-28"
+      className="scroll-mt-24 border-t border-[var(--border-subtle)]"
     >
-      <div className="page-container">
-        <Reveal>
-          <div className="relative overflow-hidden rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)] p-7 shadow-[var(--shadow-card)] sm:p-10 lg:p-14">
-            <div
-              className="absolute inset-y-0 left-0 w-[3px] bg-[var(--accent)]"
-              aria-hidden
+      <div className="page-container section-y">
+        <p className="section-label">{t("label")}</p>
+        <h2
+          id="home-contact-heading"
+          className="mt-6 max-w-[18ch] text-balance font-display text-[clamp(38px,5vw,68px)] font-normal leading-[1.04] tracking-[-0.025em]"
+        >
+          {t("title")}
+        </h2>
+        <div className="mt-14 flex flex-wrap items-start gap-12 lg:gap-24">
+          <div className="min-w-0 flex-[999_1_520px]">
+            <ContactForm
+              showAside={false}
+              subject={tCta("emailSubject")}
+              formEnabled={formEnabled}
+              formName={tCta("formName")}
+              formEmail={tCta("formEmail")}
+              formCompany={tCta("formCompany")}
+              formIntent={tCta("formIntent")}
+              formIntentPlaceholder={tCta("formIntentPlaceholder")}
+              formIntentHiring={tCta("formIntentHiring")}
+              formIntentFreelance={tCta("formIntentFreelance")}
+              formIntentOther={tCta("formIntentOther")}
+              formMessage={tCta("formMessage")}
+              formMessagePlaceholder={tCta("formMessagePlaceholder")}
+              formMessagePlaceholderHiring={tCta(
+                "formMessagePlaceholderHiring",
+              )}
+              formMessagePlaceholderFreelance={tCta(
+                "formMessagePlaceholderFreelance",
+              )}
+              formSubmit={t("send")}
+              formSending={tCta("formSending")}
+              formSuccess={tCta("formSuccess")}
+              formSuccessHint={tCta("formSuccessHint")}
+              formSendAnother={tCta("formSendAnother")}
+              formError={tCta("formError")}
+              formNote={t("note")}
+              formUnavailable={tCta("formUnavailable")}
+              socialTitle={tCta("socialTitle")}
+              linkedinLabel={tCta("socialTitle")}
+              githubLabel={tCta("socialTitle")}
+              emailLabel={tCta("startProject")}
             />
-            <div className="grid items-center gap-8 lg:grid-cols-[minmax(0,1fr)_auto]">
-              <div className="flex flex-col gap-3">
-                <h2 id="home-contact-heading" className="section-heading">
-                  {t("title")}
-                </h2>
-                <p className="max-w-[46ch] text-[var(--text-secondary)]">
-                  {t("subtitle")}
-                </p>
-                <ul className="mt-2 flex max-w-[48ch] flex-col gap-1.5 text-sm text-[var(--text-muted)]">
-                  {messages.homeContact.points.map((point) => (
-                    <li key={point} className="flex gap-2">
-                      <span aria-hidden className="text-[var(--accent-blue)]">
-                        ·
-                      </span>
-                      <span>{point}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-              <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap lg:justify-end">
-                <a
-                  href={`${contactPath}?intent=freelance`}
-                  className="btn-primary inline-flex min-h-12 w-full items-center justify-center px-5 text-[15px] sm:w-auto"
-                >
-                  {t("sendBrief")}
-                </a>
-                <a
-                  href={`${contactPath}?intent=hiring`}
-                  className="btn-outline inline-flex min-h-12 w-full items-center justify-center px-5 text-[15px] font-medium sm:w-auto"
-                >
-                  {t("sendRoleBrief")}
-                </a>
-              </div>
-            </div>
           </div>
-        </Reveal>
+          <ul className="m-0 min-w-0 flex-[1_1_280px] list-none border-t border-[var(--text-primary)] p-0">
+            {email && mailto ? (
+              <li className="flex min-h-[60px] items-center justify-between gap-4 border-b border-[var(--border-subtle)]">
+                <span className="font-mono text-xs uppercase tracking-[0.08em] text-[var(--text-muted)]">
+                  {t("email")}
+                </span>
+                <a href={mailto}>{email}</a>
+              </li>
+            ) : null}
+            {linkedinUrl ? (
+              <li className="flex min-h-[60px] items-center justify-between gap-4 border-b border-[var(--border-subtle)]">
+                <span className="font-mono text-xs uppercase tracking-[0.08em] text-[var(--text-muted)]">
+                  LinkedIn
+                </span>
+                <a
+                  href={linkedinUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`LinkedIn (${opensInNewTab})`}
+                >
+                  Saïfoulaye Diallo ↗
+                </a>
+              </li>
+            ) : null}
+            {githubUrl ? (
+              <li className="flex min-h-[60px] items-center justify-between gap-4 border-b border-[var(--border-subtle)]">
+                <span className="font-mono text-xs uppercase tracking-[0.08em] text-[var(--text-muted)]">
+                  GitHub
+                </span>
+                <a
+                  href={githubUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`GitHub (${opensInNewTab})`}
+                >
+                  SaifCores ↗
+                </a>
+              </li>
+            ) : null}
+          </ul>
+        </div>
       </div>
     </section>
   );

@@ -46,29 +46,25 @@ export async function ContactBridgeStrip({ ns }: Props) {
 
   return (
     <section
-      className="relative overflow-hidden rounded-[16px] border border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-5 py-8 shadow-[var(--shadow-card)] sm:px-10 sm:py-10"
+      className="border-t border-[var(--text-primary)] py-10"
       aria-labelledby={`contact-bridge-${ns}`}
     >
-      <div
-        className="absolute inset-y-0 left-0 w-[3px] bg-[var(--accent)]"
-        aria-hidden
-      />
       <Reveal>
-        <div className="flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
-          <div className="max-w-[640px]">
+        <div className="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
+          <div className="max-w-[52ch]">
             <h2
               id={`contact-bridge-${ns}`}
-              className="font-display text-pretty text-lg font-medium tracking-tight text-[var(--text-primary)] sm:text-xl md:text-2xl"
+              className="m-0 text-balance font-display text-[clamp(24px,2.6vw,34px)] font-normal leading-snug tracking-[-0.015em]"
             >
               {t("endCtaTitle")}
             </h2>
-            <p className="mt-2 text-pretty text-sm leading-relaxed text-[var(--text-secondary)] sm:text-base">
+            <p className="mt-3 m-0 text-[15px] leading-relaxed text-[var(--text-muted)]">
               {t("endCtaSubtitle")}
             </p>
           </div>
           <a
             href={href}
-            className="btn-primary inline-flex h-12 w-full shrink-0 items-center justify-center px-8 text-sm sm:min-w-[200px] sm:w-auto"
+            className="btn-primary inline-flex h-[52px] w-full shrink-0 items-center justify-center px-[22px] text-base sm:w-auto"
           >
             {t("endCtaButton")}
           </a>

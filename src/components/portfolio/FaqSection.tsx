@@ -12,37 +12,35 @@ export async function FaqSection() {
     <section
       id="faq"
       aria-labelledby="faq-heading"
-      className="scroll-mt-24 border-t border-[var(--border-subtle)] py-12 sm:py-16 lg:py-20 xl:scroll-mt-28"
+      className="scroll-mt-24 border-t border-[var(--border-subtle)] xl:scroll-mt-28"
     >
-      <div className="page-container">
+      <div className="page-container section-y">
         <MotionReveal>
-          <p className="mb-3 text-xs font-medium uppercase tracking-[0.18em] text-[var(--text-muted)]">
-            {t("title")}
-          </p>
+          <p className="section-label">{t("title")}</p>
           <h2
             id="faq-heading"
-            className="max-w-2xl font-display text-pretty text-2xl font-medium tracking-tight text-[var(--text-primary)] sm:text-3xl"
+            className="mt-6 max-w-[22ch] text-balance font-display text-[clamp(32px,3.8vw,50px)] font-normal leading-[1.08] tracking-[-0.02em]"
           >
             {t("subtitle")}
           </h2>
         </MotionReveal>
 
-        <div className="mx-auto mt-8 max-w-3xl divide-y divide-[var(--border-subtle)] border-y border-[var(--border-subtle)] sm:mt-10">
+        <div className="mt-12 max-w-[68ch] border-t border-[var(--text-primary)]">
           {items.map((item, index) => (
             <MotionReveal key={item.question} delay={index * 40}>
-              <details className="group py-1 sm:py-1.5">
-                <summary className="cursor-pointer list-none rounded-lg py-3 text-sm font-semibold text-[var(--text-primary)] marker:content-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--focus-ring)] sm:py-4 [&::-webkit-details-marker]:hidden">
+              <details className="group border-b border-[var(--border-subtle)]">
+                <summary className="cursor-pointer list-none py-4 text-[17px] marker:content-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--focus-ring)] [&::-webkit-details-marker]:hidden">
                   <span className="flex items-start justify-between gap-3">
                     <span className="text-pretty pr-1">{item.question}</span>
                     <span
                       aria-hidden
-                      className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg text-[var(--text-muted)] transition group-open:rotate-45"
+                      className="num mt-0.5 text-[var(--text-muted)] transition group-open:text-[var(--accent-ink)]"
                     >
-                      +
+                      {String(index + 1).padStart(2, "0")}
                     </span>
                   </span>
                 </summary>
-                <p className="pb-3 pr-2 text-pretty text-sm leading-relaxed text-[var(--text-secondary)] sm:pb-4 sm:pr-10">
+                <p className="m-0 pb-5 pr-10 text-pretty text-[15px] leading-relaxed text-[var(--text-muted)]">
                   {item.answer}
                 </p>
               </details>

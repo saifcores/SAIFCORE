@@ -86,6 +86,7 @@ export default async function LicensePage({ params }: Props) {
         tabIndex={-1}
       >
         <PageHeader
+          kicker={t("kicker")}
           title={t("title")}
           subtitle={t("intro")}
           backLabel={t("backToHome")}

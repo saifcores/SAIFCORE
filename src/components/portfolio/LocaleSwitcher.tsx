@@ -15,7 +15,7 @@ export function LocaleSwitcher({ labels, navLabel }: Props) {
 
   return (
     <div
-      className="flex h-8 overflow-hidden rounded-md border border-[var(--border-subtle)] font-mono text-xs"
+      className="flex h-9 overflow-hidden rounded-[6px] border border-[var(--border-strong)] font-mono text-xs"
       role="group"
       aria-label={navLabel}
     >
@@ -32,10 +32,10 @@ export function LocaleSwitcher({ labels, navLabel }: Props) {
             href={href}
             lang={loc}
             aria-current={active ? "page" : undefined}
-            className={`inline-flex h-full items-center px-2.5 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[var(--focus-ring)] ${
+            className={`inline-flex h-full min-w-10 items-center justify-center px-2.5 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[var(--focus-ring)] ${
               active
-                ? "bg-[var(--bg-card)] text-[var(--text-primary)]"
-                : "bg-transparent text-[var(--text-muted)] hover:text-[var(--text-primary)]"
+                ? "bg-[var(--text-primary)] text-[var(--bg-base)]"
+                : "bg-transparent text-[var(--text-primary)] hover:text-[var(--accent-ink)]"
             }`}
             onClick={(event) => {
               const suffix = `${window.location.search}${window.location.hash}`;
