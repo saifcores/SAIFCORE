@@ -746,7 +746,12 @@
         "impact": "Personal finance for UEMOA on a double-entry, append-only ledger in XOF, fed by SMS, notifications and statements where open banking doesn’t exist.",
         "href": "",
         "linkLabel": "Read case study",
-        "stacks": ["Double-entry ledger", "XOF", "SMS ingest", "Dedup"],
+        "stacks": [
+          "Double-entry ledger",
+          "XOF",
+          "SMS ingest",
+          "Dedup"
+        ],
         "status": "Lab · in development",
         "metrics": [
           {
@@ -834,7 +839,7 @@
         "title": "Payment Platform Disaster Lab",
         "market": "XOF · Dual PSP · Distributed",
         "scope": "international",
-        "problem": "Happy-path payment APIs are easy. The hard cases start when a PSP times out (captured or not?), the client retries after an HTTP timeout, a webhook arrives three times, a Kafka consumer dies while events pile up, or a deploy breaks 20% of traffic — perceived availability and financial correctness diverge.",
+        "problem": "Payment APIs are easy on the happy path. The hard cases: a provider times out (did it charge or not?), a client retries, a webhook arrives three times, a consumer dies while events pile up, or a deploy breaks part of the traffic.",
         "solution": "Production / resilience engineering lab around a distributed payment platform: multi-service Spring Boot, dual PSP simulators, transactional outbox, and an SRE control center — proving no payment lost and none processed twice under partial failure.",
         "architecture": "API Gateway (JWT + correlation) → payment-service (state machine, idempotency, outbox) → dual PSP simulators with Resilience4j; Postgres per service, Kafka + Schema Registry; React control center to inject chaos and observe recovery.",
         "security": "Keycloak identity outside the business path; JWT at the gateway; X-Correlation-Id end-to-end; chaos admin endpoints scoped to PSP simulators.",
@@ -865,7 +870,7 @@
         ],
         "tradeoffs": "Correctness before “API always 200” — more payments in IN_RECONCILIATION and mandatory recon, in exchange for zero double capture on timeout.",
         "bankingOutcome": "Direct signal for payment platforms: distinguish certain PSP failure from uncertainty; idempotency, state machine, and reconciliation as first-class — not ops afterthoughts.",
-        "impact": "P0–P2 delivered: Compose stack, payment-service with idempotency and outbox, dual PSP + safe failover vs IN_RECONCILIATION, SRE control center. Disaster scenarios D1–D10 documented.",
+        "impact": "Built: full local stack, a payment service with idempotency and outbox, two simulated providers with safe failover (unclear payments go to reconciliation instead of being retried blindly), and a control center to inject failures. Ten failure scenarios documented.",
         "href": "https://github.com/saifcores/payment-platform-disaster-lab",
         "linkLabel": "View on GitHub",
         "stacks": [
@@ -877,7 +882,7 @@
           "React",
           "Resilience4j"
         ],
-        "status": "Lab · P0–P2 shipped",
+        "status": "Lab · first three phases shipped",
         "metrics": [
           {
             "value": "0",
@@ -941,7 +946,13 @@
         "impact": "Wave, Orange Money, and Free Money behind one contract — adapters, Redis idempotency, and Kafka settlement events proven on ENG FinTech delivery. Packaged SDK surface stays internal.",
         "href": "",
         "linkLabel": "",
-        "stacks": ["Java", "Spring Boot", "Redis", "Kafka", "PostgreSQL"],
+        "stacks": [
+          "Java",
+          "Spring Boot",
+          "Redis",
+          "Kafka",
+          "PostgreSQL"
+        ],
         "status": "Production patterns · ENG · confidential",
         "metrics": [
           {
@@ -1062,7 +1073,7 @@
         ],
         "tradeoffs": "A public simulator proves wallet/ledger correctness under failure without client confidentiality — at the cost of never claiming production float, live PSP SLAs, or a licensed EMI.",
         "bankingOutcome": "Direct signal for UEMOA wallet and payments work: double-entry correctness, P2P fees, KYC tiers, reconciliation coverage, and timeout-as-uncertainty — on rails that stay simulated until a real mandate exists.",
-        "impact": "Milestones M0–M4 shipped: monorepo + CI, pure-Java ledger domain with property tests, PostgreSQL posting API, RabbitMQ outbox, and wallet context (KYC tiers, limits, fees, P2P). M5–M10 (gateway, simulators, payment sagas, recon, back-office, load) remain on the public roadmap.",
+        "impact": "First five milestones shipped: monorepo and CI, a pure-Java ledger with property tests, a PostgreSQL posting API, a RabbitMQ outbox, and wallet rules (KYC tiers, limits, fees, transfers). Gateway, simulators, payment sagas, reconciliation, back-office and load tests remain on the public roadmap.",
         "href": "https://github.com/saifcores/SenWallet",
         "linkLabel": "View on GitHub",
         "stacks": [
@@ -1075,7 +1086,7 @@
           "ArchUnit",
           "Testcontainers"
         ],
-        "status": "Lab · M0–M4 shipped",
+        "status": "Lab · first five milestones shipped",
         "metrics": [
           {
             "value": "M0–M4",
@@ -1099,7 +1110,7 @@
         "scope": "regional",
         "problem": "West African retail investors face a BRVM market that is hard to read as a beginner: listed companies, dated quotes, financial statements, and portfolio decisions sit across scattered sources — with no safe place to learn and simulate before real capital is at risk.",
         "solution": "Personal open lab: a BRVM learning and analysis platform for UEMOA. Education-first academy, market watch, company explorer, and a virtual portfolio simulator — on dated, sourced data. No real brokerage orders and no personalized investment advice.",
-        "architecture": "Target modular monolith: Next.js / React / TypeScript frontend; Java 21 / Spring Boot 3+ API with Spring Modulith domains (identity, academy, market, company, analytics, portfolio, dividend, journal); PostgreSQL; Spring Batch imports; Docker Compose for a reproducible local stack.",
+        "architecture": "Target modular design: React / Vite / TypeScript frontend; TypeScript API with Prisma on PostgreSQL; separate domains for academy, market, company, analytics, portfolio and journal. Early stage: most modules are still being built.",
         "security": "Spring Security for authentication and authorization; personal-first scope before any public multi-user exposure; no custody of third-party funds.",
         "scale": "Single modular deploy keeps MVP simple; Redis only if caching proves necessary; Spring Batch for imports and batch jobs; CI via GitHub Actions.",
         "architectureFlow": [
@@ -1107,7 +1118,7 @@
           "Import & validation",
           "Market / company modules",
           "PostgreSQL",
-          "Spring Boot API → Next.js"
+          "TypeScript API → React"
         ],
         "constraints": [
           "No real brokerage orders or SGI transactional connectivity.",
@@ -1127,10 +1138,6 @@
           {
             "title": "Virtual portfolio only",
             "body": "Simulate buys and sells without real money so learning stays safe until a real mandate exists."
-          },
-          {
-            "title": "Modular monolith first",
-            "body": "Spring Modulith domains keep the codebase deployable as one app while preserving clear bounded contexts."
           }
         ],
         "tradeoffs": "A personal MVP proves BRVM education and analysis UX without market-data licensing claims or live brokerage rails — at the cost of staying framing/MVP until imports, academy content, and simulator rules are shipped and validated in personal use.",
@@ -1139,16 +1146,13 @@
         "href": "https://github.com/saifcores/brvm-intelligence",
         "linkLabel": "View on GitHub",
         "stacks": [
-          "Next.js",
-          "React",
           "TypeScript",
-          "Java 21",
-          "Spring Boot",
-          "Spring Modulith",
-          "PostgreSQL",
-          "Docker"
+          "React",
+          "Vite",
+          "Prisma",
+          "PostgreSQL"
         ],
-        "status": "Lab · MVP framing",
+        "status": "In progress · lab",
         "metrics": [
           {
             "value": "MVP",
@@ -1299,7 +1303,7 @@
           "ArchUnit",
           "Testcontainers"
         ],
-        "status": "Lab · MVP framing",
+        "status": "In progress · lab",
         "metrics": [
           {
             "value": "MVP",
@@ -1323,9 +1327,9 @@
         "scope": "international",
         "problem": "A multi-entity banking group and its partners needed one entry point to payment providers and internal services — without exposing fragile core systems. Patterns drawn from Synapse consultant delivery for Bank of Africa Group subsidiaries.",
         "solution": "Gateway for auth, routing, rate limits, and provider orchestration behind versioned REST APIs.",
-        "architecture": "Spring Cloud Gateway + domain microservices; Kafka for domain events; Jasper/reporting decoupled from transactional path.",
+        "architecture": "Gateway layer in front of domain microservices; versioned REST contracts; JWT / RBAC checked at the entry point; reporting (JasperReports) kept off the transactional path.",
         "security": "JWT at edge, RBAC, input validation before core contact, full request audit logging.",
-        "scale": "Stateless gateway tier; Kafka absorbs analytics peaks without blocking payments.",
+        "scale": "Stateless gateway tier that scales horizontally; reporting runs apart from payment traffic.",
         "architectureFlow": [
           "Partners",
           "API Gateway",
@@ -1341,12 +1345,8 @@
         ],
         "decisions": [
           {
-            "title": "Gateway as boundary",
+            "title": "One entry point",
             "body": "Centralize authentication, rate limits, validation, and routing before any internal system contact."
-          },
-          {
-            "title": "Decoupled events",
-            "body": "Publish business events outside the transactional path for reporting and observability."
           },
           {
             "title": "Versioned partner contracts",
@@ -1354,15 +1354,22 @@
           },
           {
             "title": "Reporting off the hot path",
-            "body": "Decouple Jasper/analytics via Kafka so payment and partner calls are not blocked by report generation."
+            "body": "Run JasperReports generation apart from payment and partner calls so reports never slow them down."
           }
         ],
         "tradeoffs": "The gateway becomes a critical governance point; it needs discipline around versioning, monitoring, and access policies.",
         "bankingOutcome": "Aligned with multi-subsidiary banking delivery: API governance, core protection, flow auditability, and faster partner onboarding across group entities.",
-        "impact": "Patterns from Synapse delivery for 11+ Bank of Africa Group subsidiaries: gateway as the boundary, versioned partner contracts, JWT/RBAC at the edge, core systems kept off the public internet.",
+        "impact": "Patterns from Synapse work for 11+ Bank of Africa Group subsidiaries: one gateway as the only entry point, versioned partner contracts, JWT/RBAC at the edge, core systems kept off the public internet.",
         "href": "",
         "linkLabel": "",
-        "stacks": ["Spring Cloud", "Kafka", "PostgreSQL", "Docker", "AWS"],
+        "stacks": [
+          "Java",
+          "Spring Boot",
+          "Microservices",
+          "REST APIs",
+          "Docker",
+          "Kubernetes"
+        ],
         "status": "Production patterns · Synapse · confidential",
         "metrics": [
           {
@@ -2428,29 +2435,41 @@
   "selectedWork": {
     "label": "02 — Selected work",
     "title": "Decisions, trade-offs, and what I’d change.",
-    "filterAria": "Filter by sector",
-    "filterAll": "All",
-    "filter": {
-      "fintech": "Fintech",
-      "markets": "Capital markets",
-      "commerce": "Commerce",
-      "public": "Public sector",
-      "learning": "Learning"
-    },
-    "emptyFilter": "Nothing in this category yet.",
     "labels": {
-      "client": "Client work",
-      "product": "Product",
-      "case": "Case study",
-      "concept": "Concept",
-      "lab": "Lab"
+      "confidential": "Confidential",
+      "live": "Live",
+      "lab": "Lab",
+      "inProgress": "In progress"
     },
-    "sectors": {
-      "fintech": "Fintech",
-      "markets": "Capital markets",
-      "commerce": "Commerce · SME",
-      "public": "Public sector",
-      "learning": "Learning"
+    "fieldProblem": "Problem",
+    "fieldRole": "My role",
+    "fieldResult": "Result",
+    "fieldStack": "Stack",
+    "cards": {
+      "unified-api-gateway": {
+        "problem": "A banking group with 11+ subsidiaries needed one secure entry point for partners and payment providers, without exposing its core systems.",
+        "role": "Backend engineer, consultant through Synapse Groupe: API contracts, security at the entry point, integration services.",
+        "result": "Partners connect through versioned REST APIs; authentication and access rules are checked at the gateway; core systems stay off the public internet.",
+        "stack": "Java · Spring Boot · Microservices · REST APIs · Docker · Kubernetes"
+      },
+      "ecom-360-pme": {
+        "problem": "Small retailers in West Africa ran their shops on notebooks and spreadsheets: cash errors, unknown stock, end-of-day totals rebuilt by hand.",
+        "role": "Built and operates it end to end: backend, payments and product scope.",
+        "result": "Live with 10+ merchants in Senegal and West Africa. Wave and Orange Money on every sale, exports ready for the accountant.",
+        "stack": "Spring Boot · PostgreSQL · React · Wave · Orange Money"
+      },
+      "payment-platform-disaster-lab": {
+        "problem": "Payment systems break in the messy cases: a provider times out, a client retries, a webhook arrives three times.",
+        "role": "Sole engineer: design, code and failure scenarios. A public lab, not client work.",
+        "result": "Shows that no payment is lost or charged twice when a provider fails. Unclear payments go to reconciliation instead of a blind retry. Ten failure scenarios documented.",
+        "stack": "Java 21 · Spring Boot · Kafka · PostgreSQL · Resilience4j · React"
+      },
+      "senwallet": {
+        "problem": "A digital wallet must keep every balance correct while top-ups, cash-outs and transfers run at the same time.",
+        "role": "Sole engineer. An open simulation, not client work.",
+        "result": "Ledger, posting API and wallet rules (limits, fees, transfers) built and tested. The rest of the roadmap is public.",
+        "stack": "Java · Spring Boot · PostgreSQL · RabbitMQ · Testcontainers"
+      }
     }
   },
   "howIWork": {

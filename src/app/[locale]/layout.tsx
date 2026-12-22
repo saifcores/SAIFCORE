@@ -168,7 +168,6 @@ export default async function LocaleLayout({
             actionBar: messages.actionBar,
             theme: messages.theme,
             error: messages.error,
-            selectedWork: messages.selectedWork,
             featuredProjects: messages.featuredProjects,
           }}
         >
