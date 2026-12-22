@@ -11,11 +11,13 @@ Locale resolution lives in [`src/server/resume.ts`](../src/server/resume.ts).
 
 ## Positioning
 
-- **Headline:** Senior Backend Engineer | Java · Spring Boot · Distributed Systems · Banking & Payments
+- **Headline:** Senior Backend Engineer, Payments & Banking | Java · Spring Boot · Kafka · PostgreSQL · AWS · Docker · Kubernetes
 - **Tone:** senior through scope and impact (ownership, API contracts, production reliability) — not a fake “Architect” title
 - **Audience:** ATS parsers, recruiters, founders/CTOs seeking payment & banking backend partners
 - **Collaboration signal:** freelance delivery, contract engineering, technical & architecture review (aligned with portfolio engagements)
 - **Career arc:** Backend Engineer → Senior Backend Engineer on current banking platforms role
+- **Roles, companies, dates:** must match `/experience` and LinkedIn exactly (Synapse Groupe, ENG Technologie Groupe, Mafalia, SarayaTech Senegal)
+- **Stack:** split “Used in my roles” vs “Used in my products and labs”, same lists as the site
 
 ## Content guidelines (ATS + marketable)
 
