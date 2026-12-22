@@ -84,11 +84,6 @@ export async function ContactPage({ initialIntent = "" }: Props) {
                   <a
                     href={link.href}
                     className="flex min-h-[60px] items-center justify-between gap-4 text-[15px] text-[var(--text-primary)] hover:text-[var(--accent-ink)]"
-                    aria-label={
-                      isExternal
-                        ? `${link.label} (${opensInNewTab})`
-                        : undefined
-                    }
                     {...(isDownload
                       ? { download: link.download }
                       : isMailto
@@ -98,6 +93,9 @@ export async function ContactPage({ initialIntent = "" }: Props) {
                     {link.label}
                     <span className="font-mono text-[13px] text-[var(--text-muted)]">
                       {link.hint}
+                      {isExternal ? (
+                        <span className="sr-only"> ({opensInNewTab})</span>
+                      ) : null}
                     </span>
                   </a>
                 </li>

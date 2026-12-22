@@ -88,9 +88,10 @@ export async function HomeContact() {
                   href={linkedinUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label={`LinkedIn (${opensInNewTab})`}
                 >
+                  <span className="sr-only">LinkedIn: </span>
                   Saïfoulaye Diallo ↗
+                  <span className="sr-only"> ({opensInNewTab})</span>
                 </a>
               </li>
             ) : null}
@@ -103,9 +104,10 @@ export async function HomeContact() {
                   href={githubUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label={`GitHub (${opensInNewTab})`}
                 >
+                  <span className="sr-only">GitHub: </span>
                   SaifCores ↗
+                  <span className="sr-only"> ({opensInNewTab})</span>
                 </a>
               </li>
             ) : null}

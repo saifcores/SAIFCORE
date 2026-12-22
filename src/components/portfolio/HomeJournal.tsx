@@ -61,11 +61,6 @@ export async function HomeJournal() {
                 href={article.href}
                 target={article.external ? "_blank" : undefined}
                 rel={article.external ? "noopener noreferrer" : undefined}
-                aria-label={
-                  article.external
-                    ? `${article.title} (${opensInNewTab})`
-                    : undefined
-                }
                 className="lift flex min-h-[220px] flex-col gap-4 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-card)] p-6 text-[var(--text-primary)] no-underline"
               >
                 <span className="flex justify-between font-mono text-[11px] uppercase tracking-[0.08em] text-[var(--text-muted)]">
@@ -76,6 +71,9 @@ export async function HomeJournal() {
                 </span>
                 <span className="font-display text-2xl leading-snug">
                   {article.title}
+                  {article.external ? (
+                    <span className="sr-only"> ({opensInNewTab})</span>
+                  ) : null}
                 </span>
                 <span className="mt-auto line-clamp-3 text-sm leading-snug text-[var(--text-muted)]">
                   {article.excerpt}
