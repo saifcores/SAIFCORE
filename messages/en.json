@@ -11,34 +11,30 @@
     "jsonLdServiceDescription": "Design and audit of money flows, API gateways, and distributed reliability on West African rails — including PSP corridors and multi-entity banking integrations when the problem requires it.",
     "jsonLdAvailability": "Remote worldwide",
     "jsonLdAreaServed": "Senegal, West Africa, Worldwide",
-    "keywords": "payment correctness, payment engineer, API management, West Africa rails, Java, Spring Boot, NestJS, PostgreSQL, Kubernetes, OAuth2, MongoDB, distributed systems, APIs, software architecture, banking backend, payment systems, fintech, PSP, mobile money, Wave, Orange Money, Free Money, ledger, applied AI, Bank of Africa, Senegal, Dakar, SAIFCORE",
+    "keywords": "Saïfoulaye Diallo, senior backend engineer, payments engineer, banking backend, fintech, Java, Spring Boot, Kafka, PostgreSQL, AWS, Docker, Kubernetes, microservices, mobile money, Wave, Orange Money, Bank of Africa, Dakar, Senegal, SAIFCORE",
     "manifestName": "SAIFCORE — Payment correctness · APIs",
     "manifestDescription": "Portfolio — payment correctness, API management, and West Africa rails for fintech, banking, and products.",
     "knowsAbout": [
       "Java",
       "Spring Boot",
-      "NestJS",
-      "Backend engineering",
-      "Software architecture",
-      "Distributed systems",
-      "APIs",
-      "PostgreSQL",
-      "Kubernetes",
-      "OAuth2",
-      "MongoDB",
-      "Cloud-native architectures",
-      "Enterprise platforms",
-      "Banking systems",
-      "Payment infrastructure",
-      "FinTech",
+      "Spring Security",
       "Apache Kafka",
-      "Microservices",
+      "PostgreSQL",
+      "MySQL",
       "AWS",
+      "Docker",
+      "Kubernetes",
+      "Microservices",
+      "REST APIs",
+      "OAuth2",
+      "Backend engineering",
+      "Payment systems",
+      "Banking systems",
       "Mobile money",
-      "PSPs",
-      "Double-entry ledger",
+      "Wave",
+      "Orange Money",
       "Payment reconciliation",
-      "Applied AI for payment operations"
+      "Double-entry ledger"
     ],
     "langFrench": "French",
     "langEnglish": "English"
@@ -239,8 +235,8 @@
       },
       {
         "kicker": "Direction",
-        "title": "Software architecture & applied AI",
-        "body": "Technical leadership and AI-assisted payment ops on controlled data. A direction I am building — not a shipped client product."
+        "title": "Software architecture & technical leadership",
+        "body": "Architecture reviews, decision records and code reviews, so a team can own what was built."
       }
     ]
   },
@@ -257,7 +253,7 @@
   "expertise": {
     "label": "Expertise",
     "title": "Three pillars — payments, APIs, reliability.",
-    "lead": "Three pillars — payment correctness, API management, distributed reliability — on a backend foundation. AI stays a direction, not a shipped product.",
+    "lead": "Three pillars — payment correctness, API management, distributed reliability — on a backend foundation.",
     "proofBadge": "Proof",
     "foundationBadge": "Foundation",
     "directionBadge": "Direction",
@@ -277,7 +273,7 @@
           "PSP timeout treated as failure",
           "Gaps between ledger and statements"
         ],
-        "stack": "Redis (idempotency) · Kafka (settlement) · double-entry ledger · Wave · OM · Free Money",
+        "stack": "Redis (idempotency) · Kafka (settlement) · double-entry ledger · Wave · OM",
         "evidence": "Double-Entry Ledger Platform",
         "caseId": "double-entry-ledger-platform"
       },
@@ -305,7 +301,7 @@
           "Outages without diagnosis",
           "Unsafe failover"
         ],
-        "stack": "Kafka · outbox · OpenTelemetry · Prometheus/Grafana",
+        "stack": "Kafka · outbox · Resilience4j · Prometheus",
         "evidence": "Payment Platform Disaster Lab",
         "caseId": "payment-platform-disaster-lab"
       },
@@ -322,31 +318,16 @@
         "stack": "Java · Spring Boot · PostgreSQL · JPA/Flyway",
         "evidence": "Ecom 360 PME",
         "caseId": "ecom-360-pme"
-      },
-      {
-        "num": "05",
-        "title": "Applied AI",
-        "short": "Anomaly investigation on controlled data, with an audit trail. A direction — not a shipped client product.",
-        "long": "I am exploring AI-assisted payment operations: explain a break, keep the decision traceable, and stay on data I control. This is not an agent offering shipped to production.",
-        "problems": [
-          "Reconciliation breaks with no explanation",
-          "Investigations that stay fully manual",
-          "Ops decisions that cannot be audited"
-        ],
-        "stack": "Controlled data · audit trail · payment ops",
-        "evidence": "Architecture lab",
-        "caseId": "payment-platform-disaster-lab",
-        "evidenceHref": "/lab"
       }
     ]
   },
   "expertisePage": {
     "metaTitle": "Expertise | Payments, APIs, reliability | SAIFCORE",
-    "metaDescription": "Three pillars — payment correctness, API management, distributed reliability — on a backend foundation, plus an applied-AI direction. Each tied to real work.",
+    "metaDescription": "Three pillars — payment correctness, API management, distributed reliability — on a backend foundation. Each tied to real work.",
     "kicker": "Expertise · Proof",
     "tocLabel": "On this page",
     "title": "The problems I solve, and the proof behind them.",
-    "subtitle": "Three commercial pillars, a backend foundation, and AI as a direction — not a shipped product. Each domain links a class of problem to real work.",
+    "subtitle": "Three pillars on a backend foundation. Each domain links a class of problem to real work.",
     "backToHome": "Back to home",
     "endCtaTitle": "Need this on a payment, API, or reliability problem?",
     "endCtaSubtitle": "Share the failure mode and constraints — I’ll reply with fit and a next step.",
@@ -395,7 +376,7 @@
   },
   "labPage": {
     "metaTitle": "Architecture Lab | Reference designs & ADRs | SAIFCORE",
-    "metaDescription": "Open labs for payment orchestration, dual PSP, and the ledger. Illustrative material — nothing here describes a client production system. Applied AI is a direction, not a shipped product.",
+    "metaDescription": "Open labs for payment orchestration, dual PSP, and the ledger. Illustrative material — nothing here describes a client production system.",
     "label": "Architecture Lab",
     "title": "What I can show without a client NDA.",
     "subtitle": "Open labs for payment orchestration, dual PSP, and the ledger. Nothing here describes a client production system.",
@@ -523,7 +504,7 @@
     "focus": "focus",
     "focusValue": "Payment correctness · PSPs · APIs · West Africa rails",
     "stack": "stack",
-    "stackValue": "Java · Spring Boot · NestJS · Kafka",
+    "stackValue": "Java · Spring Boot · Kafka · PostgreSQL",
     "location": "location",
     "locationValue": "Dakar · remote worldwide",
     "languages": "languages",
@@ -549,7 +530,7 @@
       },
       {
         "question": "Can you work inside regulated banking or payment environments?",
-        "answer": "Yes. Experience includes Synapse delivery for Bank of Africa Group platforms, payment and PSP integrations (Wave, Orange Money, Free Money), audit-friendly trails, and production ownership where compliance and reliability matter. Applied AI for payment operations is a direction, not an offering shipped into a regulated environment."
+        "answer": "Yes. Experience includes Synapse delivery for Bank of Africa Group platforms, payment and PSP integrations (Wave, Orange Money, Free Money), audit-friendly trails, and production ownership where compliance and reliability matter."
       },
       {
         "question": "Who actually does the work?",
@@ -566,96 +547,61 @@
     ]
   },
   "techStack": {
-    "title": "Production stack",
-    "subtitle": "Backend, payments, PSPs, and an AI direction — Java and Spring in production. Banking and payments remain the deepest proof.",
+    "title": "Technology stack",
+    "subtitle": "Java and Spring Boot at work. Products and labs listed separately.",
     "categories": [
       {
-        "label": "Backend",
+        "label": "Used in my roles",
         "items": [
-          "Java (8–21)",
+          "Java",
           "Spring Boot",
+          "Spring Data",
           "Spring Security",
-          "Spring Cloud",
-          "Spring Data JPA",
-          "Flyway",
-          "Node.js / NestJS"
+          "REST APIs",
+          "Microservices",
+          "Apache Kafka",
+          "PostgreSQL",
+          "MySQL",
+          "AWS",
+          "Docker",
+          "Kubernetes",
+          "GitLab CI/CD",
+          "OAuth2",
+          "JWT",
+          "JasperReports",
+          "Angular",
+          "TypeScript"
         ]
       },
       {
-        "label": "Payments & FinTech",
+        "label": "Used in my products and labs",
+        "items": [
+          "RabbitMQ",
+          "Redis",
+          "Spring Modulith",
+          "Spring Cloud Gateway",
+          "Flyway",
+          "Resilience4j",
+          "Keycloak",
+          "Testcontainers",
+          "Prometheus",
+          "Grafana",
+          "React"
+        ]
+      },
+      {
+        "label": "Payment patterns",
         "items": [
           "Idempotency",
           "Reconciliation",
           "Double-entry ledger",
-          "Settlement",
+          "Transactional outbox",
           "State machines",
-          "Outbox",
-          "Maker/checker"
-        ]
-      },
-      {
-        "label": "PSPs",
-        "items": [
+          "Maker/checker",
+          "Webhook verification (HMAC)",
           "Wave",
-          "Orange Money",
-          "Free Money",
-          "Adapters",
-          "HMAC webhooks",
-          "Dual PSP",
-          "Safe failover",
-          "Resilience4j"
+          "Orange Money"
         ]
-      },
-      {
-        "label": "AI (direction)",
-        "items": [
-          "Anomaly investigation",
-          "Controlled data",
-          "Audit trail",
-          "Assisted payment ops"
-        ]
-      },
-      {
-        "label": "Data & messaging",
-        "items": [
-          "PostgreSQL",
-          "Oracle",
-          "MySQL",
-          "MongoDB",
-          "Redis",
-          "Apache Kafka",
-          "RabbitMQ"
-        ]
-      },
-      {
-        "label": "Delivery",
-        "items": [
-          "Docker",
-          "Kubernetes",
-          "AWS",
-          "Terraform",
-          "GitLab CI/CD",
-          "GitHub Actions",
-          "Jenkins",
-          "OpenAPI"
-        ]
-      },
-      {
-        "label": "Security & APIs",
-        "items": [
-          "REST",
-          "JWT",
-          "OAuth2",
-          "HMAC",
-          "RBAC",
-          "OWASP",
-          "OpenTelemetry",
-          "Prometheus/Grafana"
-        ]
-      },
-      {
-        "label": "Product UI",
-        "items": ["TypeScript", "Angular", "React", "Next.js"]
       }
     ]
   },
@@ -1603,7 +1549,7 @@
     "p3": "I deliver banking and payment platforms for Bank of Africa Group as a consultant through Synapse. Before that: payment products at ENG Technologie Groupe — Wave, Orange Money, and Free Money corridors under real PSP behavior — and SME SaaS at Mafalia.",
     "p4": "Good software is the right decisions: simplicity over unnecessary complexity, reliability over short-term fixes, and business impact over technical vanity.",
     "p5": "Open to remote Senior Backend, Payments, or Tech Lead roles, and to freelance payment-integration or API work — UEMOA operators and teams entering mobile-money-first markets.",
-    "p6": "Outside delivery I publish open labs and write from production constraints. Applied AI for payment operations is a direction I am building — not a shipped client product.",
+    "p6": "Outside work I publish open labs and write from production constraints.",
     "collaboration": "Best fit: hiring managers and operators who already know payments, APIs, or reliability are the core of the work — not a side ticket.",
     "focusTagsTitle": "Focus",
     "focusTags": [
@@ -1618,8 +1564,7 @@
       "Distributed systems",
       "Kafka",
       "AWS",
-      "Software architecture",
-      "Applied AI"
+      "Software architecture"
     ],
     "cardRole": "Payment & API engineer",
     "cardTagline": "Dakar · West Africa rails · Remote worldwide",
@@ -1815,8 +1760,8 @@
   },
   "depthTeaser": {
     "title": "Where I step in",
-    "heading": "Backend, payments, PSPs, and an AI direction.",
-    "body": "Each domain is tied to proof. AI is a direction I am building, not a shipped client product.",
+    "heading": "Backend, payments, and payment providers.",
+    "body": "Each domain is tied to proof you can check.",
     "cta": "See the domains"
   },
   "cta": {
@@ -2245,8 +2190,8 @@
     "title": "Experience",
     "subtitle": "Senior Backend Engineer, Payments & Banking. Four roles since December 2021, from banking platforms to mobile money and SaaS.",
     "backToHome": "Back to Home",
-    "skillsTitle": "Production Technology Stack",
-    "skillsSubtitle": "Backend, payments, PSPs, delivery — and an applied-AI direction, not a buzzword list.",
+    "skillsTitle": "Technology stack",
+    "skillsSubtitle": "What I used at work, and what I used in my own products and labs.",
     "midCtaTitle": "Need the CV, or a role brief?",
     "midCtaSubtitle": "These roles are the document. I reply within two business days.",
     "midCtaSecondary": "Contact",
@@ -2257,92 +2202,57 @@
   "skillsMatrix": {
     "groups": [
       {
-        "label": "Backend",
+        "label": "Used in my roles",
         "items": [
-          "Java (8–21)",
+          "Java",
           "Spring Boot",
+          "Spring Data",
           "Spring Security",
-          "Spring Cloud",
-          "Spring Data JPA",
-          "Flyway",
-          "Node.js / NestJS"
+          "REST APIs",
+          "Microservices",
+          "Apache Kafka",
+          "PostgreSQL",
+          "MySQL",
+          "AWS",
+          "Docker",
+          "Kubernetes",
+          "GitLab CI/CD",
+          "OAuth2",
+          "JWT",
+          "JasperReports",
+          "Angular",
+          "TypeScript"
         ]
       },
       {
-        "label": "Payments & FinTech",
+        "label": "Used in my products and labs",
+        "items": [
+          "RabbitMQ",
+          "Redis",
+          "Spring Modulith",
+          "Spring Cloud Gateway",
+          "Flyway",
+          "Resilience4j",
+          "Keycloak",
+          "Testcontainers",
+          "Prometheus",
+          "Grafana",
+          "React"
+        ]
+      },
+      {
+        "label": "Payment patterns",
         "items": [
           "Idempotency",
           "Reconciliation",
           "Double-entry ledger",
-          "Settlement",
+          "Transactional outbox",
           "State machines",
-          "Outbox",
-          "Maker/checker"
-        ]
-      },
-      {
-        "label": "PSPs",
-        "items": [
+          "Maker/checker",
+          "Webhook verification (HMAC)",
           "Wave",
-          "Orange Money",
-          "Free Money",
-          "Adapters",
-          "HMAC webhooks",
-          "Dual PSP",
-          "Safe failover",
-          "Resilience4j"
+          "Orange Money"
         ]
-      },
-      {
-        "label": "AI (direction)",
-        "items": [
-          "Anomaly investigation",
-          "Controlled data",
-          "Audit trail",
-          "Assisted payment ops"
-        ]
-      },
-      {
-        "label": "Data & messaging",
-        "items": [
-          "PostgreSQL",
-          "Oracle",
-          "MySQL",
-          "MongoDB",
-          "Redis",
-          "Apache Kafka",
-          "RabbitMQ"
-        ]
-      },
-      {
-        "label": "Delivery",
-        "items": [
-          "Docker",
-          "Kubernetes",
-          "AWS",
-          "Terraform",
-          "GitLab CI/CD",
-          "GitHub Actions",
-          "Jenkins"
-        ]
-      },
-      {
-        "label": "Security & APIs",
-        "items": [
-          "OpenAPI",
-          "REST",
-          "JWT",
-          "OAuth2",
-          "HMAC",
-          "RBAC",
-          "OWASP",
-          "OpenTelemetry",
-          "Prometheus/Grafana"
-        ]
-      },
-      {
-        "label": "Product UI",
-        "items": ["TypeScript", "Angular", "React", "Next.js"]
       }
     ]
   },
