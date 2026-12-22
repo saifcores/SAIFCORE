@@ -6,14 +6,11 @@ import {
 import type { Locale } from "next-intl";
 import { Footer } from "@/components/portfolio/Footer";
 import { Hero } from "@/components/portfolio/Hero";
-import { HomeAbout } from "@/components/portfolio/HomeAbout";
 import { HomeContact } from "@/components/portfolio/HomeContact";
-import { HomeExpertiseGrid } from "@/components/portfolio/HomeExpertiseGrid";
+import { HomeExperience } from "@/components/portfolio/HomeExperience";
 import { HomeJournal } from "@/components/portfolio/HomeJournal";
-import { HomeServices } from "@/components/portfolio/HomeServices";
 import { HowIWork } from "@/components/portfolio/HowIWork";
 import { Navbar } from "@/components/portfolio/Navbar";
-import { ProofStrip } from "@/components/portfolio/ProofStrip";
 import { SelectedWork } from "@/components/portfolio/SelectedWork";
 import { fetchRecentArticles } from "@/blog/recent-articles";
 import {
@@ -184,13 +181,10 @@ export default async function Home({ params }: Props) {
         tabIndex={-1}
       >
         <Hero />
-        <ProofStrip />
-        <HomeAbout />
-        <HomeExpertiseGrid />
+        <HomeExperience />
         <SelectedWork items={[...messages.featuredProjects.items]} />
         <HowIWork />
         <HomeJournal />
-        <HomeServices />
         <HomeContact />
       </main>
       <Footer />

@@ -30,12 +30,11 @@ function writingNavItem(locale: "en" | "fr"): NavItem {
 
 function buildDesktopNav(locale: "en" | "fr"): NavItem[] {
   return [
+    { href: "/experience", labelKey: "experience" },
     { href: "/systems", labelKey: "work" },
     { href: "/expertise", labelKey: "expertise" },
-    { href: "/experience", labelKey: "experience" },
     writingNavItem(locale),
     { href: "/about", labelKey: "about" },
-    { href: "/services", labelKey: "services" },
   ];
 }
 

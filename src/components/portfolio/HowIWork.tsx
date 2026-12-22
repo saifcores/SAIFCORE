@@ -38,7 +38,7 @@ export async function HowIWork() {
           ))}
         </div>
         <Link
-          href="/services#how"
+          href="/expertise"
           className="link-more mt-10 inline-flex min-h-11"
           data-arrow
         >

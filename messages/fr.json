@@ -426,7 +426,7 @@
     ],
     "sendBrief": "Envoyer un brief de projet",
     "sendRoleBrief": "Envoyer un brief de poste",
-    "label": "07 — Contact",
+    "label": "05 — Contact",
     "send": "Envoyer le message →",
     "note": "Réponse sous 48 h en général.",
     "email": "E-mail"
@@ -1592,7 +1592,7 @@
       },
       {
         "role": "Ingénieur Logiciel — Plateforme HealthTech",
-        "company": "SarayaTech Sénégal",
+        "company": "SarayaTech Senegal",
         "client": "",
         "logo": "saraya.jpeg",
         "period": "Déc 2021 — Mai 2022",
@@ -2452,6 +2452,40 @@
       "XOF"
     ]
   },
+  "homeExperience": {
+    "label": "01 — Expérience",
+    "title": "Cinq ans de backend, surtout là où l’argent circule.",
+    "cta": "Toute l’expérience",
+    "about": "Ingénieur Java et Spring Boot basé à Dakar (UTC+0), je travaille en français et en anglais. Ce qui compte pour moi : des paiements qui se rapprochent, des APIs aux contrats clairs et des systèmes qui tombent en panne sans dégâts.",
+    "aboutLink": "À propos",
+    "expertiseLink": "Expertise en détail",
+    "roles": [
+      {
+        "dates": "Févr. 2025 – aujourd’hui",
+        "title": "Ingénieur backend senior (consultant)",
+        "company": "Synapse Groupe, client : groupe Bank of Africa",
+        "line": "Plateformes bancaires mutualisées au service de plus de 11 filiales : paiements, virements et APIs REST sécurisées."
+      },
+      {
+        "dates": "Juil. 2023 – févr. 2025",
+        "title": "Ingénieur backend, fintech et paiements",
+        "company": "ENG Technologie Groupe",
+        "line": "Backend de crédit digital : intégration de Wave et Orange Money, événements Kafka, flux de paiement rejouables sans risque."
+      },
+      {
+        "dates": "Juin 2022 – nov. 2023",
+        "title": "Ingénieur logiciel (freelance), SaaS pour PME",
+        "company": "Mafalia",
+        "line": "SaaS multi-tenant pour petites entreprises : APIs de stocks, commandes, ventes et finances."
+      },
+      {
+        "dates": "Déc. 2021 – mai 2022",
+        "title": "Ingénieur logiciel, HealthTech",
+        "company": "SarayaTech Senegal",
+        "line": "Plateforme clinique : gestion des patients, consultations et prescriptions en Java et Angular."
+      }
+    ]
+  },
   "homeAbout": {
     "label": "01 — À propos",
     "portraitAlt": "Portrait de Saïfoulaye Diallo",
@@ -2529,7 +2563,7 @@
     ]
   },
   "selectedWork": {
-    "label": "03 — Réalisations",
+    "label": "02 — Réalisations",
     "title": "Décisions, compromis, et ce que je ferais autrement.",
     "filterAria": "Filtrer par secteur",
     "filterAll": "Tous",
@@ -2557,7 +2591,7 @@
     }
   },
   "howIWork": {
-    "label": "04 — Comment je travaille",
+    "label": "03 — Ma façon de travailler",
     "title": "Quatre règles non négociables.",
     "engagementLabel": "Comment se déroule une mission",
     "engagementCta": "Comment se déroule une mission",
@@ -2600,7 +2634,7 @@
     ]
   },
   "homeJournal": {
-    "label": "05 — Écrits",
+    "label": "04 — Écrits",
     "title": "Ce que j’écris sur les rails.",
     "readAll": "Tous les écrits",
     "empty": "Rien de nouveau ici pour l’instant. L’index des écrits est à jour sur le blog.",

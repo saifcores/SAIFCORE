@@ -426,7 +426,7 @@
     ],
     "sendBrief": "Send a project brief",
     "sendRoleBrief": "Send a role brief",
-    "label": "07 — Contact",
+    "label": "05 — Contact",
     "send": "Send message →",
     "note": "Usually within 48h.",
     "email": "Email"
@@ -2442,6 +2442,40 @@
       "XOF"
     ]
   },
+  "homeExperience": {
+    "label": "01 — Experience",
+    "title": "Five years of backend work, most of it where money moves.",
+    "cta": "Full experience",
+    "about": "Java and Spring Boot engineer based in Dakar (UTC+0), working in French and English. I care about payments that reconcile, APIs with clear contracts, and systems that fail safely.",
+    "aboutLink": "About me",
+    "expertiseLink": "Expertise in detail",
+    "roles": [
+      {
+        "dates": "Feb 2025 – Present",
+        "title": "Senior Backend Engineer (Consultant)",
+        "company": "Synapse Groupe, client: Bank of Africa Group",
+        "line": "Shared banking platforms serving 11+ subsidiaries: payments, transfers and secured REST APIs."
+      },
+      {
+        "dates": "Jul 2023 – Feb 2025",
+        "title": "Backend Engineer, Fintech & Payments",
+        "company": "ENG Technologie Groupe",
+        "line": "Digital lending backend: Wave and Orange Money integrations, Kafka events, payment flows safe to retry."
+      },
+      {
+        "dates": "Jun 2022 – Nov 2023",
+        "title": "Software Engineer (Freelance), SaaS for SMEs",
+        "company": "Mafalia",
+        "line": "Multi-tenant SaaS for small businesses: inventory, orders, sales and finance APIs."
+      },
+      {
+        "dates": "Dec 2021 – May 2022",
+        "title": "Software Engineer, HealthTech",
+        "company": "SarayaTech Senegal",
+        "line": "Clinical platform: patient, consultation and prescription features in Java and Angular."
+      }
+    ]
+  },
   "homeAbout": {
     "label": "01 — About",
     "portraitAlt": "Portrait of Saïfoulaye Diallo",
@@ -2519,7 +2553,7 @@
     ]
   },
   "selectedWork": {
-    "label": "03 — Selected work",
+    "label": "02 — Selected work",
     "title": "Decisions, trade-offs, and what I’d change.",
     "filterAria": "Filter by sector",
     "filterAll": "All",
@@ -2547,7 +2581,7 @@
     }
   },
   "howIWork": {
-    "label": "04 — How I work",
+    "label": "03 — How I work",
     "title": "Four rules I don’t negotiate.",
     "engagementLabel": "How an engagement runs",
     "engagementCta": "How an engagement runs",
@@ -2590,7 +2624,7 @@
     ]
   },
   "homeJournal": {
-    "label": "05 — Writing",
+    "label": "04 — Writing",
     "title": "Notes from the rails.",
     "readAll": "All writing",
     "empty": "Nothing new here for now. The writing index on the blog is up to date.",
