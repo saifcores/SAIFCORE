@@ -4,23 +4,46 @@ export const OG_SIZE = { width: 1200, height: 630 } as const;
 
 export type OgLocale = "en" | "fr";
 
+const PAPER = "#F5F2EB";
+const INK = "#0E1116";
+const MUTED = "#5B6270";
+const RULE = "#D6CFC0";
+const ACCENT = "#A8431C";
+
 const OG_COPY: Record<
   OgLocale,
-  { alt: string; badge: string; line1: string; line2: string; line3: string }
+  {
+    alt: string;
+    eyebrow: string;
+    name: string;
+    title: string;
+    stack: string;
+    ledger: [string, string][];
+  }
 > = {
   en: {
-    alt: "SAIFCORE — Senior Backend Engineer | Production backends",
-    badge: "Senior Backend Engineer · Products & Platforms",
-    line1: "Production backends",
-    line2: "that stay",
-    line3: "correct under load",
+    alt: "Saïfoulaye Diallo — Senior Backend Engineer, Payments & Banking",
+    eyebrow: "Dakar · UTC+0",
+    name: "Saïfoulaye Diallo",
+    title: "Senior Backend Engineer, Payments & Banking",
+    stack: "Java · Spring Boot · Kafka · PostgreSQL · AWS · Docker · Kubernetes",
+    ledger: [
+      ["accepted", "debit 10 000 XOF"],
+      ["confirmed", "credit 10 000 XOF"],
+      ["settled", "balance 0"],
+    ],
   },
   fr: {
-    alt: "SAIFCORE — Ingénieur Backend Senior | Backends de production",
-    badge: "Ingénieur Backend Senior · Produits & Plateformes",
-    line1: "Backends de production",
-    line2: "qui restent",
-    line3: "corrects sous charge",
+    alt: "Saïfoulaye Diallo — Ingénieur backend senior, paiements et banque",
+    eyebrow: "Dakar · UTC+0",
+    name: "Saïfoulaye Diallo",
+    title: "Ingénieur backend senior, paiements et banque",
+    stack: "Java · Spring Boot · Kafka · PostgreSQL · AWS · Docker · Kubernetes",
+    ledger: [
+      ["accepté", "débit 10 000 XOF"],
+      ["confirmé", "crédit 10 000 XOF"],
+      ["réglé", "solde 0"],
+    ],
   },
 };
 
@@ -41,153 +64,89 @@ export function createOgImageResponse(locale: OgLocale = "en") {
         width: "100%",
         display: "flex",
         flexDirection: "column",
-        justifyContent: "center",
+        justifyContent: "space-between",
         padding: 72,
-        background: "#0A0A0A",
-        position: "relative",
-        overflow: "hidden",
+        background: PAPER,
+        color: INK,
       }}
     >
       <div
         style={{
-          position: "absolute",
-          inset: 0,
-          backgroundImage:
-            "linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px)",
-          backgroundSize: "56px 56px",
-        }}
-      />
-      <div
-        style={{
-          position: "absolute",
-          left: -160,
-          top: -120,
-          width: 520,
-          height: 520,
-          background:
-            "radial-gradient(circle at center, rgba(37,99,235,0.35) 0%, transparent 65%)",
-          borderRadius: "50%",
-        }}
-      />
-      <div
-        style={{
-          position: "absolute",
-          right: -100,
-          bottom: -100,
-          width: 400,
-          height: 400,
-          background:
-            "radial-gradient(circle at center, rgba(16,185,129,0.25) 0%, transparent 65%)",
-          borderRadius: "50%",
-        }}
-      />
-
-      <div
-        style={{
           display: "flex",
-          flexDirection: "column",
-          zIndex: 1,
-          position: "relative",
+          alignItems: "center",
+          gap: 16,
+          fontSize: 20,
+          letterSpacing: "0.14em",
+          textTransform: "uppercase",
+          color: MUTED,
         }}
       >
-        <div
-          style={{
-            display: "inline-flex",
-            alignItems: "center",
-            gap: 10,
-            fontSize: 14,
-            fontWeight: 500,
-            letterSpacing: "0.12em",
-            textTransform: "uppercase",
-            color: "#52525B",
-            marginBottom: 28,
-          }}
-        >
-          <div
-            style={{
-              width: 6,
-              height: 6,
-              borderRadius: "50%",
-              background: "linear-gradient(135deg, #2563EB, #10B981)",
-            }}
-          />
-          {copy.badge}
-        </div>
-
-        <div
-          style={{
-            fontSize: 60,
-            fontWeight: 700,
-            letterSpacing: "-0.04em",
-            color: "#FAFAFA",
-            lineHeight: 1.08,
-            marginBottom: 8,
-          }}
-        >
-          {copy.line1}
-        </div>
-        <div
-          style={{
-            fontSize: 60,
-            fontWeight: 700,
-            letterSpacing: "-0.04em",
-            color: "#FAFAFA",
-            lineHeight: 1.08,
-            marginBottom: 8,
-          }}
-        >
-          {copy.line2}
-        </div>
-        <div
-          style={{
-            fontSize: 60,
-            fontWeight: 700,
-            letterSpacing: "-0.04em",
-            background: "linear-gradient(135deg, #2563EB 0%, #10B981 100%)",
-            backgroundClip: "text",
-            color: "transparent",
-            lineHeight: 1.08,
-          }}
-        >
-          {copy.line3}
-        </div>
-
-        <div
-          style={{
-            marginTop: 36,
-            height: 4,
-            width: 160,
-            borderRadius: 4,
-            background: "linear-gradient(90deg, #2563EB, #10B981)",
-          }}
-        />
+        <div style={{ width: 40, height: 2, background: ACCENT }} />
+        {copy.eyebrow}
       </div>
 
-      <div
-        style={{
-          position: "absolute",
-          bottom: 56,
-          left: 72,
-          fontSize: 18,
-          color: "#52525B",
-          letterSpacing: "0.04em",
-        }}
-      >
-        saifcore.tech
+      <div style={{ display: "flex", flexDirection: "column" }}>
+        <div
+          style={{
+            fontSize: 92,
+            fontWeight: 700,
+            letterSpacing: "-0.03em",
+            lineHeight: 1.02,
+          }}
+        >
+          {copy.name}
+        </div>
+        <div
+          style={{
+            marginTop: 20,
+            fontSize: 40,
+            lineHeight: 1.2,
+            color: ACCENT,
+          }}
+        >
+          {copy.title}
+        </div>
+        <div style={{ marginTop: 28, fontSize: 22, color: MUTED }}>
+          {copy.stack}
+        </div>
       </div>
 
-      <div
-        style={{
-          position: "absolute",
-          bottom: 56,
-          right: 72,
-          fontSize: 18,
-          fontWeight: 700,
-          letterSpacing: "-0.01em",
-          color: "#71717A",
-        }}
-      >
-        SAIFCORE
+      <div style={{ display: "flex", alignItems: "flex-end", gap: 48 }}>
+        <div
+          style={{
+            display: "flex",
+            flexDirection: "column",
+            flex: 1,
+            borderTop: `2px solid ${INK}`,
+          }}
+        >
+          {copy.ledger.map(([state, entry]) => (
+            <div
+              key={state}
+              style={{
+                display: "flex",
+                justifyContent: "space-between",
+                padding: "10px 0",
+                borderBottom: `1px solid ${RULE}`,
+                fontSize: 18,
+                color: MUTED,
+              }}
+            >
+              <span>{state}</span>
+              <span>{entry}</span>
+            </div>
+          ))}
+        </div>
+        <div
+          style={{
+            display: "flex",
+            fontSize: 22,
+            fontWeight: 700,
+            letterSpacing: "0.02em",
+          }}
+        >
+          saifcore.tech
+        </div>
       </div>
     </div>,
     { ...OG_SIZE },

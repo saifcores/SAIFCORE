@@ -58,7 +58,7 @@ export function getContactEmail(): string | null {
 /** Display name for JSON-LD, photo alt, and visible copy. Falls back to brand. */
 export function getProfileDisplayName(): string {
   const n = process.env.NEXT_PUBLIC_PROFILE_NAME?.trim();
-  return n || "SAIFCORE";
+  return n || "Saïfoulaye Diallo";
 }
 
 /** Primary work location — used in schema.org and defaults for copy. */

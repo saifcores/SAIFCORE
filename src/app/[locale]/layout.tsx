@@ -15,7 +15,7 @@ import { StickyActionBar } from "@/components/portfolio/StickyActionBar";
 import { ThemeProvider } from "@/components/portfolio/ThemeProvider";
 import { routing } from "@/i18n/routing";
 import { buildWebSiteJsonLd } from "@/seo";
-import { getBlogIndexUrl, getSiteUrl } from "@/site";
+import { getBlogIndexUrl, getProfileDisplayName, getSiteUrl } from "@/site";
 
 const fraunces = Fraunces({
   variable: "--font-fraunces",
@@ -129,7 +129,7 @@ export default async function LocaleLayout({
   const blogIndexUrl = getBlogIndexUrl(contentLoc);
 
   const websiteJsonLd = buildWebSiteJsonLd(locale, {
-    name: "SAIFCORE",
+    name: getProfileDisplayName(),
     description: tMeta("description"),
     blogUrl: blogIndexUrl,
   });

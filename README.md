@@ -1,8 +1,8 @@
 # SAIFCORE
 
-Bilingual portfolio and lead-generation site for **SAIFCORE** — payment correctness, APIs, and West Africa rails (Wave, Orange Money, Free Money, multi-entity banking APIs). Built with **Next.js 16**, **React 19**, and **next-intl** (English / French).
+Bilingual portfolio of **Saïfoulaye Diallo** (published as **SAIFCORE**), Senior Backend Engineer, Payments & Banking — Java, Spring Boot, banking platforms and mobile-money integrations. Built with **Next.js 16**, **React 19**, and **next-intl** (English / French).
 
-**Positioning:** Senior backend / payments / tech-lead seats and freelance briefs where money flows must stay correct under failure
+**Positioning:** Senior backend and payments roles (remote from Dakar, or relocation) first; payment-integration clients second.
 
 ---
 
@@ -200,7 +200,7 @@ Middleware: [`src/proxy.ts`](src/proxy.ts) (next-intl).
 
 ### Positioning
 
-Do **not** invent metrics or lead H1 / `<title>` / OG as generic “Senior Backend Engineer”. Prefer payment-correctness claims. See [`saifcore-alignment-prompt.md`](saifcore-alignment-prompt.md).
+Recruiters first. Title everywhere: **Senior Backend Engineer, Payments & Banking** / **Ingénieur backend senior, paiements et banque**. Roles, companies and dates must match `/experience`, the CV (`cv/`) and LinkedIn. Do **not** invent metrics or technologies; the open-to-work line lives in one key per language (`common.availabilityStatus`).
 
 ### LinkedIn (owner paste)
 

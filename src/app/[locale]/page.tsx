@@ -68,22 +68,10 @@ export default async function Home({ params }: Props) {
       { "@type": "Language", name: t("langEnglish"), alternateName: "en" },
     ],
     knowsAbout: [...messages.meta.knowsAbout],
-    alumniOf: {
-      "@type": "CollegeOrUniversity",
-      name: "Université numérique Cheikh Hamidou KANE (UN-CHK)",
-    },
     address: {
       "@type": "PostalAddress",
       addressLocality: loc.city,
       addressCountry: loc.countryCode,
-    },
-    jobLocation: {
-      "@type": "Place",
-      address: {
-        "@type": "PostalAddress",
-        addressLocality: loc.city,
-        addressCountry: loc.countryCode,
-      },
     },
     worksFor: {
       "@type": "Organization",
@@ -98,11 +86,7 @@ export default async function Home({ params }: Props) {
     name: t("ogTitle"),
     description: t("description"),
     inLanguage: locale === "fr" ? "fr-FR" : "en-US",
-    isPartOf: {
-      "@type": "WebSite",
-      name: "SAIFCORE",
-      url: siteUrl,
-    },
+    isPartOf: { "@id": `${homeUrl}#website` },
     about: { "@id": personId },
     mainEntity: { "@id": personId },
   };
