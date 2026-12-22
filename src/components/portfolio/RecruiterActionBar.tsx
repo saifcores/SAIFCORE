@@ -83,10 +83,19 @@ export async function RecruiterActionBar({
         </>
       ) : null}
 
+      {variant === "recruiter" ? (
+        <Link
+          href={{ pathname: "/contact", query: { intent: "hiring" } }}
+          className="btn-outline inline-flex min-h-11 w-full items-center justify-center px-5 text-sm xs:w-auto"
+        >
+          {tNav("contact")}
+        </Link>
+      ) : null}
+
       {variant === "balanced" ? (
         <>
           <Link
-            href="/contact"
+            href={{ pathname: "/contact", query: { intent: "hiring" } }}
             className="btn-primary inline-flex min-h-11 w-full items-center justify-center px-5 text-sm xs:w-auto"
           >
             {tNav("contact")}

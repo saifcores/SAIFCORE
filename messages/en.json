@@ -46,7 +46,8 @@
     "home": "Home",
     "opensInNewTab": "opens in new tab",
     "backToTop": "Back to top",
-    "availabilityStatus": "Open to senior backend and payments roles · remote or relocation"
+    "availabilityStatus": "Open to senior backend and payments roles · remote or relocation",
+    "messageSent": "Message sent"
   },
   "actionBar": {
     "sprint": "Articles",
@@ -487,12 +488,12 @@
     ]
   },
   "contactPage": {
-    "metaTitle": "Contact | Send a brief | SAIFCORE",
-    "metaDescription": "Qualified briefs only. Hiring: role + stack + payment/API scope. Project: corridor, PSP, failure mode. Reply within two business days. Current role: full-time, on-site at Synapse.",
+    "metaTitle": "Contact | Saïfoulaye Diallo, Senior Backend Engineer",
+    "metaDescription": "Hiring a senior backend or payments engineer? Send the role, the stack and the team context. Email, LinkedIn or the form. Reply within two business days.",
     "label": "Contact",
-    "title": "Send a qualified brief.",
-    "subtitle": "Hiring: role, stack, and payment/API scope. Project: corridor, PSP(s), and the failure mode that costs money. Reply within two business days with fit — or a clear no. Current role: full-time, on-site at Synapse.",
-    "email": "Direct email",
+    "title": "Hiring? Let’s talk.",
+    "subtitle": "Send the role, the stack and the team context. I reply within two business days. Payment integration projects are welcome too.",
+    "email": "Email",
     "emailHint": "mailto",
     "linkedin": "LinkedIn",
     "github": "GitHub",
@@ -1787,15 +1788,15 @@
     "formIntentFreelance": "A project",
     "formIntentOther": "Something else",
     "formMessage": "Message",
-    "formMessagePlaceholder": "Role brief, or corridor + PSP + failure mode…",
-    "formMessagePlaceholderHiring": "Role title, stack, remote policy, and payment/API scope…",
+    "formMessagePlaceholder": "The role and stack, or the project you have in mind…",
+    "formMessagePlaceholderHiring": "Role title, stack, team, location or remote policy…",
     "formMessagePlaceholderFreelance": "Corridor or product, PSP(s), failure mode, timeline…",
     "formSubmit": "Send",
     "formSending": "Sending…",
-    "formSuccess": "Brief received — check your inbox for confirmation.",
+    "formSuccess": "Thanks, your message is in. A confirmation is on its way to your inbox.",
     "formSuccessHint": "I’ll reply within two business days with focused questions or a concrete next step.",
-    "formSendAnother": "Send another brief",
-    "formError": "Couldn’t send your message. Try again, or reach out on LinkedIn.",
+    "formSendAnother": "Send another message",
+    "formError": "Your message could not be sent. Please try again in a moment, or write to me directly:",
     "formNote": "You get a confirmation email in this language. I reply within two business days.",
     "formUnavailable": "Form temporarily unavailable — reach out on LinkedIn.",
     "socialTitle": "Let’s connect"

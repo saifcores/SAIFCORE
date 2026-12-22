@@ -1,6 +1,11 @@
 import { getLocale, getTranslations } from "next-intl/server";
 import { ContactForm } from "@/components/portfolio/ContactForm";
-import { getContactMailto, getGithubUrl, getLinkedinUrl } from "@/site";
+import {
+  getContactEmail,
+  getContactMailto,
+  getGithubUrl,
+  getLinkedinUrl,
+} from "@/site";
 import {
   getResumeDownloadFilename,
   getResumeUrl,
@@ -22,12 +27,13 @@ export async function ContactPage({ initialIntent = "" }: Props) {
   const resumeDownload = getResumeDownloadFilename(locale);
   const formEnabled = isContactFormConfigured();
   const mailto = getContactMailto("[SAIFCORE] Contact");
+  const email = getContactEmail();
   const linkedinUrl = getLinkedinUrl();
   const githubUrl = getGithubUrl();
   const opensInNewTab = tCommon("opensInNewTab");
 
   const links = [
-    mailto ? { href: mailto, label: t("email"), hint: t("emailHint") } : null,
+    mailto && email ? { href: mailto, label: t("email"), hint: email } : null,
     linkedinUrl
       ? { href: linkedinUrl, label: t("linkedin"), hint: "↗", external: true }
       : null,

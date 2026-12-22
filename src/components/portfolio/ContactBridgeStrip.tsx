@@ -39,7 +39,7 @@ export async function ContactBridgeStrip({ ns }: Props) {
   });
   const intent = PROJECT_NAMESPACES.has(ns)
     ? "freelance"
-    : ns === "experiencePage"
+    : ns === "experiencePage" || ns === "aboutPage"
       ? "hiring"
       : null;
   const href = intent ? `${contactPath}?intent=${intent}` : contactPath;

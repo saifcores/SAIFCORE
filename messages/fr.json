@@ -46,7 +46,8 @@
     "home": "Accueil",
     "opensInNewTab": "s'ouvre dans un nouvel onglet",
     "backToTop": "Retour en haut",
-    "availabilityStatus": "Ouvert aux postes senior backend et paiements · à distance ou relocalisation"
+    "availabilityStatus": "Ouvert aux postes senior backend et paiements · à distance ou relocalisation",
+    "messageSent": "Message envoyé"
   },
   "actionBar": {
     "sprint": "Articles",
@@ -487,12 +488,12 @@
     ]
   },
   "contactPage": {
-    "metaTitle": "Contact | Envoyer un brief | SAIFCORE",
-    "metaDescription": "Briefs qualifiés seulement. Recrutement : rôle + stack + périmètre paiements/APIs. Projet : corridor, PSP, mode de panne. Réponse sous deux jours ouvrés. Poste actuel : temps plein, sur site, chez Synapse.",
+    "metaTitle": "Contact | Saïfoulaye Diallo, ingénieur backend senior",
+    "metaDescription": "Vous recrutez un ingénieur backend ou paiements senior ? Envoyez le poste, la stack et le contexte de l’équipe. Email, LinkedIn ou formulaire. Réponse sous deux jours ouvrés.",
     "label": "Contact",
-    "title": "Envoyez un brief qualifié.",
-    "subtitle": "Recrutement : rôle, stack et périmètre paiements/APIs. Projet : corridor, PSP(s) et le mode de panne qui coûte. Réponse sous deux jours ouvrés avec le fit — ou un non clair. Poste actuel : temps plein, sur site, chez Synapse.",
-    "email": "Email direct",
+    "title": "Vous recrutez ? Parlons-en.",
+    "subtitle": "Envoyez le poste, la stack et le contexte de l’équipe. Réponse sous deux jours ouvrés. Les projets d’intégration de paiement sont aussi les bienvenus.",
+    "email": "Email",
     "emailHint": "mailto",
     "linkedin": "LinkedIn",
     "github": "GitHub",
@@ -1797,15 +1798,15 @@
     "formIntentFreelance": "Un projet",
     "formIntentOther": "Autre",
     "formMessage": "Message",
-    "formMessagePlaceholder": "Brief de poste, ou corridor + PSP + mode de panne…",
-    "formMessagePlaceholderHiring": "Intitulé, stack, remote, et périmètre paiements/APIs…",
+    "formMessagePlaceholder": "Le poste et la stack, ou le projet que vous avez en tête…",
+    "formMessagePlaceholderHiring": "Intitulé du poste, stack, équipe, lieu ou politique de télétravail…",
     "formMessagePlaceholderFreelance": "Corridor ou produit, PSP(s), mode de panne, délai…",
     "formSubmit": "Envoyer",
     "formSending": "Envoi…",
-    "formSuccess": "Brief reçu — vérifiez votre boîte mail pour la confirmation.",
+    "formSuccess": "Merci, votre message est bien arrivé. Une confirmation part vers votre boîte mail.",
     "formSuccessHint": "Je réponds sous deux jours ouvrés avec des questions ciblées ou un prochain pas concret.",
-    "formSendAnother": "Envoyer un autre brief",
-    "formError": "Impossible d'envoyer le message. Réessayez, ou contactez-moi sur LinkedIn.",
+    "formSendAnother": "Envoyer un autre message",
+    "formError": "Votre message n’a pas pu être envoyé. Réessayez dans un instant, ou écrivez-moi directement :",
     "formNote": "Vous recevez une confirmation dans cette langue. Réponse sous deux jours ouvrés.",
     "formUnavailable": "Formulaire temporairement indisponible — contactez-moi sur LinkedIn.",
     "socialTitle": "Restons en contact"

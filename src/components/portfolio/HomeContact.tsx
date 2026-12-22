@@ -36,6 +36,7 @@ export async function HomeContact() {
         <div className="mt-14 flex flex-wrap items-start gap-12 lg:gap-24">
           <div className="min-w-0 flex-[999_1_520px]">
             <ContactForm
+              initialIntent="hiring"
               showAside={false}
               subject={tCta("emailSubject")}
               formEnabled={formEnabled}
