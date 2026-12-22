@@ -80,7 +80,7 @@
     "systems": "Projets",
     "contact": "Contact",
     "resume": "CV ↓",
-    "sprint": "Sprint architecture",
+    "sprint": "Audit architecture & paiements",
     "linkedin": "LinkedIn",
     "github": "GitHub",
     "openMenu": "Ouvrir le menu",
@@ -102,7 +102,7 @@
   },
   "pageHeader": {
     "factsLabel": "Points clés du profil",
-    "factYears": "4+ ans de backends paiements & APIs",
+    "factYears": "5 ans d’ingénierie backend en paiements et banque",
     "factBanking": "Livraison Groupe Bank of Africa via Synapse",
     "factRemote": "Rails UEMOA · à distance, partout",
     "factBilingual": "Bilingue FR / EN",
@@ -121,7 +121,7 @@
     "recruiterCta": "Voir l’expérience",
     "recruiterSecondaryCta": "Voir l'expérience",
     "clientTitle": "Projet & collaboration",
-    "clientDescription": "Problème paiement, PSP ou API : une preuve, puis un brief écrit — sprint, revue, build ou embed.",
+    "clientDescription": "Problème paiement, PSP ou API : une preuve, puis un brief écrit — audit, construction ou conseil à temps partiel.",
     "clientLinkServices": "Projets",
     "clientLinkOffers": "Modes de collaboration",
     "clientLinkStart": "Comment ça démarre",
@@ -378,57 +378,19 @@
       }
     ]
   },
-  "offersHome": {
-    "label": "Travailler avec moi",
-    "title": "Un ingénieur nommé, un périmètre écrit, un devis ferme.",
-    "subtitle": "Pour banques, fintechs et équipes produit quand les flux d’argent, les APIs partenaires ou les corridors PSP doivent rester justes sous panne. Vous travaillez avec moi — pas un bench qui tourne. Depuis Dakar, à distance.",
-    "note": "Fourchettes indicatives, en EUR. Le code client confidentiel reste hors de ce site. La preuve publique est nommée au-dessus.",
-    "usual": "Premier pas habituel",
-    "cta": "Parler de cet engagement",
-    "items": [
-      {
-        "duration": "1–2 semaines",
-        "title": "Sprint architecture",
-        "description": "Verrouiller le problème paiements/APIs, les risques et l’architecture cible avant de brûler du budget sur le mauvais build.",
-        "outcome": "Vous repartez avec une cible écrite et un go / no-go.",
-        "price": "€2,5k–€4,5k"
-      },
-      {
-        "duration": "1–3 semaines",
-        "title": "Revue d’architecture",
-        "description": "Regard indépendant sur un backend, une API partenaire ou un corridor PSP : risques classés, designs de référence, ADRs.",
-        "outcome": "Des constats actionnables, par écrit, pour votre équipe.",
-        "price": "€2,5k–€5k"
-      },
-      {
-        "duration": "4–12 semaines",
-        "title": "Build cadré",
-        "description": "APIs, flux de paiement ou adaptateurs PSP livrés jusqu’en production — tests, observabilité et runbooks inclus.",
-        "outcome": "En production, avec un runbook que votre équipe peut opérer.",
-        "price": "€8k–€25k"
-      },
-      {
-        "duration": "1–6 mois",
-        "title": "Embed en contrat",
-        "description": "Capacité senior nommée dans vos rituels — responsabilité paiements, APIs et fiabilité jusqu’à la mise en production.",
-        "outcome": "Un senior nommé, sur une fenêtre fixe.",
-        "price": "€450–€600 / jour"
-      }
-    ]
-  },
   "homeContact": {
-    "title": "Un système qui doit dire vrai sur l’argent ? Parlons-en.",
+    "title": "Vous recrutez ? Parlons-en.",
     "subtitle": "Deux jours ouvrés. Je réponds avec l’adéquation et un signal de démarrage — ou je dis que ce n’est pas le bon cadre.",
     "points": [
       "Corridor ou produit, PSP(s), et la panne qui coûte de l’argent",
       "Contraintes : régulation, délai, qui l’opère ensuite",
-      "Sprint, revue, build, embed — ou un brief de poste Senior Backend / Paiements"
+      "Un poste senior backend ou paiements — ou une demande d’audit, de construction ou de conseil"
     ],
     "sendBrief": "Envoyer un brief de projet",
     "sendRoleBrief": "Envoyer un brief de poste",
     "label": "05 — Contact",
     "send": "Envoyer le message →",
-    "note": "Réponse sous 48 h en général.",
+    "note": "Réponse sous deux jours ouvrés.",
     "email": "E-mail"
   },
   "labPage": {
@@ -575,7 +537,7 @@
     "items": [
       {
         "question": "Comment démarrent les engagements ?",
-        "answer": "Le recrutement commence par Expérience, le CV et un brief de poste. Un projet commence par un brief de périmètre. La plupart des builds suivent ensuite un sprint architecture."
+        "answer": "Le recrutement commence par Expérience, le CV et un brief de poste. Un projet commence par un brief de périmètre. La plupart des projets commencent ensuite par un audit architecture & paiements."
       },
       {
         "question": "Êtes-vous disponible, et la livraison est-elle remote ?",
@@ -583,7 +545,7 @@
       },
       {
         "question": "Comment façonner l'engagement ?",
-        "answer": "La plupart des projets commencent par le sprint architecture. Un build cadré, un MVP ou un embed en contrat vient après ce plan. Si le système existe déjà, une revue d’architecture est l’autre premier pas."
+        "answer": "La plupart des projets commencent par l’audit architecture & paiements. Une mission de construction et d’intégration, ou un conseil senior à temps partiel, vient après ce plan."
       },
       {
         "question": "Pouvez-vous intervenir en contexte bancaire ou paiement régulé ?",
@@ -595,7 +557,7 @@
       },
       {
         "question": "Combien coûte un engagement ?",
-        "answer": "Les fourchettes indicatives en EUR sont sur l’accueil, via la carte client."
+        "answer": "Le tarif dépend du périmètre. J'envoie un devis écrit après un premier échange."
       },
       {
         "question": "Comment démarrer si je recrute ?",
@@ -710,8 +672,8 @@
     "deliveryNote": "Livraison pour les plateformes du Groupe Bank of Africa via Synapse — pas un partenariat commercial.",
     "facts": [
       {
-        "value": "4+",
-        "label": "Années de delivery backend"
+        "value": "5",
+        "label": "Années d’expérience backend"
       },
       {
         "value": "11+",
@@ -901,7 +863,7 @@
         ],
         "tradeoffs": "Robustesse opérationnelle d'abord — caisse fiable, isolation des tenants et exports rapprochables — plutôt que des analytics avancées en v1.",
         "bankingOutcome": "Flux financiers, rapprochement local et opérations multi-sites avec audit minimal — des patterns transférables à la livraison FinTech.",
-        "impact": "10+ commerces live aujourd’hui au Sénégal et en Afrique de l’Ouest ; Wave et Orange Money à chaque vente, avec des exports comptables. Les ~50 commerçants du rôle Mafalia sont l’usage 2022–2023, un autre chiffre.",
+        "impact": "10+ commerces live aujourd’hui au Sénégal et en Afrique de l’Ouest ; Wave et Orange Money à chaque vente, avec des exports comptables.",
         "href": "https://ecom360pme.com/",
         "linkLabel": "Voir le produit live",
         "stacks": [
@@ -1546,7 +1508,7 @@
         "workplace": "Hybride",
         "summary": "Microservices backend pour une plateforme FinTech couvrant crédit digital, traitement des paiements et intégrations mobile money.",
         "highlights": [
-          "Intégrer les APIs Wave et Orange Money pour automatiser encaissement et décaissement, en fiabilisant ~10K transactions/mois.",
+          "Intégrer les APIs Wave et Orange Money pour automatiser encaissement et décaissement, et fiabiliser les transactions mobile money.",
           "Concevoir des microservices pour l'onboarding client, les opérations de crédit et les workflows de paiement.",
           "Introduire un traitement asynchrone event-driven avec Apache Kafka pour absorber la montée des volumes.",
           "Sécuriser les APIs avec Spring Security et les mécanismes d'authentification / autorisation OAuth2 / JWT.",
@@ -1578,7 +1540,7 @@
         "highlights": [
           "Réduire les temps de réponse API d'environ 30% via l'optimisation des requêtes et le refactoring de la logique métier.",
           "Construire des APIs REST pour stocks, commandes, ventes et workflows financiers.",
-          "Mettre en place cache et traitement asynchrone pendant que ce SaaS montait à environ 50 commerçants (2022–2023). Ce n’est pas le chiffre live d’Ecom 360 PME (10+ aujourd’hui).",
+          "Mettre en place cache et traitement asynchrone pour garder la plateforme réactive à mesure que le nombre de commerçants augmentait.",
           "Améliorer la maintenabilité via documentation technique et pratiques qualité (SonarQube)."
         ],
         "stack": [
@@ -1671,7 +1633,7 @@
     ],
     "cardRole": "Ingénieur paiements & APIs",
     "cardTagline": "Dakar · rails UEMOA · à distance, partout",
-    "statYearsValue": "4+",
+    "statYearsValue": "5",
     "statYears": "Années de delivery backend",
     "statSystemsValue": "11+",
     "statSystems": "Déploiements filiales via Synapse",
@@ -1682,7 +1644,7 @@
     "engagements": [
       {
         "title": "Clarifier d’abord",
-        "description": "Sprint architecture ou revue — verrouiller le mode de panne, les risques et le plan avant un build complet."
+        "description": "Audit architecture & paiements — cerner le mode de panne, les risques et le plan avant de construire."
       },
       {
         "title": "Livrer le système",
@@ -1875,11 +1837,11 @@
     "processStep1": "Lisez Expérience — Bank of Africa via Synapse en tête — puis le CV.",
     "processStep2": "Recrutement : rôle, stack, localisation, périmètre paiements/APIs. Projet : corridor, PSP(s), mode de panne.",
     "processStep3": "Je réponds sous deux jours ouvrés avec le fit et une prochaine étape — ou un non clair.",
-    "responseHint": "Réponse attendue sous deux jours ouvrables.",
+    "responseHint": "Réponse attendue sous deux jours ouvrés.",
     "startProject": "Email direct",
     "emailSubject": "[SAIFCORE] Brief paiements / APIs",
     "seePackages": "Voir les modes de collaboration",
-    "sprintLink": "Sprint architecture",
+    "sprintLink": "Audit architecture & paiements",
     "downloadResume": "Télécharger le CV",
     "formName": "Votre nom",
     "formEmail": "Email professionnel",
@@ -1896,10 +1858,10 @@
     "formSubmit": "Envoyer",
     "formSending": "Envoi…",
     "formSuccess": "Brief reçu — vérifiez votre boîte mail pour la confirmation.",
-    "formSuccessHint": "Je réponds sous deux jours ouvrables avec des questions ciblées ou un prochain pas concret.",
+    "formSuccessHint": "Je réponds sous deux jours ouvrés avec des questions ciblées ou un prochain pas concret.",
     "formSendAnother": "Envoyer un autre brief",
     "formError": "Impossible d'envoyer le message. Réessayez, ou contactez-moi sur LinkedIn.",
-    "formNote": "Vous recevez une confirmation dans cette langue. Réponse sous deux jours ouvrables.",
+    "formNote": "Vous recevez une confirmation dans cette langue. Réponse sous deux jours ouvrés.",
     "formUnavailable": "Formulaire temporairement indisponible — contactez-moi sur LinkedIn.",
     "socialTitle": "Restons en contact"
   },
@@ -1996,7 +1958,7 @@
     "status": "En production",
     "liveCta": "Voir le produit live",
     "offersCta": "Livraison produit & startup",
-    "proofLine": "Livré et opéré en production en Afrique de l'Ouest — pas une démo, pas un deck. 10+ commerces live aujourd’hui. Les ~50 du rôle Mafalia sont l’usage 2022–2023, un autre chiffre.",
+    "proofLine": "Livré et opéré en production en Afrique de l'Ouest — pas une démo, pas un deck. 10+ commerces live aujourd’hui.",
     "metricsLabel": "Signaux",
     "metrics": [
       {
@@ -2697,7 +2659,7 @@
     "companyBody": "Besoin d’un contrat société, ou d’un périmètre plus large ? Ça passe par Manarix Solutions.",
     "companyCta": "Manarix Solutions →",
     "closeTitle": "Un système qui doit dire vrai sur l’argent ?",
-    "closeNote": "Réponse sous 48 h en général.",
+    "closeNote": "Réponse sous deux jours ouvrés.",
     "items": [
       {
         "code": "S.01",

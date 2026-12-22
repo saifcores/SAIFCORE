@@ -80,7 +80,7 @@
     "systems": "Projects",
     "contact": "Contact",
     "resume": "CV ↓",
-    "sprint": "Architecture sprint",
+    "sprint": "Architecture & payments audit",
     "linkedin": "LinkedIn",
     "github": "GitHub",
     "openMenu": "Open menu",
@@ -102,7 +102,7 @@
   },
   "pageHeader": {
     "factsLabel": "Profile highlights",
-    "factYears": "4+ years shipping payment & API backends",
+    "factYears": "5 years of backend engineering in payments and banking",
     "factBanking": "Bank of Africa Group delivery via Synapse",
     "factRemote": "West Africa rails · Remote worldwide",
     "factBilingual": "Bilingual FR / EN",
@@ -121,7 +121,7 @@
     "recruiterCta": "See experience",
     "recruiterSecondaryCta": "View experience",
     "clientTitle": "Project & collaboration",
-    "clientDescription": "Payment, PSP, or API problem: one proof case, then a written brief — sprint, review, build, or embed.",
+    "clientDescription": "Payment, PSP, or API problem: one proof case, then a written brief — audit, build, or part-time advisory.",
     "clientLinkServices": "Projects",
     "clientLinkOffers": "Ways to work",
     "clientLinkStart": "How it starts",
@@ -378,57 +378,19 @@
       }
     ]
   },
-  "offersHome": {
-    "label": "Working with me",
-    "title": "A named engineer, a written scope, a firm quote.",
-    "subtitle": "For banks, fintechs, and product teams when money flows, partner APIs, or PSP corridors must stay correct under failure. You work with me — not a rotating bench. Remote from Dakar.",
-    "note": "Ranges are indicative, in EUR. Confidential client code stays off this site. The public proof is named above.",
-    "usual": "Usual first step",
-    "cta": "Discuss this engagement",
-    "items": [
-      {
-        "duration": "1–2 weeks",
-        "title": "Architecture sprint",
-        "description": "Lock the payment/API problem, risks, and target architecture before you burn budget on the wrong build.",
-        "outcome": "You leave with a written target and a go / no-go.",
-        "price": "€2.5k–€4.5k"
-      },
-      {
-        "duration": "1–3 weeks",
-        "title": "Architecture review",
-        "description": "Independent look at a backend, partner API, or PSP corridor: ranked risks, reference designs, ADRs.",
-        "outcome": "Findings your team can act on, in writing.",
-        "price": "€2.5k–€5k"
-      },
-      {
-        "duration": "4–12 weeks",
-        "title": "Scoped build",
-        "description": "APIs, payment flows, or PSP adapters delivered to production — tests, observability, and runbooks included.",
-        "outcome": "In production, with a runbook your team can operate.",
-        "price": "€8k–€25k"
-      },
-      {
-        "duration": "1–6 months",
-        "title": "Contract embed",
-        "description": "Named senior capacity inside your rituals — payments, APIs, and reliability ownership through release.",
-        "outcome": "One named senior, for a fixed window.",
-        "price": "€450–€600 / day"
-      }
-    ]
-  },
   "homeContact": {
-    "title": "Have a system that has to be right about money? Let’s talk.",
+    "title": "Hiring? Let’s talk.",
     "subtitle": "Two business days. I reply with fit and a start signal — or I say it is not a match.",
     "points": [
       "Corridor or product, PSP(s), and the failure that costs money",
       "Constraints: regulation, timeline, who operates it after",
-      "Sprint, review, build, embed — or a Senior Backend / Payments role brief"
+      "A senior backend or payments role — or an audit, build, or advisory brief"
     ],
     "sendBrief": "Send a project brief",
     "sendRoleBrief": "Send a role brief",
     "label": "05 — Contact",
     "send": "Send message →",
-    "note": "Usually within 48h.",
+    "note": "I reply within two business days.",
     "email": "Email"
   },
   "labPage": {
@@ -575,7 +537,7 @@
     "items": [
       {
         "question": "How do engagements start?",
-        "answer": "Hiring starts with Experience, the CV, and a role brief. A project starts with a scope brief. Most builds then follow an architecture sprint."
+        "answer": "Hiring starts with Experience, the CV, and a role brief. A project starts with a scope brief. Most projects then start with an Architecture & payments audit."
       },
       {
         "question": "Are you available, and is delivery remote?",
@@ -583,7 +545,7 @@
       },
       {
         "question": "How do we shape the engagement?",
-        "answer": "Most projects start with the architecture sprint. A scoped build, MVP, or contract embed comes after that plan. If the system already exists, an architecture review is the other first step."
+        "answer": "Most projects start with the Architecture & payments audit. A build and integration mission, or part-time senior advisory, comes after that plan."
       },
       {
         "question": "Can you work inside regulated banking or payment environments?",
@@ -595,7 +557,7 @@
       },
       {
         "question": "What does an engagement cost?",
-        "answer": "Indicative EUR ranges are on the home page, on the client card."
+        "answer": "Pricing depends on scope. I send a written quote after a first call."
       },
       {
         "question": "How do I start if I am hiring?",
@@ -705,7 +667,7 @@
     "deliveryNote": "Delivery for Bank of Africa Group platforms via Synapse — not a commercial partnership.",
     "facts": [
       {
-        "value": "4+",
+        "value": "5",
         "label": "Years shipping backends"
       },
       {
@@ -891,7 +853,7 @@
         ],
         "tradeoffs": "Operational robustness first — reliable checkout, tenant isolation, and reconciliable exports — over advanced analytics in v1.",
         "bankingOutcome": "Financial flows, local reconciliation, and multi-site ops with a minimum audit trail — patterns that transfer to FinTech delivery.",
-        "impact": "10+ merchants live today across Senegal and West Africa; Wave and Orange Money on every sale, with accountant-ready exports. The ~50 merchants on the Mafalia role are 2022–2023 usage, a different count.",
+        "impact": "10+ merchants live today across Senegal and West Africa; Wave and Orange Money on every sale, with accountant-ready exports.",
         "href": "https://ecom360pme.com/",
         "linkLabel": "View live product",
         "stacks": [
@@ -1536,7 +1498,7 @@
         "workplace": "Hybrid",
         "summary": "Built backend microservices for a FinTech platform covering digital lending, payment processing, and mobile money integrations.",
         "highlights": [
-          "Integrated Wave and Orange Money APIs to automate payment collection and disbursement, improving transaction reliability at ~10K transactions/month.",
+          "Integrated Wave and Orange Money APIs to automate payment collection and disbursement, making mobile money transactions more reliable.",
           "Designed microservices for customer onboarding, loan and financial operations, and payment workflows.",
           "Introduced asynchronous, event-driven processing with Apache Kafka to absorb growing transaction volumes.",
           "Secured APIs with Spring Security and standard authentication/authorization (OAuth2 / JWT).",
@@ -1568,7 +1530,7 @@
         "highlights": [
           "Reduced API response times by ~30% through database query optimization and business-logic refactoring.",
           "Built REST APIs for inventory, order processing, sales, and financial workflows.",
-          "Implemented caching and asynchronous processing while that SaaS grew to about 50 merchants (2022–2023). This is not the Ecom 360 PME live count (10+ today).",
+          "Implemented caching and asynchronous processing to keep the platform responsive as its merchant base grew.",
           "Improved maintainability through technical documentation and code-quality practices (SonarQube)."
         ],
         "stack": [
@@ -1661,7 +1623,7 @@
     ],
     "cardRole": "Payment & API engineer",
     "cardTagline": "Dakar · West Africa rails · Remote worldwide",
-    "statYearsValue": "4+",
+    "statYearsValue": "5",
     "statYears": "Years shipping backends",
     "statSystemsValue": "11+",
     "statSystems": "Subsidiary rollouts via Synapse",
@@ -1672,7 +1634,7 @@
     "engagements": [
       {
         "title": "Clarify first",
-        "description": "Architecture sprint or review — lock the failure mode, risks, and plan before a full build."
+        "description": "Architecture & payments audit — lock the failure mode, risks, and plan before a full build."
       },
       {
         "title": "Ship the system",
@@ -1869,7 +1831,7 @@
     "startProject": "Email directly",
     "emailSubject": "[SAIFCORE] Payment / API brief",
     "seePackages": "See ways to work",
-    "sprintLink": "Architecture sprint",
+    "sprintLink": "Architecture & payments audit",
     "downloadResume": "Download CV",
     "formName": "Your name",
     "formEmail": "Work email address",
@@ -1986,7 +1948,7 @@
     "status": "Live",
     "liveCta": "View live product",
     "offersCta": "Product & startup delivery",
-    "proofLine": "Shipped and operated in production in West Africa — not a demo, not a deck. 10+ merchants live today. The ~50 on the Mafalia role is 2022–2023 usage, a different count.",
+    "proofLine": "Shipped and operated in production in West Africa — not a demo, not a deck. 10+ merchants live today.",
     "metricsLabel": "Signals",
     "metrics": [
       {
@@ -2687,7 +2649,7 @@
     "companyBody": "Need a contract with a company, or a larger scope? That runs through Manarix Solutions.",
     "companyCta": "Manarix Solutions →",
     "closeTitle": "Have a system that has to be right about money?",
-    "closeNote": "Usually within 48h.",
+    "closeNote": "I reply within two business days.",
     "items": [
       {
         "code": "S.01",

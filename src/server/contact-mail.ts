@@ -122,7 +122,7 @@ function autoReplyText(payload: ContactPayload): string {
 
 Merci pour votre message via SAIFCORE.
 
-Votre message est bien reçu. Je le lis avec attention et vous réponds sous deux jours ouvrables — avec des questions précises et, si le fit est clair, une prochaine étape (un appel, ou une lecture du CV et des études de cas).
+Votre message est bien reçu. Je le lis avec attention et vous réponds sous deux jours ouvrés — avec des questions précises et, si le fit est clair, une prochaine étape (un appel, ou une lecture du CV et des études de cas).
 
 Pour avancer plus vite, vous pouvez :
 • préciser objectifs, contraintes, timeline et stack ;
