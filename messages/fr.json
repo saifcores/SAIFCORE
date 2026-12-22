@@ -531,11 +531,11 @@
       },
       {
         "question": "Pouvez-vous intervenir en contexte bancaire ou paiement régulé ?",
-        "answer": "Oui. Delivery Synapse pour les plateformes du Groupe Bank of Africa, intégrations paiement et PSP (Wave, Orange Money, Free Money), pistes d'audit et ownership production là où conformité et fiabilité comptent."
+        "answer": "Oui. Mission Synapse pour les plateformes du Groupe Bank of Africa, intégrations paiement et PSP (Wave, Orange Money, Free Money), pistes d'audit et responsabilité de la production là où conformité et fiabilité comptent."
       },
       {
         "question": "Qui fait réellement le travail ?",
-        "answer": "Moi. Vous travaillez avec un ingénieur backend senior nommé — pas un banc tournant. Scope, architecture et livraison restent avec moi jusqu'à une ownership prête pour la production."
+        "answer": "Moi. Vous travaillez avec un ingénieur backend senior nommé — pas une équipe qui tourne. Périmètre, architecture et livraison restent avec moi jusqu'à une passation prête pour la production."
       },
       {
         "question": "Combien coûte un engagement ?",
@@ -640,12 +640,12 @@
     "verifyLinkedin": "Profil LinkedIn",
     "verifyRecommendations": "Recommandations LinkedIn",
     "verifyGithub": "GitHub",
-    "verifyLive": "Produit live — Ecom 360",
+    "verifyLive": "Produit en production — Ecom 360",
     "verifyResume": "Télécharger le CV",
     "verifyNote": "Employeurs, produit public et liens de profil — pas de badges payants ni d’endorsements inventés."
   },
   "howIThink": {
-    "title": "Comment j'ingénie",
+    "title": "Ma méthode d’ingénierie",
     "subtitle": "Comprendre le problème d'abord — puis faire les compromis qui gardent les systèmes simples, fiables et utiles en évoluant.",
     "steps": [
       {
@@ -687,7 +687,7 @@
     "competitiveLine": "Pas de code client ici. Les labos sont les dépôts que vous pouvez ouvrir aujourd'hui.",
     "homeKickers": {
       "unified-api-gateway": "01 · Patterns de production · intégrations bancaires",
-      "ecom-360-pme": "02 · Produit live · commerce",
+      "ecom-360-pme": "02 · Produit en production · commerce",
       "payment-platform-disaster-lab": "03 · Labo public · architecture de paiement",
       "xaalis": "01 · Labo · finance personnelle"
     },
@@ -707,11 +707,11 @@
     "nextCase": "Étude suivante",
     "readCaseStudy": "Lire l'étude de cas",
     "readPatterns": "Voir les patterns de production",
-    "viewProduct": "Voir le produit live",
+    "viewProduct": "Voir le produit en ligne",
     "bridgeTitle": "Un corridor, un PSP ou un ledger qui doit rester juste ?",
     "bridgeSubtitle": "Lisez une étude de cas, puis envoyez corridor + PSP + mode de panne.",
     "bridgeCta": "Prendre contact",
-    "detailsSummary": "Architecture, sécurité & détails de delivery",
+    "detailsSummary": "Architecture, sécurité & détails de réalisation",
     "items": [
       {
         "id": "xaalis",
@@ -749,7 +749,7 @@
           }
         ],
         "tradeoffs": "Le journal ne fait que grandir ; l’appariement entre SMS et notifications bruités est le vrai problème produit, pas le ledger.",
-        "bankingOutcome": "Un grand livre ménage qui reste explicable quand les sources se contredisent — la même discipline de posting que les plateformes de paiement.",
+        "bankingOutcome": "Un grand livre ménage qui reste explicable quand les sources se contredisent — la même discipline d’écriture comptable que les plateformes de paiement.",
         "impact": "Finance personnelle pour l’UEMOA sur un grand livre en partie double, append-only, en XOF, alimenté par SMS, notifications et relevés là où l’open banking n’existe pas.",
         "linkLabel": "Lire l’étude de cas",
         "stacks": [
@@ -782,7 +782,7 @@
         "scope": "national",
         "problem": "Les commerçants africains géraient leur activité au carnet, sur Excel ou à la caisse improvisée — erreurs de caisse, stock inconnu, crédits clients oubliés et bilans de fin de journée refaits à la main.",
         "solution": "Plateforme commerce avec POS, stocks temps réel, Wave & Orange Money à chaque vente, multi-boutiques et exports comptables.",
-        "architecture": "SPA React pour la caisse et les tableaux de bord ; API REST Spring Boot multi-tenant ; jobs async pour rapports, imports et exports comptables ; inventaire par boutique et accès staff par rôles.",
+        "architecture": "SPA React pour la caisse et les tableaux de bord ; API REST Spring Boot multi-tenant ; jobs async pour rapports, imports et exports comptables ; inventaire par boutique et accès du personnel par rôle.",
         "security": "TLS en transit, données sensibles chiffrées, sauvegardes automatiques, isolation par commerçant et permissions caissiers / responsables.",
         "scale": "Chaînes multi-magasins avec reporting consolidé ; UX mobile-first au comptoir et en déplacement ; stock mis à jour à chaque vente sans recomptage manuel.",
         "architectureFlow": [
@@ -810,9 +810,9 @@
         ],
         "tradeoffs": "Robustesse opérationnelle d'abord — caisse fiable, isolation des tenants et exports rapprochables — plutôt que des analytics avancées en v1.",
         "bankingOutcome": "Flux financiers, rapprochement local et opérations multi-sites avec audit minimal — des patterns transférables à la livraison FinTech.",
-        "impact": "10+ commerces live aujourd’hui au Sénégal et en Afrique de l’Ouest ; Wave et Orange Money à chaque vente, avec des exports comptables.",
+        "impact": "plus de 10 commerces en production aujourd’hui au Sénégal et en Afrique de l’Ouest ; Wave et Orange Money à chaque vente, avec des exports comptables.",
         "href": "https://ecom360pme.com/",
-        "linkLabel": "Voir le produit live",
+        "linkLabel": "Voir le produit en ligne",
         "stacks": [
           "React",
           "Spring Boot",
@@ -825,14 +825,14 @@
         "metrics": [
           {
             "value": "10+",
-            "label": "Commerces live"
+            "label": "Commerces en production"
           },
           {
             "value": "Wave + OM",
             "label": "À chaque vente"
           },
           {
-            "value": "Live",
+            "value": "En ligne",
             "label": "Afrique de l'Ouest"
           }
         ],
@@ -926,7 +926,7 @@
           "APIs fournisseurs hétérogènes, statuts et callbacks inconsistants.",
           "Les retries ne doivent pas créer de doubles débits ni de doubles notifications.",
           "Observabilité partagée sur plusieurs corridors de paiement.",
-          "Credentials fournisseurs et trafic live restent confidentiels client."
+          "Credentials fournisseurs et trafic réel restent confidentiels client."
         ],
         "decisions": [
           {
@@ -947,8 +947,8 @@
           }
         ],
         "tradeoffs": "La couche adaptateur ajoute du code, mais elle réduit fortement le coût d'intégration et les divergences de comportement entre fournisseurs.",
-        "bankingOutcome": "Signal direct pour banques et fintechs : intégrations unifiées Wave, Orange Money et wallets — patterns éprouvés sur la delivery FinTech ENG Technologie et applicables aux corridors bancaires multi-fournisseurs.",
-        "impact": "Wave, Orange Money et Free Money derrière un contrat — adaptateurs, idempotence Redis et événements Kafka de settlement prouvés sur la delivery FinTech ENG. La surface SDK packagée reste interne.",
+        "bankingOutcome": "Signal direct pour banques et fintechs : intégrations unifiées Wave, Orange Money et wallets — patterns éprouvés sur les missions FinTech chez ENG Technologie et applicables aux corridors bancaires multi-fournisseurs.",
+        "impact": "Wave, Orange Money et Free Money derrière un contrat — adaptateurs, idempotence Redis et événements Kafka de settlement prouvés sur les missions FinTech chez ENG. La surface SDK packagée reste interne.",
         "href": "",
         "linkLabel": "",
         "stacks": [
@@ -969,7 +969,7 @@
             "label": "Contrat API"
           }
         ],
-        "disclosure": "Le code client et les endpoints live restent confidentiels. Ci-dessous : patterns réutilisables issus de la delivery FinTech ENG (Wave, Orange Money, Free Money) — pas un dump de SDK public."
+        "disclosure": "Le code client et les endpoints de production restent confidentiels. Ci-dessous : patterns réutilisables issus de les missions FinTech chez ENG (Wave, Orange Money, Free Money) — pas un dump de SDK public."
       },
       {
         "id": "double-entry-ledger-platform",
@@ -977,20 +977,20 @@
         "market": "Fintech · Paiements · Wallets",
         "scope": "international",
         "problem": "Les produits wallet et paiement exigent des mouvements d’argent auditables — journaux équilibrés, retries sûrs, webhooks fournisseur et contrôles ops. Une table de soldes avec mises à jour ad hoc échoue sur conformité, idempotence et réconciliation sous charge.",
-        "solution": "Monolithe modulaire pensé production pour wallets et flux en partie double : journal_entries équilibrées, posting idempotent, outbox transactionnel vers Kafka, retraits maker/checker et gel opérationnel — avec une UI démo branchée sur la vraie API.",
+        "solution": "Monolithe modulaire pensé production pour wallets et flux en partie double : journal_entries équilibrées, écriture idempotente, outbox transactionnel vers Kafka, retraits maker/checker et gel opérationnel — avec une UI démo branchée sur la vraie API.",
         "architecture": "Modules Maven (domain, persistence, core, platform) sur Java 21 / Spring Boot 3.4 ; PostgreSQL + Flyway (triggers append-only) ; rate limits Redis ; Kafka via outbox dispatcher ; OpenAPI ; Micrometer / OTLP optionnel.",
         "security": "Auth JWT, vérification HMAC des webhooks, RBAC (ADMIN / OPERATIONS / COMPLIANCE), rate limiting Redis, et triggers DB qui bloquent UPDATE/DELETE sur journal_entries.",
         "scale": "Verrouillage pessimiste des comptes dans un ordre déterministe, advisory locks scopés pour l’idempotence, réconciliation et snapshots planifiés — frontières de monolithe modulaire prêtes à extraire plus tard.",
         "architectureFlow": [
           "HTTP / Webhooks",
           "Services paiement",
-          "Posting ledger",
+          "Écriture au ledger",
           "Outbox / Kafka",
           "Réconciliation"
         ],
         "constraints": [
           "Chaque mouvement est un journal équilibré — les triggers DB imposent l’append-only.",
-          "Retries et refs fournisseur en double doivent dédupliquer via clés d’idempotence dans la transaction de posting.",
+          "Retries et refs fournisseur en double doivent dédupliquer via clés d’idempotence dans la transaction d’écriture.",
           "Les gros retraits peuvent exiger une approbation maker/checker avant sortie de fonds.",
           "Le faucet démo reste sandboxé — DEMO_MODE_ENABLED doit être off hors Compose local."
         ],
@@ -1006,7 +1006,7 @@
         ],
         "tradeoffs": "Un monolithe modulaire est plus simple à opérer que des services découpés, mais la discipline des modules doit tenir sinon la frontière s’érode. Append-only + locking achètent la correctness au prix de règles de concurrence plus strictes sur les comptes chauds.",
         "bankingOutcome": "Signal direct pour équipes fintech et paiements : correctness en partie double, commandes idempotentes, settlement webhook, maker/checker, gel opérationnel et observabilité — pas un tableur de soldes.",
-        "impact": "Stack Compose exécutable avec rôles seedés, UI démo live (transfert, paiement marchand, retrait, journal, balance d’essai, approvals), Swagger, Prometheus et Grafana — plateforme de référence pour delivery wallet et ledger.",
+        "impact": "Stack Compose exécutable avec rôles seedés, UI de démo fonctionnelle (transfert, paiement marchand, retrait, journal, balance d’essai, approvals), Swagger, Prometheus et Grafana — plateforme de référence pour les projets wallet et ledger.",
         "href": "https://github.com/saifcores/double-entry-ledger-platform",
         "linkLabel": "Voir sur GitHub",
         "stacks": [
@@ -1026,7 +1026,7 @@
           },
           {
             "value": "Idempotent",
-            "label": "Postings"
+            "label": "Écritures"
           },
           {
             "value": "Outbox",
@@ -1053,7 +1053,7 @@
           "Rapprochement"
         ],
         "constraints": [
-          "Émetteur de monnaie électronique fictif — aucun fonds réel, aucun rail PI-SPI / MNO / banque live.",
+          "Émetteur de monnaie électronique fictif — aucun fonds réel, aucun rail PI-SPI / MNO / banque réel.",
           "Montants entiers en XOF ; aucun flottant.",
           "Ledger append-only ; une correction est une transaction inverse.",
           "Un timeout devient INCONNU, jamais un échec automatique qui double-poste."
@@ -1076,7 +1076,7 @@
             "body": "Plafonds et règles de couverture du cantonnement restent une configuration datée — jamais des constantes en dur."
           }
         ],
-        "tradeoffs": "Un simulateur public prouve la justesse wallet/ledger sous panne sans confidentialité client — au prix de ne jamais revendiquer un float de production, des SLA PSP live, ni un EMI agréé.",
+        "tradeoffs": "Un simulateur public prouve la justesse wallet/ledger sous panne sans confidentialité client — au prix de ne jamais revendiquer un float de production, des SLA PSP réels, ni un EMI agréé.",
         "bankingOutcome": "Signal direct pour wallets et paiements UEMOA : justesse en partie double, frais P2P, niveaux KYC, couverture de rapprochement, et timeout-as-incertitude — sur des rails qui restent simulés tant qu’il n’y a pas de mandat réel.",
         "impact": "Cinq premiers jalons terminés : monorepo et CI, ledger en Java pur avec tests de propriétés, API d’écriture comptable sur PostgreSQL, outbox RabbitMQ, et règles du portefeuille (niveaux KYC, plafonds, frais, transferts). Passerelle, simulateurs, sagas de paiement, réconciliation, back-office et tests de charge restent sur la feuille de route publique.",
         "href": "https://github.com/saifcores/SenWallet",
@@ -1138,14 +1138,14 @@
           },
           {
             "title": "Transparence des données",
-            "body": "Source, période et date accompagnent chaque cours et figure financière — sans claim de fraîcheur silencieux."
+            "body": "Source, période et date accompagnent chaque cours et figure financière — sans laisser croire à une fraîcheur qu’elles n’ont pas."
           },
           {
             "title": "Portefeuille virtuel seulement",
             "body": "Simuler achats et ventes sans argent réel pour apprendre en sécurité tant qu'il n'y a pas de mandat réel."
           }
         ],
-        "tradeoffs": "Un MVP personnel prouve l'UX d'éducation et d'analyse BRVM sans claim de licence market-data ni rails de courtage live — au prix de rester en cadrage/MVP tant que les imports, le contenu d'académie et les règles du simulateur ne sont pas livrés et validés en usage personnel.",
+        "tradeoffs": "Un MVP personnel prouve l'UX d'éducation et d'analyse BRVM sans prétendre à une licence de données de marché ni rails de courtage réels — au prix de rester en cadrage/MVP tant que les imports, le contenu d'académie et les règles du simulateur ne sont pas livrés et validés en usage personnel.",
         "bankingOutcome": "Signal pour le produit marchés de capitaux UEMOA : données de marché transparentes, éducation débutant et mécanique de portefeuille simulé — sans prétendre être un courtier agréé ou un service de conseil.",
         "impact": "Cadrage public et feuille de route MVP livrés : docs PRD/roadmap, bornes d'honnêteté et architecture modulaire cible. L'implémentation (académie, market watch, explorateur sociétés, portefeuille virtuel) reste en cours sur le dépôt ouvert.",
         "href": "https://github.com/saifcores/brvm-intelligence",
@@ -1179,7 +1179,7 @@
         "title": "FourEyes",
         "market": "UEMOA · XOF · Virements sortants",
         "scope": "regional",
-        "problem": "Un virement sortant ressemble à un formulaire et un bouton Envoyer. En dessous, screening, validation four-eyes, réservation de fonds et timeouts de rail doivent rester justes — surtout sous contraintes UEMOA — sans core bancaire réel ni rail interbancaire live.",
+        "problem": "Un virement sortant ressemble à un formulaire et un bouton Envoyer. En dessous, screening, validation four-eyes, réservation de fonds et timeouts de rail doivent rester justes — surtout sous contraintes UEMOA — sans core bancaire réel ni rail interbancaire réel.",
         "solution": "Étude de cas ouverte : workflow de validation des virements sortants à quatre yeux pour une banque fictive UEMOA (Banque Kora) en XOF. Machine à états stricte, matrice d'approbation par montant, holds ledger et rail de paiement simulé avec injection de pannes.",
         "architecture": "Monolithe modulaire Spring Modulith (transfer, screening, approval, ledger, settlement, reporting). Java 25 / Spring Boot ; PostgreSQL + Flyway (schéma par module) ; back-office React 19 / TypeScript ; simulateur de rail séparé ; Docker Compose pour le stack complet.",
         "security": "HTTP Basic avec rôles (maker, checker N1/N2, conformité, opérations) ; auto-approbation refusée et journalisée ; erreurs ProblemDetail avec codes métier stables.",
@@ -1192,7 +1192,7 @@
           "Règlement / réconciliation"
         ],
         "constraints": [
-          "Banque fictive — aucun fonds réel, aucun rail interbancaire live.",
+          "Banque fictive — aucun fonds réel, aucun rail interbancaire réel.",
           "Montants en XOF entiers ; pas de flottant.",
           "Un virement soumis est immuable ; pour corriger, on annule et on recrée.",
           "Les timeouts du rail deviennent UNKNOWN, résolus par réconciliation — jamais un double débit automatique."
@@ -1215,7 +1215,7 @@
             "body": "Un simulateur de rail déduplique par orderId et injecte rejet, lenteur et perte pour les scénarios de règlement."
           }
         ],
-        "tradeoffs": "Un simulateur public prouve maker-checker, holds et réconciliation sous panne sans confidentialité client — au prix de ne jamais prétendre à un core banking agréé ni à un règlement PI-SPI live.",
+        "tradeoffs": "Un simulateur public prouve maker-checker, holds et réconciliation sous panne sans confidentialité client — au prix de ne jamais prétendre à un core banking agréé ni à un règlement PI-SPI réel.",
         "bankingOutcome": "Signal direct pour le contrôle des virements UEMOA : séparation des tâches four-eyes, chaîne d'événements screening → règlement, holds ledger en XOF entiers, et timeout-as-uncertainty sur un rail qui reste simulé.",
         "impact": "Stack de démo complète livré : workflow modulaire, back-office React, simulateur de rail, dix scénarios automatisés et un run de 10k virements avec contrôles d'intégrité (0 transition illégale, 0 auto-approbation, majorité en traitement automatique).",
         "href": "https://github.com/saifcores/FourEyes",
@@ -1284,7 +1284,7 @@
           },
           {
             "title": "Quatre yeux à l'octroi",
-            "body": "Matrice de délégation et double contrôle sur les décisions, sans prétendre à une conformité BCEAO live."
+            "body": "Matrice de délégation et double contrôle sur les décisions, sans prétendre à une conformité BCEAO réelle."
           },
           {
             "title": "Règles de risque paramétriques",
@@ -1330,7 +1330,7 @@
         "title": "Passerelle API Unifiée",
         "market": "Banque multi-pays",
         "scope": "international",
-        "problem": "Un groupe bancaire multi-entités et ses partenaires avaient besoin d'un point d'entrée unique vers les fournisseurs de paiement et services internes — sans exposer des systèmes core fragiles. Patterns issus de la delivery conseil Synapse pour les filiales du Groupe Bank of Africa.",
+        "problem": "Un groupe bancaire multi-entités et ses partenaires avaient besoin d'un point d'entrée unique vers les fournisseurs de paiement et services internes — sans exposer des systèmes cœur fragiles. Patterns issus de la mission de conseil Synapse pour les filiales du groupe Bank of Africa.",
         "solution": "Passerelle pour auth, routage, rate limits et orchestration fournisseurs derrière des APIs REST versionnées.",
         "architecture": "Couche passerelle devant des microservices métier ; contrats REST versionnés ; JWT / RBAC vérifiés à l’entrée ; reporting (JasperReports) tenu à l’écart du chemin transactionnel.",
         "security": "JWT en périphérie, RBAC, validation des entrées avant contact core, journalisation d'audit complète des requêtes.",
@@ -1363,7 +1363,7 @@
           }
         ],
         "tradeoffs": "La passerelle devient un point de gouvernance critique ; elle demande discipline sur versioning, monitoring et politiques d'accès.",
-        "bankingOutcome": "Aligné avec la delivery bancaire multi-filiales : gouvernance API, protection du core, audit des flux et onboarding partenaire plus rapide à l'échelle du groupe.",
+        "bankingOutcome": "Aligné sur les missions bancaires multi-filiales : gouvernance API, protection du core, audit des flux et intégration des partenaires plus rapide à l'échelle du groupe.",
         "impact": "Patterns issus de la mission Synapse pour plus de 11 filiales du groupe Bank of Africa : une passerelle comme seul point d’entrée, contrats partenaires versionnés, JWT/RBAC à l’entrée, systèmes cœur hors d’Internet.",
         "href": "",
         "linkLabel": "",
@@ -1386,7 +1386,7 @@
             "label": "Contrats API"
           }
         ],
-        "disclosure": "Les systèmes clients bancaires restent confidentiels. Ci-dessous : patterns réutilisables de gateway et de gouvernance API issus de la delivery Synapse pour les filiales du Groupe Bank of Africa — pas le code core banking propriétaire.",
+        "disclosure": "Les systèmes clients bancaires restent confidentiels. Ci-dessous : patterns réutilisables de gateway et de gouvernance API issus de la mission Synapse pour les filiales du Groupe Bank of Africa — pas le code core banking propriétaire.",
         "homeProof": "Patterns gateway multi-filiales (confidentiel)"
       }
     ],
@@ -1582,7 +1582,7 @@
     "cardRole": "Ingénieur backend senior, paiements et banque",
     "cardTagline": "Dakar · rails UEMOA · à distance, partout",
     "statYearsValue": "5",
-    "statYears": "Années de delivery backend",
+    "statYears": "Années d’expérience backend",
     "statSystemsValue": "11+",
     "statSystems": "Déploiements filiales via Synapse",
     "statCuriosityValue": "FR/EN",
@@ -1596,7 +1596,7 @@
       },
       {
         "title": "Livrer le système",
-        "description": "Build cadré ou MVP — ownership nommée des jalons jusqu’au handoff en production sur de vraies intégrations."
+        "description": "Build cadré ou MVP — un responsable nommé pour chaque jalon, jusqu’à la mise en production sur de vraies intégrations."
       },
       {
         "title": "Intégrer de la capacité",
@@ -1609,7 +1609,7 @@
   },
   "certifications": {
     "title": "Certifications",
-    "subtitle": "Les credentials vérifiés apparaissent ici une fois obtenus — la preuve de delivery reste sur Expérience et Systèmes",
+    "subtitle": "Les credentials vérifiés apparaissent ici une fois obtenus — les réalisations restent sur Expérience et Systèmes",
     "teaserHeading": "Credentials vérifiés uniquement — les compétences se prouvent en production",
     "intro": "Cette page liste uniquement des certifications obtenues et vérifiables. La profondeur quotidienne se voit dans Expérience, les études de cas et la stack production — pas une feuille de route de certifs prévues.",
     "formalLabel": "Certifications industrie",
@@ -1701,13 +1701,13 @@
   },
   "certificationsPage": {
     "metaTitle": "Certifications | Vérifiées uniquement | SAIFCORE",
-    "metaDescription": "Credentials vérifiés uniquement — obtenus, avec liens émetteur. La preuve de delivery est sur Expérience et Systèmes.",
+    "metaDescription": "Credentials vérifiés uniquement — obtenus, avec liens émetteur. Les réalisations sont sur Expérience et Systèmes.",
     "kicker": "Certifications · Preuve",
     "title": "Certifications",
     "subtitle": "Certifications vérifiées avec liens émetteur. Tant qu’aucun credential n’est obtenu, cette page reste non publiée.",
     "backToHome": "Retour à l'accueil",
     "endCtaTitle": "Besoin de profondeur paiements / APIs, pas d’une liste de badges ?",
-    "endCtaSubtitle": "Les certifications restent ici. La preuve de delivery est sur Expérience et Systèmes — puis un brief.",
+    "endCtaSubtitle": "Les certifications restent ici. Les réalisations sont sur Expérience et Systèmes — puis un brief.",
     "endCtaButton": "Envoyer un brief"
   },
   "aboutPage": {
@@ -1768,7 +1768,7 @@
     "relatedTitle": "Lectures associées",
     "relatedSubtitle": "Plus sur backends, architecture et plateformes financières.",
     "relatedCaseStudiesTitle": "Études de cas associées",
-    "relatedCaseStudiesSubtitle": "Patterns production issus de la delivery banque, paiements et plateformes.",
+    "relatedCaseStudiesSubtitle": "Patterns production issus de missions en banque, paiements et plateformes.",
     "viewAllArticles": "Voir tous les articles"
   },
   "depthTeaser": {
@@ -1877,7 +1877,7 @@
   },
   "systemsPage": {
     "metaTitle": "Études de cas | Paiements, PSP, ledger | SAIFCORE",
-    "metaDescription": "Produits live, labs ouverts et patterns de production — paiements, corridors PSP et FinTech comme preuve la plus forte. Le code client confidentiel reste dehors.",
+    "metaDescription": "Produits en production, labos ouverts et patterns de production — paiements, corridors PSP et FinTech comme preuve la plus forte. Le code client confidentiel reste dehors.",
     "kicker": "Travail · Études de cas",
     "title": "Systèmes livrés et patterns réutilisables.",
     "subtitle": "Paiements, corridors PSP, ledger et backends. Le code client confidentiel reste dehors. Les décisions réutilisables restent.",
@@ -1891,7 +1891,7 @@
     "endCtaButton": "Envoyer un brief de projet",
     "filterLabel": "Filtrer les études de cas",
     "filterAll": "Tout",
-    "filterLive": "Live",
+    "filterLive": "En production",
     "filterLab": "Labo",
     "filterConfidential": "Confidentiel"
   },
@@ -1899,19 +1899,19 @@
     "metaTitle": "Ecom 360 PME — Étude de cas | Livraison produit | SAIFCORE",
     "metaDescription": "Étude de cas approfondie : plateforme commerce multi-tenant livrée et opérée en Afrique de l'Ouest — contraintes réseau, mobile money à la vente, exports comptables.",
     "backToSystems": "Toutes les études de cas",
-    "eyebrow": "Étude de cas · Produit live",
+    "eyebrow": "Étude de cas · Produit en production",
     "title": "Ecom 360 PME",
     "subtitle": "Ops commerce pour les détaillants d'Afrique de l'Ouest — POS, inventaire, Wave & Orange Money à chaque vente, et exports comptables. Livré et opéré en production.",
     "market": "Sénégal · Afrique de l'Ouest",
     "status": "En production",
-    "liveCta": "Voir le produit live",
+    "liveCta": "Voir le produit en ligne",
     "offersCta": "Livraison produit & startup",
-    "proofLine": "Livré et opéré en production en Afrique de l'Ouest — pas une démo, pas un deck. 10+ commerces live aujourd’hui.",
+    "proofLine": "Livré et opéré en production en Afrique de l'Ouest — pas une démo, pas un deck. plus de 10 commerces en production aujourd’hui.",
     "metricsLabel": "Signaux",
     "metrics": [
       {
         "value": "10+",
-        "label": "Commerces live",
+        "label": "Commerces en production",
         "description": "Activité quotidienne sur la plateforme au Sénégal et dans la région."
       },
       {
@@ -1920,7 +1920,7 @@
         "description": "Mobile money encaissé en caisse, avec des exports qu'un comptable peut rapprocher."
       },
       {
-        "value": "Live",
+        "value": "En ligne",
         "label": "Afrique de l'Ouest",
         "description": "Vraies contraintes réseau, wallets et multi-boutiques — pas une démo labo."
       }
@@ -1945,7 +1945,7 @@
       "Reporting"
     ],
     "architectureLabel": "Architecture",
-    "architecture": "SPA React pour la caisse et les tableaux de bord ; API REST Spring Boot multi-tenant ; jobs async pour rapports, imports et exports comptables ; inventaire par boutique et accès staff par rôles.",
+    "architecture": "SPA React pour la caisse et les tableaux de bord ; API REST Spring Boot multi-tenant ; jobs async pour rapports, imports et exports comptables ; inventaire par boutique et accès du personnel par rôle.",
     "decisionsLabel": "Décisions",
     "decisions": [
       {
@@ -2005,7 +2005,7 @@
       }
     ],
     "problemLabel": "Problème",
-    "problem": "Construire une API de paiement « happy path » est facile. Le difficile commence quand le PSP timeout (a-t-il capturé ou non ?), le client retry après un timeout HTTP, un webhook arrive 3 fois, un consumer Kafka tombe pendant que les events s’accumulent, ou un déploiement casse 20 % du trafic. Haute disponibilité perçue et correctness financière divergent — un failover aveugle vers un second PSP peut créer un double débit ; un retry non idempotent aussi.",
+    "problem": "Une API de paiement est simple quand tout va bien. Le difficile commence quand le PSP ne répond pas (a-t-il débité ou non ?), le client relance après un timeout HTTP, un webhook arrive 3 fois, un consumer Kafka tombe pendant que les events s’accumulent, ou un déploiement casse 20 % du trafic. Haute disponibilité perçue et correctness financière divergent — un failover aveugle vers un second PSP peut créer un double débit ; un retry non idempotent aussi.",
     "solutionLabel": "Solution",
     "solution": "Une règle unique : aucun paiement perdu, aucun traité deux fois — même quand le système n’est pas disponible à 100 %. Chaîne d’invariants : Identity → Authorization → Idempotency → State Machine → PSP (incertitude first-class) → Ledger → Event → Reconciliation → Observability. Timeout PSP ≠ FAILED ; l’incertitude est IN_RECONCILIATION, pas une excuse pour appeler PSP B.",
     "constraintsLabel": "Contraintes",
@@ -2090,18 +2090,18 @@
   },
   "caseStudyDoubleEntryLedger": {
     "metaTitle": "Double-Entry Ledger Platform — Étude de cas | Ledger Fintech | SAIFCORE",
-    "metaDescription": "Monolithe modulaire pour wallets et flux en partie double — journaux équilibrés, posting idempotent, outbox Kafka, retraits maker/checker. Java 21 · Spring Boot 3.4.",
+    "metaDescription": "Monolithe modulaire pour wallets et flux en partie double — journaux équilibrés, écriture idempotente, outbox Kafka, retraits maker/checker. Java 21 · Spring Boot 3.4.",
     "backToSystems": "Toutes les études de cas",
     "eyebrow": "Étude de cas · Plateforme de référence",
     "title": "Double-Entry Ledger Platform",
-    "subtitle": "Un monolithe modulaire pensé production pour wallets et flux en partie double en fintech et paiements — postings équilibrés, commandes idempotentes, et une démo live sur la vraie API.",
+    "subtitle": "Un monolithe modulaire pensé production pour wallets et flux en partie double en fintech et paiements — écritures équilibrées, commandes idempotentes, et une démo branchée sur la vraie API.",
     "market": "Fintech · Paiements · Wallets",
     "status": "Référence · Monolithe modulaire",
     "repoCta": "Voir sur GitHub",
     "offersCta": "Modes de collaboration",
     "proofLine": "Pas un tableur de soldes. Stack Compose exécutable avec journaux append-only, outbox transactionnel, retraits maker/checker, et une UI showcase branchée sur les vrais endpoints.",
-    "routingRuleLabel": "Règle d’or du posting",
-    "routingRule": "Chaque mouvement d’argent est un ensemble de journal_entries équilibré. Retries et refs fournisseur en double dédupliquent via clés d’idempotence dans la transaction de posting. Les triggers DB rejettent UPDATE/DELETE sur le journal — les corrections sont de nouvelles écritures, jamais des edits silencieux.",
+    "routingRuleLabel": "Règle d’or de l’écriture comptable",
+    "routingRule": "Chaque mouvement d’argent est un ensemble de journal_entries équilibré. Retries et refs fournisseur en double dédupliquent via clés d’idempotence dans la transaction d’écriture. Les triggers DB rejettent UPDATE/DELETE sur le journal — les corrections sont de nouvelles écritures, jamais des edits silencieux.",
     "metricsLabel": "Signaux",
     "metrics": [
       {
@@ -2112,7 +2112,7 @@
       {
         "value": "Idempotent",
         "label": "Commandes",
-        "description": "Advisory locks scopés + clés d’idempotence dans les transactions de posting."
+        "description": "Advisory locks scopés + clés d’idempotence dans les transactions d’écriture."
       },
       {
         "value": "Outbox",
@@ -2123,11 +2123,11 @@
     "problemLabel": "Problème",
     "problem": "Les produits wallet et paiement exigent des mouvements d’argent auditables sous retries, webhooks et pression ops. Soldes façon tableur et mises à jour destructives échouent en conformité. Sans idempotence, un timeout client ou un callback fournisseur en double crée un double post. Sans outbox, Kafka peut annoncer un état jamais commit.",
     "solutionLabel": "Solution",
-    "solution": "Monolithe modulaire : domain, persistence, services applicatifs et adaptateur HTTP en modules Maven. Flux produit dans PaymentApplicationService — transfert P2P, paiement marchand (brut + commission plateforme), retrait (maker/checker optionnel), reversal, et settlement dépôt depuis webhooks fournisseur signés. UI démo live sur / qui exerce la vraie API.",
+    "solution": "Monolithe modulaire : domain, persistence, services applicatifs et adaptateur HTTP en modules Maven. Flux produit dans PaymentApplicationService — transfert P2P, paiement marchand (brut + commission plateforme), retrait (maker/checker optionnel), reversal, et settlement dépôt depuis webhooks fournisseur signés. UI de démo fonctionnelle sur / qui exerce la vraie API.",
     "constraintsLabel": "Contraintes",
     "constraints": [
-      "Postings équilibrés uniquement — verrouillage de comptes et gardes anti-passif négatif sur le chemin critique.",
-      "Clés d’idempotence et refs fournisseur doivent dédupliquer dans la transaction de posting.",
+      "Écritures équilibrées uniquement — verrouillage de comptes et gardes anti-passif négatif sur le chemin critique.",
+      "Clés d’idempotence et refs fournisseur doivent dédupliquer dans la transaction d’écriture.",
       "Au-delà de ledger.withdrawal.approval-threshold-minor, les retraits renvoient 202 + id d’approbation pending.",
       "Faucet démo (/api/v1/demo/**) gated par DEMO_MODE_ENABLED — jamais en production.",
       "HMAC webhook (WEBHOOK_HMAC_SECRET) requis pour le settlement des dépôts fournisseur."
@@ -2136,12 +2136,12 @@
     "architectureFlow": [
       "HTTP / Webhooks",
       "Services paiement",
-      "Posting ledger",
+      "Écriture au ledger",
       "Outbox / Kafka",
       "Réconciliation"
     ],
     "architectureLabel": "Architecture",
-    "architecture": "ledger-domain (types/modèles) → ledger-persistence (JPA, Flyway) → ledger-core (posting, paiements, wallet, outbox, réconciliation, vérif webhook) → ledger-platform (packaging Spring Boot, REST, security, OpenAPI). Compose : PostgreSQL 16, Redis 7, Kafka, Prometheus, Grafana. OTLP optionnel via Micrometer/OpenTelemetry.",
+    "architecture": "ledger-domain (types/modèles) → ledger-persistence (JPA, Flyway) → ledger-core (écritures, paiements, wallet, outbox, réconciliation, vérif webhook) → ledger-platform (packaging Spring Boot, REST, security, OpenAPI). Compose : PostgreSQL 16, Redis 7, Kafka, Prometheus, Grafana. OTLP optionnel via Micrometer/OpenTelemetry.",
     "decisionsLabel": "Décisions",
     "decisions": [
       {
@@ -2391,7 +2391,7 @@
         "body": "Plateformes multi-filiales où chaque solde peut s’expliquer.",
         "points": [
           "Architecture multi-entités",
-          "Ledgers & règles de posting",
+          "Ledgers & règles d’écriture",
           "Contraintes réglementaires (BCEAO, UEMOA et au-delà)"
         ]
       },
@@ -2606,7 +2606,7 @@
         "body": "Une mission cadrée pour livrer paiements, ledger ou backend en production, avec votre équipe ou pour elle.",
         "deliverables": [
           "Intégrations prestataires, mobile-money et agrégateurs",
-          "Ledger, règles de posting et réconciliation",
+          "Ledger, règles d’écriture et réconciliation",
           "Services backend et pipelines d’événements",
           "Tests, runbooks et documentation de transfert"
         ],
