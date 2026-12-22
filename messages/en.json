@@ -5,7 +5,7 @@
     "ogTitle": "Payment correctness · APIs & West Africa rails · SAIFCORE",
     "ogDescription": "Money flows that stay correct when the rails fail — replayed callbacks, PSP timeouts, reconciliation drift. Multi-entity APIs and mobile money. Dakar · remote worldwide.",
     "twitterDescription": "Payment correctness · APIs & West Africa rails. Wave, Orange Money, Free Money · Bank of Africa patterns via Synapse · Ecom 360 in production. Dakar · remote.",
-    "jsonLdJobTitle": "Payment & API engineer",
+    "jsonLdJobTitle": "Senior Backend Engineer, Payments & Banking",
     "jsonLdDescription": "Payment-correctness and API engineer — Wave, Orange Money, Free Money, and multi-entity Bank of Africa patterns via Synapse. Designs services that stay correct under retries, callbacks, and timeouts. Public proof: Ecom 360 in production; confidential Synapse patterns; open-source labs. Dakar · remote worldwide.",
     "jsonLdServiceName": "Payment correctness & API management",
     "jsonLdServiceDescription": "Design and audit of money flows, API gateways, and distributed reliability on West African rails — including PSP corridors and multi-entity banking integrations when the problem requires it.",
@@ -501,7 +501,7 @@
   },
   "aboutSpec": {
     "role": "role",
-    "roleValue": "Payment & API engineer",
+    "roleValue": "Senior Backend Engineer, Payments & Banking",
     "focus": "focus",
     "focusValue": "Payment correctness · PSPs · APIs · West Africa rails",
     "stack": "stack",
@@ -1543,7 +1543,7 @@
         "level": "Professional working (written)"
       }
     ],
-    "p1": "Payment & API engineer — I design systems so a retry cannot charge twice.",
+    "p1": "Senior Backend Engineer, payments and banking — I design systems so a retry cannot charge twice.",
     "p2a": "For banks, fintechs, and product teams I ship with",
     "p2b": "Java and Spring Boot",
     "p2c": " — the work is failure modes: double callbacks, PSP timeouts, stuck states, and reconciliation that drifts.",
@@ -1567,7 +1567,7 @@
       "AWS",
       "Software architecture"
     ],
-    "cardRole": "Payment & API engineer",
+    "cardRole": "Senior Backend Engineer, Payments & Banking",
     "cardTagline": "Dakar · West Africa rails · Remote worldwide",
     "statYearsValue": "5",
     "statYears": "Years shipping backends",
@@ -1699,7 +1699,7 @@
     "endCtaButton": "Send a brief"
   },
   "aboutPage": {
-    "metaTitle": "About | Payment & API engineer | SAIFCORE",
+    "metaTitle": "About | Saïfoulaye Diallo, Senior Backend Engineer",
     "metaDescription": "Saïfoulaye Diallo (SAIFCORE) — payment correctness and API management on West Africa rails. Bank of Africa Group via Synapse; Wave, Orange Money, Free Money. Dakar · remote worldwide.",
     "title": "About",
     "subtitle": "Payment correctness, APIs, and West Africa rails. Strongest proof in banking and FinTech. Dakar · remote worldwide.",

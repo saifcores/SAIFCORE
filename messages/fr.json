@@ -5,7 +5,7 @@
     "ogTitle": "Justesse des paiements · APIs & rails UEMOA · SAIFCORE",
     "ogDescription": "Des flux d’argent justes quand les rails cassent — callbacks rejoués, délais d’attente PSP, réconciliation. APIs multi-filiales et mobile money. Dakar · à distance, partout.",
     "twitterDescription": "Justesse des paiements · APIs & rails UEMOA. Wave, Orange Money, Free Money · patterns Bank of Africa via Synapse · Ecom 360 en production. Dakar · remote.",
-    "jsonLdJobTitle": "Ingénieur paiements & APIs",
+    "jsonLdJobTitle": "Ingénieur backend senior, paiements et banque",
     "jsonLdDescription": "Ingénieur de la justesse des flux de paiement et des APIs — Wave, Orange Money, Free Money, et patterns multi-filiales Bank of Africa via Synapse. Conçoit des services qui restent justes sous retries, callbacks et délais d’attente. Preuve publique : Ecom 360 en production ; patterns confidentiels issus de Synapse ; labs open source. Dakar · à distance, partout.",
     "jsonLdServiceName": "Justesse des paiements & gestion d’APIs",
     "jsonLdServiceDescription": "Audit et conception de flux d’argent, gateways API, et fiabilité distribuée sur les rails d’Afrique de l’Ouest — dont corridors PSP et intégrations bancaires multi-entités quand le problème l’exige.",
@@ -501,7 +501,7 @@
   },
   "aboutSpec": {
     "role": "rôle",
-    "roleValue": "Ingénieur paiements & APIs",
+    "roleValue": "Ingénieur backend senior, paiements et banque",
     "focus": "focus",
     "focusValue": "Justesse des paiements · PSP · APIs · rails UEMOA",
     "stack": "stack",
@@ -1553,7 +1553,7 @@
         "level": "Professionnel (écrit)"
       }
     ],
-    "p1": "Ingénieur paiements & APIs — je conçois des systèmes où un retry ne peut pas débiter deux fois.",
+    "p1": "Ingénieur backend senior, paiements et banque — je conçois des systèmes où un retry ne peut pas débiter deux fois.",
     "p2a": "Pour les banques, fintechs et équipes produit, je livre avec",
     "p2b": "Java et Spring Boot",
     "p2c": " — le travail, ce sont les modes de panne : double callback, timeout PSP, états bloqués, réconciliation qui dérive.",
@@ -1577,7 +1577,7 @@
       "AWS",
       "Architecture logicielle"
     ],
-    "cardRole": "Ingénieur paiements & APIs",
+    "cardRole": "Ingénieur backend senior, paiements et banque",
     "cardTagline": "Dakar · rails UEMOA · à distance, partout",
     "statYearsValue": "5",
     "statYears": "Années de delivery backend",
@@ -1709,7 +1709,7 @@
     "endCtaButton": "Envoyer un brief"
   },
   "aboutPage": {
-    "metaTitle": "À propos | Ingénieur paiements & APIs | SAIFCORE",
+    "metaTitle": "À propos | Saïfoulaye Diallo, ingénieur backend senior",
     "metaDescription": "Saïfoulaye Diallo (SAIFCORE) — justesse des paiements et gestion d’APIs sur les rails UEMOA. Bank of Africa Group via Synapse ; Wave, Orange Money, Free Money. Dakar · à distance, partout.",
     "title": "À propos",
     "subtitle": "Justesse des paiements, APIs et rails UEMOA. Preuve la plus forte en banque et FinTech. Dakar · à distance, partout.",
