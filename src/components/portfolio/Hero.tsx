@@ -16,10 +16,12 @@ export async function Hero() {
   const resumeUrl = getResumeUrl(locale);
   const resumeDownload = getResumeDownloadFilename(locale);
   const localResume = Boolean(resumeUrl && isLocalResume(resumeUrl));
-  const projectBriefHref = `${getPathname({
+  const navLocale = locale === "fr" ? "fr" : "en";
+  const experienceHref = getPathname({ href: "/experience", locale: navLocale });
+  const hiringHref = `${getPathname({
     href: "/contact",
-    locale: locale === "fr" ? "fr" : "en",
-  })}?intent=freelance`;
+    locale: navLocale,
+  })}?intent=hiring`;
 
   return (
     <header
@@ -44,26 +46,27 @@ export async function Hero() {
             {t("title")} <span className="hero-accent">{t("titleAccent")}</span>{" "}
             {t("titleRest")}
           </h1>
-          <div
-            className="fade-up flex flex-wrap items-center gap-3"
+          <p
+            className="fade-up m-0 max-w-[50ch] text-[clamp(17px,1.5vw,19px)] leading-snug text-[var(--text-secondary)]"
             style={{ animationDelay: "120ms" }}
           >
-            <a
-              href={projectBriefHref}
-              className="btn-primary inline-flex h-[52px] items-center gap-2.5 px-[22px] text-base"
-            >
-              {t("ctaProject")} <span aria-hidden>→</span>
-            </a>
-            <a
-              href="#work"
-              className="btn-outline inline-flex h-[52px] items-center px-[22px] text-base font-medium"
-            >
-              {t("ctaPrimary")}
-            </a>
+            {t("subtitle")}
+          </p>
+          <p
+            className="fade-up m-0 font-mono text-[13px] tracking-[0.02em] text-[var(--text-primary)]"
+            style={{ animationDelay: "150ms" }}
+          >
+            <span className="sr-only">{t("stackLabel")}: </span>
+            {t("stackLine")}
+          </p>
+          <div
+            className="fade-up flex flex-wrap items-center gap-3"
+            style={{ animationDelay: "180ms" }}
+          >
             {resumeUrl ? (
               <a
                 href={resumeUrl}
-                className="inline-flex h-[52px] items-center gap-2 px-2 text-base font-medium text-[var(--text-primary)]"
+                className="btn-primary inline-flex h-[52px] items-center gap-2.5 px-[22px] text-base"
                 {...(localResume
                   ? { download: resumeDownload }
                   : {
@@ -84,22 +87,28 @@ export async function Hero() {
                 {t("ctaResume")}
               </a>
             ) : null}
+            <a
+              href={experienceHref}
+              className="btn-outline inline-flex h-[52px] items-center px-[22px] text-base font-medium"
+            >
+              {t("ctaExperience")}
+            </a>
+            <a
+              href={hiringHref}
+              className="inline-flex h-[52px] items-center gap-2 px-2 text-base font-medium text-[var(--text-primary)] underline decoration-[var(--border-strong)] underline-offset-4 hover:text-[var(--accent-text)]"
+            >
+              {t("ctaContact")} <span aria-hidden>→</span>
+            </a>
           </div>
           <p
-            className="fade-up m-0 max-w-[46ch] text-[clamp(17px,1.5vw,19px)] leading-snug text-[var(--text-secondary)]"
-            style={{ animationDelay: "180ms" }}
-          >
-            {t("subtitle")}
-          </p>
-          <p
-            className="fade-up m-0 inline-flex h-9 items-center gap-2.5 self-start rounded-full border border-[var(--border-subtle)] bg-[color-mix(in_srgb,var(--bg-elevated)_70%,transparent)] px-3.5 text-sm"
+            className="fade-up m-0 inline-flex min-h-9 items-center gap-2.5 self-start rounded-full border border-[var(--border-subtle)] bg-[color-mix(in_srgb,var(--bg-elevated)_70%,transparent)] px-3.5 py-1.5 text-sm"
             style={{ animationDelay: "240ms" }}
           >
             <span
               aria-hidden
-              className="h-2 w-2 rounded-full bg-[var(--signal)] shadow-[0_0_0_3px_rgba(47,125,91,0.16)]"
+              className="h-2 w-2 shrink-0 rounded-full bg-[var(--signal)] shadow-[0_0_0_3px_rgba(47,125,91,0.16)]"
             />
-            {t("badge")}
+            {tCommon("availabilityStatus")}
           </p>
         </div>
         <LedgerFlow />

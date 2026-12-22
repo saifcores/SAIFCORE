@@ -80,7 +80,7 @@ export function StickyActionBar() {
           </a>
         ) : null}
         <Link
-          href="/contact"
+          href={{ pathname: "/contact", query: { intent: "hiring" } }}
           className="btn-primary inline-flex min-h-11 min-w-0 flex-[1.15] items-center justify-center px-2.5 text-sm min-[400px]:min-h-12 min-[400px]:px-3"
         >
           {t("contact")}

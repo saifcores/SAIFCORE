@@ -43,6 +43,9 @@ export async function Footer() {
             <span className="text-[15px] leading-relaxed text-[var(--text-muted)]">
               {t("tagline")}
             </span>
+            <span className="text-[15px] leading-relaxed text-[var(--text-primary)]">
+              {tCommon("availabilityStatus")}
+            </span>
           </div>
           <nav
             aria-label={t("pagesLabel")}
