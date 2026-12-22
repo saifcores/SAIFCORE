@@ -1449,9 +1449,9 @@
     "subtitle": "Là où le travail s’est fait.",
     "viewAll": "Expérience complète",
     "downloadCv": "Télécharger le CV",
-    "hiringLine": "Tout est vérifiable indépendamment. Pas de badges payants, pas de citations inventées. Les recommandations nommées sont sur LinkedIn. L’intitulé du contrat Synapse est Consultant Ingénieur Backend. Senior décrit le niveau du travail.",
+    "hiringLine": "Tout est vérifiable : intitulés, employeurs et dates correspondent au CV et à LinkedIn.",
     "valueTitle": "Ce que vous obtenez",
-    "valueBody": "Livraison terrain sur plateformes bancaires et de paiement — APIs, corridors PSP, ownership en production. Résultats vérifiables : Bank of Africa Group via Synapse, rails Wave / Orange Money / Free Money.",
+    "valueBody": "Cinq ans de backend en Java et Spring Boot : plateformes bancaires du groupe Bank of Africa via Synapse, mobile money et crédit chez ENG Technologie, et avant cela un SaaS pour petites entreprises.",
     "stackLabel": "Stack",
     "clientLabel": "Client",
     "contributionsLabel": "Contributions clés",
@@ -1467,107 +1467,107 @@
     "showLess": "Afficher moins",
     "items": [
       {
-        "role": "Consultant Ingénieur Backend — Systèmes bancaires & paiements",
+        "role": "Ingénieur backend senior (consultant)",
         "company": "Synapse Groupe",
-        "client": "Bank of Africa — Groupe Bank of Africa",
+        "client": "Groupe Bank of Africa",
         "logo": "synapse.jpeg",
-        "period": "Fév 2025 — Présent",
-        "location": "Ngor / Almadies, région de Dakar, Sénégal",
+        "period": "Févr. 2025 – Présent",
+        "location": "Dakar, Sénégal",
         "employment": "Temps plein",
         "workplace": "Sur site",
-        "summary": "Détaché dans les équipes d'ingénierie du Groupe Bank of Africa via Synapse Groupe — plateformes bancaires enterprise pour paiements, virements et traitement de transactions, au service de plus de 11 filiales.",
+        "summary": "Des fonctionnalités bancaires mises en production dans plus de 11 filiales du groupe Bank of Africa, sur des plateformes mutualisées de paiements, virements et traitement de transactions.",
         "highlights": [
-          "Concevoir et faire évoluer les services backend des opérations bancaires critiques — paiements, virements et traitement de transactions — dans un environnement d’environ 50K transactions/jour. Ce chiffre est le volume de la plateforme, pas un débit personnel.",
-          "Construire des APIs enterprise reliant applications bancaires cœur, middleware et systèmes tiers, avec un focus sécurité et des contrats d'intégration stables.",
-          "Moderniser des services backend legacy vers une approche microservices / clean architecture, pour la maintenabilité et la résilience opérationnelle.",
-          "Livrer des fonctionnalités déployées dans plus de 11 filiales Bank of Africa, en coordination avec les équipes IT filiales sur l'intégration et les mises en production.",
-          "Produire des rapports bancaires réglementaires et opérationnels avec JasperReports.",
-          "Faire monter la qualité via revues de code, résolution d'incidents et amélioration des pratiques d'ingénierie."
+          "Services backend sur une plateforme bancaire à fort volume : paiements, virements et traitement de transactions.",
+          "APIs REST d’entreprise reliant les applications bancaires cœur, le middleware et les systèmes tiers, avec des contrats d’intégration sécurisés et cohérents.",
+          "Migration de services backend historiques vers des microservices et une architecture propre, pour la maintenabilité et la résilience.",
+          "Mises en production coordonnées avec les équipes informatiques de plus de 11 filiales.",
+          "Rapports bancaires réglementaires et opérationnels avec JasperReports ; revues de code et correction d’anomalies."
         ],
         "stack": [
           "Java",
           "Spring Boot",
-          "Spring Data",
           "Microservices",
           "REST APIs",
           "Docker",
           "Kubernetes",
           "CI/CD",
-          "JasperReports",
-          "Clean Architecture"
+          "JasperReports"
         ]
       },
       {
-        "role": "Ingénieur Logiciel — FinTech, crédit digital & mobile money",
+        "role": "Ingénieur backend, fintech et paiements",
         "company": "ENG Technologie Groupe",
         "client": "",
         "logo": "eng.jpeg",
-        "period": "Juil 2023 — Fév 2025",
-        "location": "Dakar-Plateau, région de Dakar, Sénégal",
+        "period": "Juil. 2023 – Févr. 2025",
+        "location": "Dakar, Sénégal",
         "employment": "Temps plein",
         "workplace": "Hybride",
-        "summary": "Microservices backend pour une plateforme FinTech couvrant crédit digital, traitement des paiements et intégrations mobile money.",
+        "summary": "Encaissement et décaissement Wave et Orange Money automatisés pour une plateforme de crédit digital en microservices Java.",
         "highlights": [
-          "Intégrer les APIs Wave et Orange Money pour automatiser encaissement et décaissement, et fiabiliser les transactions mobile money.",
-          "Concevoir des microservices pour l'onboarding client, les opérations de crédit et les workflows de paiement.",
-          "Introduire un traitement asynchrone event-driven avec Apache Kafka pour absorber la montée des volumes.",
-          "Sécuriser les APIs avec Spring Security et les mécanismes d'authentification / autorisation OAuth2 / JWT.",
-          "Optimiser les pipelines GitLab CI/CD pour raccourcir les cycles de release."
+          "Intégration des APIs Wave et Orange Money pour automatiser encaissement et décaissement, et fiabiliser les transactions mobile money.",
+          "Conception de microservices pour l’inscription des clients, les opérations de crédit et les flux de paiement.",
+          "Traitement événementiel avec Apache Kafka, avec des traitements idempotents pour qu’une relance ne débite jamais deux fois.",
+          "Sécurisation des APIs avec Spring Security, OAuth2 et JWT.",
+          "Optimisation des pipelines GitLab CI/CD pour raccourcir les cycles de mise en production."
         ],
         "stack": [
           "Java",
           "Spring Boot",
+          "Spring Security",
+          "OAuth2",
+          "JWT",
           "Apache Kafka",
           "PostgreSQL",
           "AWS",
           "Docker",
-          "GitLab CI/CD",
-          "REST APIs",
-          "OAuth2",
-          "JWT"
+          "GitLab CI/CD"
         ]
       },
       {
-        "role": "Ingénieur Logiciel (Freelance) — SaaS pour PME & commerce informel",
-        "company": "Mafalia — Applications Ecom & Fintech",
+        "role": "Ingénieur logiciel (freelance), SaaS pour PME",
+        "company": "Mafalia",
         "client": "",
         "logo": "mafalia.jpeg",
-        "period": "Juin 2022 — Nov 2023 · en parallèle d'ENG dès juil. 2023",
-        "location": "Région de Dakar, Sénégal",
+        "period": "Juin 2022 – Nov. 2023 · en parallèle d’ENG dès juillet 2023",
+        "location": "Dakar, Sénégal",
         "employment": "Freelance",
         "workplace": "À distance",
-        "summary": "Développement backend d'une plateforme SaaS aidant PME et commerçants informels à piloter ventes, stocks, commandes et finances.",
+        "summary": "Temps de réponse des APIs réduits d’environ 30 % sur un SaaS multi-tenant qui aide les petites entreprises à gérer ventes, stocks, commandes et finances.",
         "highlights": [
-          "Réduire les temps de réponse API d'environ 30% via l'optimisation des requêtes et le refactoring de la logique métier.",
-          "Construire des APIs REST pour stocks, commandes, ventes et workflows financiers.",
-          "Mettre en place cache et traitement asynchrone pour garder la plateforme réactive à mesure que le nombre de commerçants augmentait.",
-          "Améliorer la maintenabilité via documentation technique et pratiques qualité (SonarQube)."
+          "Temps de réponse des APIs réduits d’environ 30 % grâce à l’optimisation des requêtes et à la refonte de la logique métier.",
+          "APIs REST pour les stocks, les commandes, les ventes et les flux financiers.",
+          "Cache et traitement asynchrone pour garder la plateforme réactive à mesure que le nombre de commerçants augmentait.",
+          "Maintenabilité améliorée par la documentation technique et des pratiques de qualité de code."
         ],
         "stack": [
           "Java",
           "Spring Boot",
           "MySQL",
           "Angular",
-          "TypeScript",
-          "REST APIs"
+          "TypeScript"
         ]
       },
       {
-        "role": "Ingénieur Logiciel — Plateforme HealthTech",
+        "role": "Ingénieur logiciel, HealthTech",
         "company": "SarayaTech Senegal",
         "client": "",
         "logo": "saraya.jpeg",
-        "period": "Déc 2021 — Mai 2022",
+        "period": "Déc. 2021 – Mai 2022",
         "location": "Sénégal",
         "employment": "Contrat",
         "workplace": "Sur site",
-        "summary": "Développement full-stack d'une plateforme de santé couvrant les opérations cliniques, pharmacie et laboratoire.",
+        "summary": "Modules clinique, pharmacie et laboratoire livrés pour une plateforme de santé.",
         "highlights": [
-          "Développer les services backend et fonctionnalités pour la gestion des patients, consultations et prescriptions.",
-          "Concevoir les APIs REST reliant les modules clinique, pharmacie et laboratoire.",
-          "Améliorer les performances via cache et traitement asynchrone."
+          "Services backend et fonctionnalités pour la gestion des patients, des consultations et des prescriptions.",
+          "APIs REST reliant les modules clinique, pharmacie et laboratoire.",
+          "Performances améliorées par le cache et le traitement asynchrone."
         ],
-        "stack": ["Java", "Spring Boot", "Angular", "REST APIs"]
+        "stack": [
+          "Java",
+          "Spring Boot",
+          "Angular"
+        ]
       }
     ]
   },
@@ -2249,20 +2249,20 @@
     "endCtaButton": "Envoyer un brief de projet"
   },
   "experiencePage": {
-    "metaTitle": "Expérience | Ingénieur paiements & APIs | SAIFCORE",
-    "metaDescription": "Synapse pour Bank of Africa Group, produits de paiement ENG Technologie, Mafalia. Wave, Orange Money, Free Money. Dakar · à distance, partout.",
+    "metaTitle": "Expérience | Saïfoulaye Diallo, ingénieur backend senior",
+    "metaDescription": "Quatre postes depuis décembre 2021 : Synapse Groupe pour le groupe Bank of Africa, ENG Technologie Groupe, Mafalia, SarayaTech. Java, Spring Boot, Kafka, PostgreSQL, AWS.",
     "kicker": "Expérience · Rôles",
     "title": "Expérience",
-    "subtitle": "Synapse pour Bank of Africa Group, puis produits de paiement et SaaS PME. Rôles nommés, rails nommés, vérifiables.",
+    "subtitle": "Ingénieur backend senior, paiements et banque. Quatre postes depuis décembre 2021, des plateformes bancaires au mobile money et au SaaS.",
     "backToHome": "Retour à l'accueil",
     "skillsTitle": "Stack technologique production",
     "skillsSubtitle": "Backend, paiements, PSP, livraison — et une direction IA assumée, pas une liste de buzzwords.",
     "midCtaTitle": "Le CV, ou un brief de poste ?",
     "midCtaSubtitle": "Ces rôles sont le document. Réponse sous deux jours ouvrés.",
     "midCtaSecondary": "Contact",
-    "endCtaTitle": "Recruter un ingénieur paiements & APIs ?",
-    "endCtaSubtitle": "Envoyez rôle + stack + périmètre paiements/APIs. Réponse de fit sous deux jours ouvrés — ou un non clair.",
-    "endCtaButton": "Envoyer un brief de poste"
+    "endCtaTitle": "Vous recrutez un ingénieur backend ou paiements senior ?",
+    "endCtaSubtitle": "Envoyez le poste, la stack et le contexte de l’équipe. Réponse sous deux jours ouvrés.",
+    "endCtaButton": "Me contacter"
   },
   "skillsMatrix": {
     "groups": [

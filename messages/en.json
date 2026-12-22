@@ -1439,9 +1439,9 @@
     "subtitle": "Where the work happened.",
     "viewAll": "Full experience",
     "downloadCv": "Download CV",
-    "hiringLine": "Everything is independently verifiable. No paid badges, no invented quotes. Named recommendations stay on LinkedIn. The Synapse contract title is Consultant Backend Engineer. Senior describes the level of the work.",
+    "hiringLine": "Everything here can be checked: titles, employers and dates match the CV and LinkedIn.",
     "valueTitle": "What you get",
-    "valueBody": "Hands-on delivery on banking and payment platforms — APIs, PSP corridors, and production ownership. Checkable outcomes: Bank of Africa Group via Synapse, Wave / Orange Money / Free Money rails.",
+    "valueBody": "Five years of hands-on backend work in Java and Spring Boot: banking platforms for Bank of Africa Group through Synapse, mobile money and lending at ENG Technologie, SaaS for small businesses before that.",
     "stackLabel": "Stack",
     "clientLabel": "Client",
     "contributionsLabel": "Key contributions",
@@ -1457,107 +1457,107 @@
     "showLess": "Show less",
     "items": [
       {
-        "role": "Consultant Backend Engineer — Banking & Payment Systems",
+        "role": "Senior Backend Engineer (Consultant)",
         "company": "Synapse Groupe",
-        "client": "Bank of Africa — Groupe Bank of Africa",
+        "client": "Bank of Africa Group",
         "logo": "synapse.jpeg",
-        "period": "Feb 2025 — Present",
-        "location": "Ngor / Almadies, Dakar Region, Senegal",
+        "period": "Feb 2025 – Present",
+        "location": "Dakar, Senegal",
         "employment": "Full-time",
         "workplace": "On-site",
-        "summary": "Embedded in Bank of Africa Group's engineering teams through Synapse Groupe — enterprise banking platforms for payments, transfers, and transaction processing across 11+ subsidiaries.",
+        "summary": "Banking features shipped to 11+ Bank of Africa Group subsidiaries, on shared platforms for payments, transfers and transaction processing.",
         "highlights": [
-          "Design and evolve backend services for critical banking operations — payments, transfers, and transaction processing — in an environment that handles about 50K transactions/day. That figure is the platform’s volume, not a personal throughput.",
-          "Build enterprise APIs connecting core banking applications, middleware, and third-party systems, with a focus on security and consistent integration contracts.",
-          "Modernize legacy backend services toward a microservices / clean architecture approach, improving maintainability and operational resilience.",
-          "Deliver features deployed across 11+ Bank of Africa subsidiaries, coordinating with subsidiary IT teams on integration and production rollouts.",
-          "Build regulatory and operational banking reports with JasperReports.",
-          "Raise code quality through code reviews, defect resolution, and engineering-practice improvements."
+          "Backend services on a high-volume banking platform: payments, transfers and transaction processing.",
+          "Enterprise REST APIs connecting core banking applications, middleware and third-party systems, with secure and consistent integration contracts.",
+          "Legacy backend services moved toward microservices and clean architecture, for maintainability and resilience.",
+          "Production rollouts coordinated with subsidiary IT teams across 11+ subsidiaries.",
+          "Regulatory and operational banking reports built with JasperReports; code reviews and defect resolution."
         ],
         "stack": [
           "Java",
           "Spring Boot",
-          "Spring Data",
           "Microservices",
           "REST APIs",
           "Docker",
           "Kubernetes",
           "CI/CD",
-          "JasperReports",
-          "Clean Architecture"
+          "JasperReports"
         ]
       },
       {
-        "role": "Software Engineer — FinTech, Digital Lending & Mobile Money",
+        "role": "Backend Engineer, Fintech & Payments",
         "company": "ENG Technologie Groupe",
         "client": "",
         "logo": "eng.jpeg",
-        "period": "Jul 2023 — Feb 2025",
-        "location": "Dakar-Plateau, Dakar Region, Senegal",
+        "period": "Jul 2023 – Feb 2025",
+        "location": "Dakar, Senegal",
         "employment": "Full-time",
         "workplace": "Hybrid",
-        "summary": "Built backend microservices for a FinTech platform covering digital lending, payment processing, and mobile money integrations.",
+        "summary": "Wave and Orange Money collection and disbursement automated for a digital lending platform built on Java microservices.",
         "highlights": [
           "Integrated Wave and Orange Money APIs to automate payment collection and disbursement, making mobile money transactions more reliable.",
-          "Designed microservices for customer onboarding, loan and financial operations, and payment workflows.",
-          "Introduced asynchronous, event-driven processing with Apache Kafka to absorb growing transaction volumes.",
-          "Secured APIs with Spring Security and standard authentication/authorization (OAuth2 / JWT).",
-          "Optimized GitLab CI/CD pipelines, shortening release cycles."
+          "Designed microservices for customer onboarding, loan operations and payment workflows.",
+          "Introduced event-driven processing with Apache Kafka, with idempotent handlers so a retry cannot debit twice.",
+          "Secured APIs with Spring Security, OAuth2 and JWT.",
+          "Optimized GitLab CI/CD pipelines to shorten release cycles."
         ],
         "stack": [
           "Java",
           "Spring Boot",
+          "Spring Security",
+          "OAuth2",
+          "JWT",
           "Apache Kafka",
           "PostgreSQL",
           "AWS",
           "Docker",
-          "GitLab CI/CD",
-          "REST APIs",
-          "OAuth2",
-          "JWT"
+          "GitLab CI/CD"
         ]
       },
       {
-        "role": "Software Engineer (Freelance) — SaaS for SMEs & Informal Retail",
-        "company": "Mafalia — Ecom & Fintech apps",
+        "role": "Software Engineer (Freelance), SaaS for SMEs",
+        "company": "Mafalia",
         "client": "",
         "logo": "mafalia.jpeg",
-        "period": "Jun 2022 — Nov 2023 · parallel with ENG from Jul 2023",
-        "location": "Dakar Region, Senegal",
+        "period": "Jun 2022 – Nov 2023 · parallel with ENG from Jul 2023",
+        "location": "Dakar, Senegal",
         "employment": "Freelance",
         "workplace": "Remote",
-        "summary": "Backend development for a SaaS platform helping SMEs and informal retailers manage sales, inventory, orders, and finances.",
+        "summary": "API response times cut by about 30% on a multi-tenant SaaS that helps small businesses run sales, inventory, orders and finances.",
         "highlights": [
-          "Reduced API response times by ~30% through database query optimization and business-logic refactoring.",
-          "Built REST APIs for inventory, order processing, sales, and financial workflows.",
+          "Reduced API response times by about 30% through query optimization and business-logic refactoring.",
+          "Built REST APIs for inventory, order processing, sales and financial workflows.",
           "Implemented caching and asynchronous processing to keep the platform responsive as its merchant base grew.",
-          "Improved maintainability through technical documentation and code-quality practices (SonarQube)."
+          "Improved maintainability with technical documentation and code-quality practices."
         ],
         "stack": [
           "Java",
           "Spring Boot",
           "MySQL",
           "Angular",
-          "TypeScript",
-          "REST APIs"
+          "TypeScript"
         ]
       },
       {
-        "role": "Software Engineer — HealthTech Platform",
+        "role": "Software Engineer, HealthTech",
         "company": "SarayaTech Senegal",
         "client": "",
         "logo": "saraya.jpeg",
-        "period": "Dec 2021 — May 2022",
+        "period": "Dec 2021 – May 2022",
         "location": "Senegal",
         "employment": "Contract",
         "workplace": "On-site",
-        "summary": "Full-stack development for a healthcare platform covering clinical, pharmacy, and laboratory operations.",
+        "summary": "Clinical, pharmacy and laboratory modules delivered for a healthcare platform.",
         "highlights": [
-          "Built backend services and features for patient management, consultations, and prescriptions.",
-          "Designed REST APIs connecting clinical, pharmacy, and lab modules.",
+          "Built backend services and features for patient management, consultations and prescriptions.",
+          "Designed REST APIs connecting the clinical, pharmacy and laboratory modules.",
           "Improved performance with caching and asynchronous processing."
         ],
-        "stack": ["Java", "Spring Boot", "Angular", "REST APIs"]
+        "stack": [
+          "Java",
+          "Spring Boot",
+          "Angular"
+        ]
       }
     ]
   },
@@ -2239,20 +2239,20 @@
     "endCtaButton": "Send a project brief"
   },
   "experiencePage": {
-    "metaTitle": "Experience | Payment & API engineer | SAIFCORE",
-    "metaDescription": "Synapse for Bank of Africa Group, ENG Technologie payment products, Mafalia. Wave, Orange Money, Free Money. Dakar · remote worldwide.",
+    "metaTitle": "Experience | Saïfoulaye Diallo, Senior Backend Engineer",
+    "metaDescription": "Four roles since December 2021: Synapse Groupe for Bank of Africa Group, ENG Technologie Groupe, Mafalia, SarayaTech. Java, Spring Boot, Kafka, PostgreSQL, AWS.",
     "kicker": "Experience · Roles",
     "title": "Experience",
-    "subtitle": "Synapse for Bank of Africa Group, then payment products and SME SaaS. Named roles, named rails, independently verifiable.",
+    "subtitle": "Senior Backend Engineer, Payments & Banking. Four roles since December 2021, from banking platforms to mobile money and SaaS.",
     "backToHome": "Back to Home",
     "skillsTitle": "Production Technology Stack",
     "skillsSubtitle": "Backend, payments, PSPs, delivery — and an applied-AI direction, not a buzzword list.",
     "midCtaTitle": "Need the CV, or a role brief?",
     "midCtaSubtitle": "These roles are the document. I reply within two business days.",
     "midCtaSecondary": "Contact",
-    "endCtaTitle": "Hiring a Payment & API engineer?",
-    "endCtaSubtitle": "Send role + stack + payment/API scope. Fit reply within two business days — or a clear no.",
-    "endCtaButton": "Send a role brief"
+    "endCtaTitle": "Hiring a senior backend or payments engineer?",
+    "endCtaSubtitle": "Send the role, the stack and the team context. I reply within two business days.",
+    "endCtaButton": "Contact me"
   },
   "skillsMatrix": {
     "groups": [

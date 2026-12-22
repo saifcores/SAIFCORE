@@ -34,8 +34,8 @@ const MONTH_INDEX: Record<string, number> = {
   feb: 1,
   february: 1,
   fev: 1,
-  fév: 1,
-  février: 1,
+  fevr: 1,
+  fevrier: 1,
   mar: 2,
   march: 2,
   mars: 2,
@@ -55,8 +55,7 @@ const MONTH_INDEX: Record<string, number> = {
   aug: 7,
   august: 7,
   aou: 7,
-  aoû: 7,
-  août: 7,
+  aout: 7,
   sep: 8,
   sept: 8,
   september: 8,
@@ -69,8 +68,7 @@ const MONTH_INDEX: Record<string, number> = {
   novembre: 10,
   dec: 11,
   december: 11,
-  déc: 11,
-  décembre: 11,
+  decembre: 11,
 };
 
 function normalizeMonthToken(token: string): string {
