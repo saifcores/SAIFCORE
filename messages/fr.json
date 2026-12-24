@@ -11,7 +11,7 @@
     "jsonLdServiceDescription": "Audit et conception de flux d’argent, gateways API, et fiabilité distribuée sur les rails d’Afrique de l’Ouest — dont corridors PSP et intégrations bancaires multi-entités quand le problème l’exige.",
     "jsonLdAvailability": "À distance, partout",
     "jsonLdAreaServed": "Sénégal, Afrique de l'Ouest, Monde entier",
-    "keywords": "Saïfoulaye Diallo, ingénieur backend senior, ingénieur paiements, backend bancaire, fintech, Java, Spring Boot, Kafka, PostgreSQL, AWS, Docker, Kubernetes, microservices, mobile money, Wave, Orange Money, Bank of Africa, Dakar, Sénégal, SAIFCORE",
+    "keywords": "Saïfoulaye Diallo, ingénieur backend senior, ingénieur paiements, backend bancaire, fintech, Java, Spring Boot, Kafka, PostgreSQL, Oracle, AWS, Docker, Kubernetes, microservices, mobile money, Wave, Orange Money, Bank of Africa, Dakar, Sénégal, SAIFCORE",
     "manifestName": "Saïfoulaye Diallo — Ingénieur backend senior",
     "manifestDescription": "Portfolio de Saïfoulaye Diallo, ingénieur backend senior, paiements et banque. Java, Spring Boot, Dakar.",
     "knowsAbout": [
@@ -21,6 +21,7 @@
       "Apache Kafka",
       "PostgreSQL",
       "MySQL",
+      "Oracle",
       "AWS",
       "Docker",
       "Kubernetes",
@@ -46,7 +47,7 @@
     "home": "Accueil",
     "opensInNewTab": "s'ouvre dans un nouvel onglet",
     "backToTop": "Retour en haut",
-    "availabilityStatus": "Ouvert aux postes senior backend et paiements · à distance ou relocalisation",
+    "availabilityStatus": "Disponible en février 2027 · postes senior backend et paiements · Europe ou Afrique francophone",
     "messageSent": "Message envoyé"
   },
   "actionBar": {
@@ -166,7 +167,7 @@
     "orbit": ["Paiements", "APIs", "PSP", "Backend", "Ledger"],
     "subtitle": "Je construis des systèmes bancaires et de paiement en Java et Spring Boot. Aujourd’hui : les plateformes mutualisées du groupe Bank of Africa, au service de plus de 11 filiales. Avant : l’intégration de Wave et Orange Money pour le crédit digital.",
     "stackLabel": "Stack principale",
-    "stackLine": "Java · Spring Boot · Kafka · PostgreSQL · AWS · Docker · Kubernetes",
+    "stackLine": "Java · Spring Boot · Kafka · PostgreSQL · Oracle · AWS · Docker",
     "eyebrow": "Ingénieur backend senior · Paiements & Banque · Dakar",
     "ctaExperience": "Voir mon expérience",
     "ctaContact": "Me contacter",
@@ -208,7 +209,7 @@
       },
       {
         "value": "Wave · Orange Money",
-        "label": "Free Money aussi, en production"
+        "label": "Encaissements et décaissements, en production"
       },
       {
         "value": "Double callback",
@@ -232,7 +233,7 @@
       {
         "kicker": "Profondeur",
         "title": "Justesse des paiements & rails UEMOA",
-        "body": "Wave, Orange Money, Free Money, et APIs bancaires multi-filiales — idempotence, settlement et réconciliation sous panne PSP réelle."
+        "body": "Wave, Orange Money et APIs bancaires multi-filiales — idempotence, settlement et réconciliation sous panne PSP réelle."
       },
       {
         "kicker": "Direction",
@@ -254,7 +255,7 @@
   "expertise": {
     "label": "Expertise",
     "title": "Trois piliers — paiements, APIs, fiabilité.",
-    "lead": "Trois piliers — justesse des paiements, gestion d’APIs, fiabilité distribuée — sur une fondation backend.",
+    "lead": "Chaque pilier correspond à une famille de pannes que j’ai gérée en production, sur une fondation Java et Spring Boot.",
     "proofBadge": "Preuve",
     "foundationBadge": "Fondation",
     "directionBadge": "Direction",
@@ -266,8 +267,8 @@
       {
         "num": "01",
         "title": "Justesse des paiements",
-        "short": "Idempotence, settlement, ledger et corridors Wave / Orange Money / Free Money — là où un bug coûte de l’argent.",
-        "long": "Flux de paiement où chaque état compte : accepté, confirmé, réglé. Idempotence, réconciliation, pistes d’audit, et corridors PSP (Wave, Orange Money, Free Money) avec failover qui ne débite pas deux fois.",
+        "short": "Idempotence, settlement, ledger et corridors Wave / Orange Money — là où un bug coûte de l’argent.",
+        "long": "Flux de paiement où chaque état compte : accepté, confirmé, réglé. Idempotence, réconciliation, pistes d’audit, et corridors PSP (Wave, Orange Money) avec failover qui ne débite pas deux fois.",
         "problems": [
           "Doubles paiements sur retries",
           "Callbacks « SUCCESS » non réglés",
@@ -323,7 +324,7 @@
     ]
   },
   "expertisePage": {
-    "metaTitle": "Expertise | Paiements, APIs, fiabilité | SAIFCORE",
+    "metaTitle": "Expertise | Saïfoulaye Diallo, ingénieur backend senior",
     "metaDescription": "Trois piliers — justesse des paiements, gestion d’APIs, fiabilité distribuée — sur une fondation backend. Chacun relié à du travail réel.",
     "kicker": "Expertise · Preuve",
     "tocLabel": "Sur cette page",
@@ -351,7 +352,7 @@
       {
         "code": "failure_mode",
         "title": "Concevoir pour la panne",
-        "body": "Timeouts, retries, failover : traités comme des cas nominaux."
+        "body": "Timeouts, retries, failover : conçus dès le départ, pas corrigés après le premier incident."
       },
       {
         "code": "handover",
@@ -376,7 +377,7 @@
     "email": "E-mail"
   },
   "labPage": {
-    "metaTitle": "Architecture Lab | Designs de référence & ADRs | SAIFCORE",
+    "metaTitle": "Architecture Lab | Saïfoulaye Diallo, ingénieur backend senior",
     "metaDescription": "Labs ouverts sur l’orchestration de paiements, le dual PSP et le ledger. Matériel illustratif — rien ici ne décrit un système client en production.",
     "label": "Architecture Lab",
     "title": "Ce que je peux montrer sans NDA client.",
@@ -523,7 +524,7 @@
       },
       {
         "question": "Êtes-vous disponible, et la livraison est-elle remote ?",
-        "answer": "Le poste actuel chez Synapse est à temps plein et sur site, à Dakar. Le travail client écrit est remote depuis Dakar, avec un chevauchement pour les ateliers critiques. La date de démarrage d’un rôle ou d’un projet est dans la réponse. Appels en français ; anglais professionnel à l’écrit."
+        "answer": "Ma mission chez Synapse se termine début février 2027 : je peux démarrer un nouveau poste à partir de cette date. Je vise l’Europe ou l’Afrique francophone, d’abord à distance depuis Dakar, puis en relocalisation. Échanges en français ou en anglais."
       },
       {
         "question": "Comment façonner l'engagement ?",
@@ -531,7 +532,7 @@
       },
       {
         "question": "Pouvez-vous intervenir en contexte bancaire ou paiement régulé ?",
-        "answer": "Oui. Mission Synapse pour les plateformes du Groupe Bank of Africa, intégrations paiement et PSP (Wave, Orange Money, Free Money), pistes d'audit et responsabilité de la production là où conformité et fiabilité comptent."
+        "answer": "Oui. Mission Synapse pour les plateformes du Groupe Bank of Africa, intégrations paiement et PSP (Wave, Orange Money), pistes d'audit et responsabilité de la production là où conformité et fiabilité comptent."
       },
       {
         "question": "Qui fait réellement le travail ?",
@@ -543,7 +544,7 @@
       },
       {
         "question": "Comment démarrer si je recrute ?",
-        "answer": "Ouvrez Expérience sur cette page (Synapse → Bank of Africa d’abord), téléchargez le CV, puis envoyez un brief. Je réponds sous deux jours ouvrés."
+        "answer": "Ouvrez la page Expérience (Synapse → Bank of Africa d’abord), téléchargez le CV, puis contactez-moi. Je réponds sous deux jours ouvrés."
       }
     ]
   },
@@ -563,9 +564,9 @@
           "Apache Kafka",
           "PostgreSQL",
           "MySQL",
+          "Oracle",
           "AWS",
           "Docker",
-          "Kubernetes",
           "GitLab CI/CD",
           "OAuth2",
           "JWT",
@@ -627,7 +628,7 @@
         "label": "Déploiements filiales via Synapse"
       },
       {
-        "value": "Wave · OM · FM",
+        "value": "Wave · OM",
         "label": "Wallets mobile money (SN)"
       },
       {
@@ -910,7 +911,7 @@
         "title": "SDK Mobile Money unifié (Sénégal)",
         "market": "Sénégal",
         "scope": "national",
-        "problem": "Les produits nécessitaient des intégrations séparées pour Orange Money, Wave et Free Money — lancements lents et gestion d'erreurs incohérente entre fournisseurs.",
+        "problem": "Les produits nécessitaient des intégrations séparées pour Orange Money et Wave — lancements lents et gestion d'erreurs incohérente entre fournisseurs.",
         "solution": "Une API pour initier, confirmer et réconcilier — adaptateurs fournisseurs derrière un contrat stable.",
         "architecture": "Pattern adaptateur avec services Spring Boot, clés d'idempotence Redis et événements Kafka pour notifications de règlement async.",
         "security": "Requêtes signées, validation HMAC webhooks et clés API par tenant avec permissions limitées.",
@@ -931,7 +932,7 @@
         "decisions": [
           {
             "title": "Contrat unifié",
-            "body": "Exposer une API stable et cacher les différences Wave, Orange Money et Free Money derrière des adaptateurs."
+            "body": "Exposer une API stable et cacher les différences entre Wave et Orange Money derrière des adaptateurs."
           },
           {
             "title": "Idempotence explicite",
@@ -948,20 +949,14 @@
         ],
         "tradeoffs": "La couche adaptateur ajoute du code, mais elle réduit fortement le coût d'intégration et les divergences de comportement entre fournisseurs.",
         "bankingOutcome": "Signal direct pour banques et fintechs : intégrations unifiées Wave, Orange Money et wallets — patterns éprouvés sur les missions FinTech chez ENG Technologie et applicables aux corridors bancaires multi-fournisseurs.",
-        "impact": "Wave, Orange Money et Free Money derrière un contrat — adaptateurs, idempotence Redis et événements Kafka de settlement prouvés sur les missions FinTech chez ENG. La surface SDK packagée reste interne.",
+        "impact": "Wave et Orange Money derrière un contrat — adaptateurs, idempotence Redis et événements Kafka de settlement prouvés sur les missions FinTech chez ENG. La surface SDK packagée reste interne.",
         "href": "",
         "linkLabel": "",
-        "stacks": [
-          "Java",
-          "Spring Boot",
-          "Redis",
-          "Kafka",
-          "PostgreSQL"
-        ],
+        "stacks": ["Java", "Spring Boot", "Redis", "Kafka", "PostgreSQL"],
         "status": "Patterns production · ENG · confidentiel",
         "metrics": [
           {
-            "value": "3+",
+            "value": "2",
             "label": "Wallets unifiés"
           },
           {
@@ -969,7 +964,7 @@
             "label": "Contrat API"
           }
         ],
-        "disclosure": "Le code client et les endpoints de production restent confidentiels. Ci-dessous : patterns réutilisables issus de les missions FinTech chez ENG (Wave, Orange Money, Free Money) — pas un dump de SDK public."
+        "disclosure": "Le code client et les endpoints de production restent confidentiels. Ci-dessous : patterns réutilisables issus des missions FinTech chez ENG (Wave, Orange Money) — pas un dump de SDK public."
       },
       {
         "id": "double-entry-ledger-platform",
@@ -1150,13 +1145,7 @@
         "impact": "Cadrage public et feuille de route MVP livrés : docs PRD/roadmap, bornes d'honnêteté et architecture modulaire cible. L'implémentation (académie, market watch, explorateur sociétés, portefeuille virtuel) reste en cours sur le dépôt ouvert.",
         "href": "https://github.com/saifcores/brvm-intelligence",
         "linkLabel": "Voir sur GitHub",
-        "stacks": [
-          "TypeScript",
-          "React",
-          "Vite",
-          "Prisma",
-          "PostgreSQL"
-        ],
+        "stacks": ["TypeScript", "React", "Vite", "Prisma", "PostgreSQL"],
         "status": "En cours · labo",
         "metrics": [
           {
@@ -1372,8 +1361,8 @@
           "Spring Boot",
           "Microservices",
           "REST APIs",
-          "Docker",
-          "Kubernetes"
+          "Oracle",
+          "Docker"
         ],
         "status": "Patterns production · Synapse · confidentiel",
         "metrics": [
@@ -1426,20 +1415,21 @@
         "workplace": "Sur site",
         "summary": "Des fonctionnalités bancaires mises en production dans plus de 11 filiales du groupe Bank of Africa, sur des plateformes mutualisées de paiements, virements et traitement de transactions.",
         "highlights": [
-          "Services backend sur une plateforme bancaire à fort volume : paiements, virements et traitement de transactions.",
+          "Services de paiement, de virement et de traitement de transactions sur une plateforme haute disponibilité d’environ 50 000 transactions par jour.",
+          "Environ 30 % d’incidents de production en moins grâce aux revues de code, à la correction d’anomalies et à de meilleures pratiques d’ingénierie.",
           "APIs REST d’entreprise reliant les applications bancaires cœur, le middleware et les systèmes tiers, avec des contrats d’intégration sécurisés et cohérents.",
           "Migration de services backend historiques vers des microservices et une architecture propre, pour la maintenabilité et la résilience.",
           "Mises en production coordonnées avec les équipes informatiques de plus de 11 filiales.",
-          "Rapports bancaires réglementaires et opérationnels avec JasperReports ; revues de code et correction d’anomalies."
+          "Rapports bancaires réglementaires et opérationnels avec JasperReports."
         ],
         "stack": [
           "Java",
           "Spring Boot",
           "Microservices",
           "REST APIs",
+          "Oracle",
           "Docker",
-          "Kubernetes",
-          "CI/CD",
+          "GitLab CI/CD",
           "JasperReports"
         ]
       },
@@ -1454,7 +1444,8 @@
         "workplace": "Hybride",
         "summary": "Encaissement et décaissement Wave et Orange Money automatisés pour une plateforme de crédit digital en microservices Java.",
         "highlights": [
-          "Intégration des APIs Wave et Orange Money pour automatiser encaissement et décaissement, et fiabiliser les transactions mobile money.",
+          "Intégration de bout en bout de Wave et Orange Money pour automatiser encaissements et décaissements, à environ 10 000 transactions par jour.",
+          "Callbacks, réconciliation et gestion des pannes conçus pour que les paiements restent cohérents quand un fournisseur expire ou relance.",
           "Conception de microservices pour l’inscription des clients, les opérations de crédit et les flux de paiement.",
           "Traitement événementiel avec Apache Kafka, avec des traitements idempotents pour qu’une relance ne débite jamais deux fois.",
           "Sécurisation des APIs avec Spring Security, OAuth2 et JWT.",
@@ -1489,13 +1480,7 @@
           "Cache et traitement asynchrone pour garder la plateforme réactive à mesure que le nombre de commerçants augmentait.",
           "Maintenabilité améliorée par la documentation technique et des pratiques de qualité de code."
         ],
-        "stack": [
-          "Java",
-          "Spring Boot",
-          "MySQL",
-          "Angular",
-          "TypeScript"
-        ]
+        "stack": ["Java", "Spring Boot", "MySQL", "Angular", "TypeScript"]
       },
       {
         "role": "Ingénieur logiciel, HealthTech",
@@ -1512,17 +1497,13 @@
           "APIs REST reliant les modules clinique, pharmacie et laboratoire.",
           "Performances améliorées par le cache et le traitement asynchrone."
         ],
-        "stack": [
-          "Java",
-          "Spring Boot",
-          "Angular"
-        ]
+        "stack": ["Java", "Spring Boot", "Angular"]
       }
     ]
   },
   "education": {
     "title": "Formation",
-    "subtitle": "Master d’ingénierie logicielle, puis Java et Angular en formation production.",
+    "subtitle": "Formation",
     "items": [
       {
         "degree": "Master, Ingénierie Logicielle",
@@ -1532,7 +1513,7 @@
       {
         "degree": "Licence, Mathématiques & Informatique",
         "institution": "Université numérique Cheikh Hamidou KANE (UN-CHK)",
-        "period": "Jan 2020 — Mai 2024"
+        "period": "Jan 2020 — Mai 2023"
       },
       {
         "degree": "BootCamp Java & Angular",
@@ -1559,10 +1540,11 @@
     "p2a": "Pour les banques, fintechs et équipes produit, je livre avec",
     "p2b": "Java et Spring Boot",
     "p2c": " — le travail, ce sont les modes de panne : double callback, timeout PSP, états bloqués, réconciliation qui dérive.",
-    "p3": "Je livre des plateformes bancaires et de paiement pour Bank of Africa Group en mission via Synapse. Avant cela : produits de paiement chez ENG Technologie Groupe — corridors Wave, Orange Money et Free Money sous comportement réel des PSP — et SaaS PME chez Mafalia.",
+    "p3": "Je livre des plateformes bancaires et de paiement pour Bank of Africa Group en mission via Synapse. Avant cela : produits de paiement chez ENG Technologie Groupe — encaissements et décaissements Wave et Orange Money sous comportement réel des PSP — et SaaS PME chez Mafalia.",
     "p4": "Un bon logiciel, ce sont les bonnes décisions : simplicité plutôt que complexité inutile, fiabilité plutôt que rustines, impact métier plutôt que vanité technique.",
-    "p5": "Ouvert aux postes remote Senior Backend, Paiements ou Tech Lead, et aux missions d’intégration paiements ou d’APIs — opérateurs UEMOA et équipes qui entrent sur du mobile-money-first.",
+    "p5": "Disponible à partir de février 2027 pour des postes Senior Backend, Paiements ou Tech Lead en Europe ou en Afrique francophone — d’abord à distance depuis Dakar, puis en relocalisation. Les missions d’intégration paiements ou d’APIs restent bienvenues.",
     "p6": "En dehors du travail, je publie des labs ouverts et j’écris à partir de contraintes de production.",
+    "stackLink": "Stack complète sur Expérience",
     "collaboration": "Meilleur fit : recruteurs et opérateurs qui savent déjà que paiements, APIs ou fiabilité sont le cœur du travail — pas un ticket annexe.",
     "focusTagsTitle": "Focus",
     "focusTags": [
@@ -1571,7 +1553,6 @@
       "PSP",
       "Wave",
       "Orange Money",
-      "Free Money",
       "Java",
       "Spring Boot",
       "Systèmes distribués",
@@ -1603,9 +1584,9 @@
         "description": "Mission en contrat — profondeur senior paiements/APIs dans votre équipe jusqu’à la mise en production et la stabilisation."
       }
     ],
-    "endCtaTitle": "Recrutement ou durcissement d’une surface paiements / APIs ?",
-    "endCtaSubtitle": "Envoyez rôle + stack + périmètre, ou corridor + PSP + mode de panne — réponse de fit sous deux jours ouvrés.",
-    "endCtaButton": "Envoyer un brief"
+    "endCtaTitle": "Vous recrutez un ingénieur backend ou paiements senior ?",
+    "endCtaSubtitle": "Envoyez le poste, la stack et le périmètre. Je réponds sous deux jours ouvrés.",
+    "endCtaButton": "Me contacter"
   },
   "certifications": {
     "title": "Certifications",
@@ -1627,13 +1608,6 @@
         "group": "formal",
         "featured": true
       },
-      "softwareEngineeringEssentials": {
-        "name": "Software Engineering Essentials",
-        "issuer": "Certification professionnelle",
-        "description": "Pratiques fondamentales d'ingénierie logicielle — cycle de vie, qualité, tests et livraison collaborative en production.",
-        "group": "formal",
-        "featured": true
-      },
       "digitalBankingFundamentals": {
         "name": "Digital Banking Fundamentals",
         "issuer": "Certification professionnelle",
@@ -1641,70 +1615,21 @@
         "group": "formal",
         "featured": true
       },
-      "awsSolutionsArchitect": {
-        "name": "AWS Certified Solutions Architect — Associate",
-        "issuer": "Amazon Web Services",
-        "description": "Conception de charges résilientes, sécurisées et optimisées sur AWS — alignée avec l'architecture de plateformes fintech et APIs en production.",
+      "certifiedMobileDevelopment": {
+        "name": "Certified Mobile Development",
+        "issuer": "Certification professionnelle",
+        "description": "Développement d’applications mobiles, de l’app cliente à son intégration avec des APIs backend.",
         "group": "formal",
-        "featured": false
-      },
-      "awsDeveloper": {
-        "name": "AWS Certified Developer — Associate",
-        "issuer": "Amazon Web Services",
-        "description": "Construction et exploitation de services cloud-native, CI/CD et observabilité AWS pour backends à fort débit.",
-        "group": "formal",
-        "featured": false
-      },
-      "comptiaSecurityPlus": {
-        "name": "CompTIA Security+",
-        "issuer": "CompTIA",
-        "description": "Pratiques de sécurité fondamentales pour systèmes en production — gestion des risques, identité, cryptographie et architecture sécurisée pour workloads fintech régulés.",
-        "group": "formal",
-        "featured": false
-      },
-      "confluentKafkaDeveloper": {
-        "name": "Confluent Certified Developer for Apache Kafka",
-        "issuer": "Confluent",
-        "description": "Construction de systèmes event-driven avec Kafka — producteurs, consommateurs, schémas et patterns de stream processing utilisés dans pipelines de paiement et grands livres.",
-        "group": "formal",
-        "featured": false
-      },
-      "kubernetes": {
-        "name": "Kubernetes",
-        "issuer": "Plateformes cloud-native",
-        "description": "Orchestration en production — déploiements, réseau, secrets et patterns de fiabilité pour charges de paiement et API distribuées.",
-        "group": "expertise",
-        "featured": false
-      },
-      "docker": {
-        "name": "Docker",
-        "issuer": "Plateformes conteneurs",
-        "description": "Pipelines d'images, environnements de dev compose et services conteneurisés intégrés au CI/CD et à la livraison Kubernetes.",
-        "group": "expertise",
-        "featured": false
-      },
-      "springProfessional": {
-        "name": "Spring Professional",
-        "issuer": "Écosystème Spring",
-        "description": "Livraison Java enterprise avec Spring Boot, Security et Cloud — le socle de la plupart des backends bancaires et fintech que je construis.",
-        "group": "expertise",
-        "featured": false
-      },
-      "paymentSystems": {
-        "name": "Expertise systèmes de paiement",
-        "issuer": "Spécialisation domaine",
-        "description": "Rails de paiement de bout en bout — mobile money, idempotence, règlement, réconciliation et intégrations partenaires sous contraintes réelles.",
-        "group": "expertise",
-        "featured": false
+        "featured": true
       }
     }
   },
   "certificationsPage": {
     "metaTitle": "Certifications | Vérifiées uniquement | SAIFCORE",
-    "metaDescription": "Credentials vérifiés uniquement — obtenus, avec liens émetteur. Les réalisations sont sur Expérience et Systèmes.",
+    "metaDescription": "Certifications obtenues par Saïfoulaye Diallo : conception logicielle, banque digitale et développement mobile. Les réalisations sont sur Expérience et Projets.",
     "kicker": "Certifications · Preuve",
     "title": "Certifications",
-    "subtitle": "Certifications vérifiées avec liens émetteur. Tant qu’aucun credential n’est obtenu, cette page reste non publiée.",
+    "subtitle": "Les certifications que j’ai obtenues. Les réalisations restent sur Expérience et Projets.",
     "backToHome": "Retour à l'accueil",
     "endCtaTitle": "Besoin de profondeur paiements / APIs, pas d’une liste de badges ?",
     "endCtaSubtitle": "Les certifications restent ici. Les réalisations sont sur Expérience et Systèmes — puis un brief.",
@@ -1716,9 +1641,9 @@
     "title": "À propos",
     "subtitle": "Justesse des paiements, APIs et rails UEMOA. Preuve la plus forte en banque et FinTech. Dakar · à distance, partout.",
     "backToHome": "Retour à l'accueil",
-    "endCtaTitle": "Recrutement ou durcissement d’une surface paiements / APIs ?",
-    "endCtaSubtitle": "Envoyez rôle + stack + périmètre, ou corridor + PSP + mode de panne — réponse de fit sous deux jours ouvrés.",
-    "endCtaButton": "Envoyer un brief",
+    "endCtaTitle": "Vous recrutez un ingénieur backend ou paiements senior ?",
+    "endCtaSubtitle": "Envoyez le poste, la stack et le périmètre. Je réponds sous deux jours ouvrés.",
+    "endCtaButton": "Me contacter",
     "experienceBridgeTitle": "Expérience",
     "experienceBridgeHeading": "Synapse pour Bank of Africa Group — et les rôles qui y mènent.",
     "experienceBridgeBody": "Rôles, contexte de livraison, et le CV pour les screens recrutement.",
@@ -1834,12 +1759,12 @@
     "blog": "Blog SAIFCORE",
     "resume": "Télécharger le CV",
     "systems": "Études de cas projets",
-    "experience": "Expérience professionnelle",
+    "experience": "Expérience",
     "articles": "Analyses & articles",
-    "about": "À propos de SAIFCORE",
+    "about": "À propos",
     "credentials": "Certifications & Expertise",
     "homeSectionsLabel": "Page d'accueil",
-    "lab": "Labo d'architecture",
+    "lab": "Lab",
     "work": "Projets",
     "start": "Comment un engagement démarre",
     "services": "Services",
@@ -1850,6 +1775,7 @@
     "faq": "FAQ",
     "pagesLabel": "Explorer",
     "connectLabel": "Contact",
+    "email": "E-mail",
     "contact": "Me contacter"
   },
   "error": {
@@ -1876,7 +1802,7 @@
     "toDark": "◑ Sombre"
   },
   "systemsPage": {
-    "metaTitle": "Études de cas | Paiements, PSP, ledger | SAIFCORE",
+    "metaTitle": "Études de cas | Saïfoulaye Diallo, ingénieur backend senior",
     "metaDescription": "Produits en production, labos ouverts et patterns de production — paiements, corridors PSP et FinTech comme preuve la plus forte. Le code client confidentiel reste dehors.",
     "kicker": "Travail · Études de cas",
     "title": "Systèmes livrés et patterns réutilisables.",
@@ -1893,10 +1819,11 @@
     "filterAll": "Tout",
     "filterLive": "En production",
     "filterLab": "Labo",
-    "filterConfidential": "Confidentiel"
+    "filterConfidential": "Confidentiel",
+    "labsGroup": "Labos"
   },
   "caseStudyEcom360": {
-    "metaTitle": "Ecom 360 PME — Étude de cas | Livraison produit | SAIFCORE",
+    "metaTitle": "Ecom 360 PME | Saïfoulaye Diallo, ingénieur backend senior",
     "metaDescription": "Étude de cas approfondie : plateforme commerce multi-tenant livrée et opérée en Afrique de l'Ouest — contraintes réseau, mobile money à la vente, exports comptables.",
     "backToSystems": "Toutes les études de cas",
     "eyebrow": "Étude de cas · Produit en production",
@@ -1973,7 +1900,7 @@
     "endCtaButton": "Envoyer un brief de projet"
   },
   "caseStudyPaymentDisasterLab": {
-    "metaTitle": "Payment Platform Disaster Lab — Étude de cas | Ingénierie de la résilience | SAIFCORE",
+    "metaTitle": "Payment Platform Disaster Lab | Saïfoulaye Diallo, ingénieur backend senior",
     "metaDescription": "Labo d'ingénierie de la résilience pour une plateforme de paiement XOF distribuée — dual PSP, outbox Kafka, correctness financière sous défaillance partielle. Pas un PSP de production.",
     "backToSystems": "Toutes les études de cas",
     "eyebrow": "Étude de cas · Labo résilience",
@@ -2089,7 +2016,7 @@
     "endCtaButton": "Envoyer un brief de projet"
   },
   "caseStudyDoubleEntryLedger": {
-    "metaTitle": "Double-Entry Ledger Platform — Étude de cas | Ledger Fintech | SAIFCORE",
+    "metaTitle": "Double-Entry Ledger Platform | Saïfoulaye Diallo, ingénieur backend senior",
     "metaDescription": "Monolithe modulaire pour wallets et flux en partie double — journaux équilibrés, écriture idempotente, outbox Kafka, retraits maker/checker. Java 21 · Spring Boot 3.4.",
     "backToSystems": "Toutes les études de cas",
     "eyebrow": "Étude de cas · Plateforme de référence",
@@ -2201,7 +2128,7 @@
     "metaDescription": "Quatre postes depuis décembre 2021 : Synapse Groupe pour le groupe Bank of Africa, ENG Technologie Groupe, Mafalia, SarayaTech Senegal. Java, Spring Boot, Kafka, PostgreSQL, AWS.",
     "kicker": "Expérience · Rôles",
     "title": "Expérience",
-    "subtitle": "Ingénieur backend senior, paiements et banque. Quatre postes depuis décembre 2021, des plateformes bancaires au mobile money et au SaaS.",
+    "subtitle": "Quatre postes depuis décembre 2021, des plateformes bancaires au mobile money et au SaaS.",
     "backToHome": "Retour à l'accueil",
     "skillsTitle": "Stack technique",
     "skillsSubtitle": "Ce que j’ai utilisé en poste, et ce que j’ai utilisé dans mes propres produits et labs.",
@@ -2226,9 +2153,9 @@
           "Apache Kafka",
           "PostgreSQL",
           "MySQL",
+          "Oracle",
           "AWS",
           "Docker",
-          "Kubernetes",
           "GitLab CI/CD",
           "OAuth2",
           "JWT",
@@ -2439,7 +2366,7 @@
   },
   "selectedWork": {
     "label": "02 — Réalisations",
-    "title": "Décisions, compromis, et ce que je ferais autrement.",
+    "title": "Quatre systèmes : le problème, mon rôle, le résultat.",
     "labels": {
       "confidential": "Confidentiel",
       "live": "En production",
@@ -2455,7 +2382,7 @@
         "problem": "Un groupe bancaire de plus de 11 filiales avait besoin d’un point d’entrée unique et sécurisé pour ses partenaires et fournisseurs de paiement, sans exposer ses systèmes cœur.",
         "role": "Ingénieur backend, consultant via Synapse Groupe : contrats d’API, sécurité à l’entrée, services d’intégration.",
         "result": "Les partenaires se connectent par des APIs REST versionnées ; authentification et droits d’accès sont vérifiés à la passerelle ; les systèmes cœur restent hors d’Internet.",
-        "stack": "Java · Spring Boot · Microservices · REST APIs · Docker · Kubernetes"
+        "stack": "Java · Spring Boot · Microservices · REST APIs · Oracle · Docker"
       },
       "ecom-360-pme": {
         "problem": "Les petits commerçants d’Afrique de l’Ouest géraient leur boutique au carnet ou sur Excel : erreurs de caisse, stock inconnu, totaux du soir refaits à la main.",
@@ -2481,7 +2408,7 @@
     "label": "03 — Ma façon de travailler",
     "title": "Quatre règles non négociables.",
     "engagementLabel": "Comment se déroule une mission",
-    "engagementCta": "Comment se déroule une mission",
+    "engagementCta": "Ces règles dans mon travail",
     "step": "ÉTAPE {n}",
     "rules": [
       {
@@ -2649,7 +2576,7 @@
     ]
   },
   "caseStudyXaalis": {
-    "metaTitle": "Xaalis | Finance personnelle en partie double · UEMOA | SAIFCORE",
+    "metaTitle": "Xaalis | Saïfoulaye Diallo, ingénieur backend senior",
     "metaDescription": "Finance personnelle pour la zone UEMOA, sur un grand livre en partie double, append-only, en XOF — SMS, notifications et relevés là où l’open banking n’existe pas.",
     "backToWork": "Réalisations",
     "eyebrow": "Fintech · Finance personnelle · UEMOA",
@@ -2802,5 +2729,24 @@
     ],
     "differentlyLabel": "07 — Ce que je ferais autrement",
     "differently": "Rendre les parseurs d’ingest plus stricts plus tôt. Traiter le SMS et la notification en double comme le cas normal, pas l’exception. Écrire les tests d’appariement avant que le premier importateur ait l’air malin."
+  },
+  "landing": {
+    "availabilityShort": "Disponible en février 2027",
+    "profileLabel": "Profil",
+    "location": "Dakar, Sénégal · UTC+0",
+    "employersLabel": "Là où j’ai livré",
+    "approachLabel": "Approche",
+    "approachCta": "En savoir plus sur moi",
+    "rulesLabel": "Quatre règles non négociables",
+    "expertiseLabel": "Expertise",
+    "expertiseSubtitle": "Paiements, APIs et fiabilité sur une fondation backend — avec les racines les plus profondes dans la banque et les rails d’Afrique de l’Ouest.",
+    "ctaBandLabel": "Recrutement",
+    "ctaBandTitle": "Un poste senior backend ou paiements à pourvoir ?",
+    "ctaBandBody": "Envoyez le poste, la stack et l’équipe. Réponse sous deux jours ouvrés — l’adéquation et une date de démarrage, ou un non clair.",
+    "experienceLabel": "Expérience",
+    "workLabel": "Réalisations",
+    "spotlightLabel": "À la une",
+    "journalLabel": "Écrits",
+    "contactLabel": "Contact"
   }
 }
