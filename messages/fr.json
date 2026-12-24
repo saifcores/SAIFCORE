@@ -169,11 +169,14 @@
       { "name": "Paiements", "spec": "PSP · Collections · Cash-in · Cash-out" },
       { "name": "IA", "spec": "LLM · RAG · Agents" },
       { "name": "Mobile money", "spec": "Wave · OM · PayDunya" },
-      { "name": "Idempotence", "spec": "Idempotency-Key · Resilience4j · double-entry ledger" },
+      {
+        "name": "Idempotence",
+        "spec": "Idempotency-Key · Resilience4j · double-entry ledger"
+      },
       { "name": "Événementiel", "spec": "Kafka · Outbox" },
       { "name": "Réconciliation", "spec": "Ledger · Settlement" }
     ],
-    "subtitle": "Je construis des systèmes bancaires et de paiement en Java et Spring Boot. Aujourd’hui : les plateformes mutualisées du groupe Bank of Africa, au service de plus de 11 filiales. Avant : l’intégration de Wave et Orange Money pour le crédit digital.",
+    "subtitle": "Je construis des systèmes bancaires et de paiement en Java et Spring Boot. Aujourd’hui : les plateformes mutualisées du groupe Bank of Africa. Avant : l’intégration de Wave et Orange Money pour le crédit digital.",
     "stackLabel": "Stack principale",
     "stackLine": "Java · Spring Boot · Kafka · PostgreSQL · Oracle · AWS · Docker",
     "eyebrow": "Ingénieur backend senior · Paiements & Banque · Dakar",
@@ -628,20 +631,20 @@
     "deliveryNote": "Livraison pour les plateformes du Groupe Bank of Africa via Synapse — pas un partenariat commercial.",
     "facts": [
       {
-        "value": "5",
-        "label": "Années d’expérience backend"
+        "value": "~50K",
+        "label": "Transactions/jour sur plateformes bancaires"
       },
       {
         "value": "11+",
-        "label": "Déploiements filiales via Synapse"
+        "label": "Filiales Bank of Africa servies"
       },
       {
-        "value": "Wave · OM",
-        "label": "Wallets mobile money (SN)"
+        "value": "~10K",
+        "label": "Tx/jour Wave & Orange Money"
       },
       {
-        "value": "FR / EN",
-        "label": "À distance, partout"
+        "value": "-30%",
+        "label": "Incidents de production"
       }
     ],
     "specialtyLine": "Backend senior pour systèmes de production — profondeur la plus forte en banque, paiements et corridors mobile money.",

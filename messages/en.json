@@ -169,11 +169,14 @@
       { "name": "Payments", "spec": "PSP · Collections · Cash-in · Cash-out" },
       { "name": "AI", "spec": "LLM · RAG · Agents" },
       { "name": "Mobile money", "spec": "Wave · OM · PayDunya" },
-      { "name": "Idempotency", "spec": "Idempotency-Key · Resilience4j · double-entry ledger" },
+      {
+        "name": "Idempotency",
+        "spec": "Idempotency-Key · Resilience4j · double-entry ledger"
+      },
       { "name": "Event-driven", "spec": "Kafka · Outbox" },
       { "name": "Reconciliation", "spec": "Ledger · Settlement" }
     ],
-    "subtitle": "I build payment and banking systems in Java and Spring Boot. Today: Bank of Africa Group's shared platforms, serving 11+ subsidiaries. Before: Wave and Orange Money integrations for digital lending.",
+    "subtitle": "I build payment and banking systems in Java and Spring Boot. Today: Bank of Africa Group's shared platforms. Before: Wave and Orange Money integrations for digital lending.",
     "stackLabel": "Main stack",
     "stackLine": "Java · Spring Boot · Kafka · PostgreSQL · Oracle · AWS · Docker",
     "eyebrow": "Senior Backend Engineer · Payments & Banking · Dakar",
@@ -623,20 +626,20 @@
     "deliveryNote": "Delivery for Bank of Africa Group platforms via Synapse — not a commercial partnership.",
     "facts": [
       {
-        "value": "5",
-        "label": "Years shipping backends"
+        "value": "~50K",
+        "label": "Transactions/day on banking platforms"
       },
       {
         "value": "11+",
-        "label": "Subsidiary rollouts via Synapse"
+        "label": "Bank of Africa subsidiaries served"
       },
       {
-        "value": "Wave · OM",
-        "label": "Mobile money wallets (SN)"
+        "value": "~10K",
+        "label": "Wave & Orange Money tx/day"
       },
       {
-        "value": "FR / EN",
-        "label": "Remote worldwide"
+        "value": "-30%",
+        "label": "Production incidents"
       }
     ],
     "specialtyLine": "Senior backend for production systems — strongest depth in banking, payments, and mobile-money corridors.",
