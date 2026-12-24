@@ -17,7 +17,7 @@ export async function SkillsMatrix() {
           <p className="section-label">{t("skillsTitle")}</p>
           <h2
             id="skills-heading"
-            className="mt-6 max-w-[22ch] text-balance font-display text-[clamp(32px,3.8vw,50px)] font-normal leading-[1.08] tracking-[-0.02em]"
+            className="mt-6 max-w-[22ch] text-balance font-display text-[clamp(32px,3.8vw,50px)] leading-[1.08] tracking-[-0.02em]"
           >
             {t("skillsSubtitle")}
           </h2>

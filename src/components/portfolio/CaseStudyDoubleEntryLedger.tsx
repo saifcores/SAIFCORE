@@ -32,7 +32,7 @@ export async function CaseStudyDoubleEntryLedger() {
                 <p className="text-xs font-medium uppercase tracking-[0.18em] text-[var(--text-muted)]">
                   {t("eyebrow")}
                 </p>
-                <h1 className="mt-3 m-0 max-w-[22ch] text-balance font-display text-[clamp(32px,4.4vw,56px)] font-normal leading-[1.06] tracking-[-0.025em] text-[var(--text-primary)]">
+                <h1 className="mt-3 m-0 max-w-[22ch] text-balance font-display text-[clamp(32px,4.4vw,56px)] leading-[1.06] tracking-[-0.025em] text-[var(--text-primary)]">
                   {t("title")}
                 </h1>
                 <p className="mt-4 max-w-xl text-pretty text-base leading-relaxed text-[var(--text-secondary)] sm:text-lg">
@@ -159,7 +159,7 @@ export async function CaseStudyDoubleEntryLedger() {
                   key={`${step}-${i}`}
                   className="relative flex min-w-0 flex-col border border-[var(--border-subtle)] bg-[var(--bg-elevated)]/25 px-3 py-3 sm:border-r-0 sm:px-4 sm:py-4 sm:last:border-r"
                 >
-                  <span className="font-mono text-[10px] tabular-nums text-[var(--text-muted)]">
+                  <span className="font-mono text-[11px] tabular-nums text-[var(--text-muted)]">
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <span className="mt-1.5 text-xs font-medium text-[var(--text-primary)] sm:text-sm">

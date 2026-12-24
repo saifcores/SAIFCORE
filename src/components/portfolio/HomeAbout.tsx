@@ -30,7 +30,7 @@ export async function HomeAbout() {
           <div className="flex min-w-0 max-w-[68ch] flex-[999_1_480px] flex-col gap-6">
             <h2
               id="home-about-heading"
-              className="m-0 text-balance font-display text-[clamp(32px,3.8vw,50px)] font-normal leading-[1.08] tracking-[-0.02em]"
+              className="m-0 text-balance font-display text-[clamp(32px,3.8vw,50px)] leading-[1.08] tracking-[-0.02em]"
             >
               {t("title")}
             </h2>

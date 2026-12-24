@@ -270,7 +270,7 @@ function RoleRow({
             <header className="min-w-0">
               <h3
                 id={titleId}
-                className="m-0 font-display text-pretty text-[22px] font-normal tracking-[-0.015em] sm:text-[26px]"
+                className="m-0 font-display text-pretty text-[22px] tracking-[-0.015em] sm:text-[26px]"
               >
                 {item.role}
               </h3>
@@ -472,7 +472,7 @@ export async function Experience({ showHeading = true }: ExperienceProps) {
                         />
                       ) : null}
                       {year ? (
-                        <span className="num text-[10px]">{year}</span>
+                        <span className="num text-[11px]">{year}</span>
                       ) : null}
                       {label}
                     </a>

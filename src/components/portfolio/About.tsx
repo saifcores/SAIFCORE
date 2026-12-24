@@ -60,7 +60,7 @@ export async function About() {
 
         <div className="order-1 flex max-w-[720px] flex-col gap-5 lg:order-2">
           <p className="section-label">{t("title")}</p>
-          <h1 className="m-0 text-balance font-display text-[clamp(32px,4.4vw,56px)] font-normal leading-[1.06] tracking-[-0.025em] text-[var(--text-primary)]">
+          <h1 className="m-0 text-balance font-display text-[clamp(32px,4.4vw,56px)] leading-[1.06] tracking-[-0.025em] text-[var(--text-primary)]">
             {t("legalName")}
           </h1>
           <p className="m-0 text-[clamp(16px,1.4vw,18px)] leading-snug text-[var(--text-primary)]">

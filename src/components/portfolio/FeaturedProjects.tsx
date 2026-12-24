@@ -97,7 +97,7 @@ export async function FeaturedProjects({ showDetail = false }: Props) {
             {proofGrid}
             {labItems.length > 0 ? (
               <div data-labs-group className="mt-10 sm:mt-12">
-                <h2 className="m-0 font-display text-[clamp(24px,2.6vw,32px)] font-normal tracking-[-0.015em]">
+                <h2 className="m-0 font-display text-[clamp(24px,2.6vw,32px)] tracking-[-0.015em]">
                   {tSystems("labsGroup")}
                 </h2>
                 <ul className="m-0 mt-5 grid list-none gap-3 p-0 sm:grid-cols-2 lg:grid-cols-3">
@@ -159,7 +159,7 @@ function StackList({ stacks }: { stacks: readonly string[] }) {
       {stacks.slice(0, 3).map((tech) => (
         <span
           key={tech}
-          className="font-mono text-[10px] uppercase tracking-[0.06em] text-[var(--text-muted)]"
+          className="font-mono text-[11px] uppercase tracking-[0.06em] text-[var(--text-muted)]"
         >
           {tech}
         </span>
@@ -212,7 +212,7 @@ function ProofCard({
 
       <div className="flex flex-1 flex-col p-5">
         <StatusLabel item={item} title={disclosure || undefined} />
-        <h3 className="m-0 mt-2 font-display text-[20px] font-normal leading-snug tracking-[-0.015em] text-[var(--text-primary)]">
+        <h3 className="m-0 mt-2 font-display text-[20px] leading-snug tracking-[-0.015em] text-[var(--text-primary)]">
           {item.title}
         </h3>
         <p className="mt-3 line-clamp-3 text-sm leading-relaxed text-[var(--text-secondary)]">
@@ -299,7 +299,7 @@ function LabMiniCard({
           )}
         </div>
         <div className="min-w-0">
-          <h3 className="m-0 font-display text-[17px] font-normal leading-snug tracking-[-0.01em] text-[var(--text-primary)]">
+          <h3 className="m-0 font-display text-[17px] leading-snug tracking-[-0.01em] text-[var(--text-primary)]">
             {showDeepCta ? (
               <Link href={getCaseStudyHref(item)} className={stretched}>
                 {item.title}

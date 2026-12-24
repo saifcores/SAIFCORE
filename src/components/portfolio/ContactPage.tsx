@@ -61,7 +61,7 @@ export async function ContactPage({ initialIntent = "" }: Props) {
           <p className="m-0 font-mono text-xs uppercase tracking-[0.12em] text-[var(--text-muted)]">
             {t("label")}
           </p>
-          <h1 className="m-0 max-w-[16ch] text-balance font-display text-[clamp(42px,5.6vw,76px)] font-normal leading-[1.03] tracking-[-0.025em]">
+          <h1 className="m-0 max-w-[16ch] text-balance font-display text-[clamp(42px,5.6vw,76px)] leading-[1.03] tracking-[-0.025em]">
             {t("title")}
           </h1>
           <p className="m-0 max-w-[44ch] text-[clamp(17px,1.5vw,20px)] leading-snug text-[var(--text-muted)]">

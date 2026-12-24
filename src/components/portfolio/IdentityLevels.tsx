@@ -19,7 +19,7 @@ export async function IdentityLevels() {
           <p className="section-label">{t("label")}</p>
           <h2
             id="identity-heading"
-            className="mt-6 max-w-[20ch] text-balance font-display text-[clamp(32px,3.8vw,50px)] font-normal leading-[1.08] tracking-[-0.02em]"
+            className="mt-6 max-w-[20ch] text-balance font-display text-[clamp(32px,3.8vw,50px)] leading-[1.08] tracking-[-0.02em]"
           >
             {t("title")}
           </h2>
@@ -35,7 +35,7 @@ export async function IdentityLevels() {
                   <p className="m-0 font-mono text-[11px] uppercase tracking-[0.1em] text-[var(--text-muted)]">
                     {level.kicker}
                   </p>
-                  <h3 className="m-0 font-display text-[22px] font-normal leading-snug">
+                  <h3 className="m-0 font-display text-[22px] leading-snug">
                     {level.title}
                   </h3>
                   <p className="m-0 text-pretty text-[15px] leading-relaxed text-[var(--text-muted)]">

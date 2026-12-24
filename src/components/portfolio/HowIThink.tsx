@@ -14,7 +14,7 @@ export async function HowIThink() {
       <div className="page-container section-y">
         <Reveal>
           <p className="section-label">{t("title")}</p>
-          <h2 className="mt-6 max-w-[22ch] text-balance font-display text-[clamp(32px,3.8vw,50px)] font-normal leading-[1.08] tracking-[-0.02em]">
+          <h2 className="mt-6 max-w-[22ch] text-balance font-display text-[clamp(32px,3.8vw,50px)] leading-[1.08] tracking-[-0.02em]">
             {t("subtitle")}
           </h2>
         </Reveal>
@@ -30,7 +30,7 @@ export async function HowIThink() {
                   <span className="num text-[13px] text-[var(--accent-ink)]">
                     {String(i + 1).padStart(2, "0")}
                   </span>
-                  <h3 className="m-0 font-display text-[22px] font-normal leading-snug">
+                  <h3 className="m-0 font-display text-[22px] leading-snug">
                     {step.title}
                   </h3>
                   <p className="m-0 text-[15px] leading-relaxed text-[var(--text-muted)]">

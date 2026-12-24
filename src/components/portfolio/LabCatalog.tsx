@@ -90,7 +90,7 @@ export function LabCatalog({
                 <span>{item.cat}</span>
                 <span>{item.type}</span>
               </div>
-              <h3 className="m-0 font-display text-[22px] font-normal leading-snug tracking-[-0.01em]">
+              <h3 className="m-0 font-display text-[22px] leading-snug tracking-[-0.01em]">
                 {item.title}
               </h3>
               <p className="m-0 text-pretty text-[15px] leading-relaxed text-[var(--text-muted)]">

@@ -23,7 +23,7 @@ export async function HomeServices() {
         <p className="section-label">{t("label")}</p>
         <h2
           id="home-services-heading"
-          className="mt-6 max-w-[22ch] text-balance font-display text-[clamp(32px,3.8vw,50px)] font-normal leading-[1.08] tracking-[-0.02em]"
+          className="mt-6 max-w-[22ch] text-balance font-display text-[clamp(32px,3.8vw,50px)] leading-[1.08] tracking-[-0.02em]"
         >
           {t("title")}
         </h2>
@@ -37,7 +37,7 @@ export async function HomeServices() {
               <span className="num text-xs text-[var(--text-muted)]">
                 {item.code}
               </span>
-              <h3 className="m-0 font-display text-[26px] font-normal leading-snug">
+              <h3 className="m-0 font-display text-[26px] leading-snug">
                 {item.title}
               </h3>
               <p className="m-0 text-base leading-snug text-[var(--text-muted)]">

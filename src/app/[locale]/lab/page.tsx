@@ -70,7 +70,7 @@ export default async function LabPage({ params }: Props) {
             <p className="m-0 font-mono text-xs uppercase tracking-[0.12em] text-[var(--text-muted)]">
               {t("label")}
             </p>
-            <h1 className="m-0 max-w-[22ch] text-balance font-display text-[clamp(32px,4.4vw,56px)] font-normal leading-[1.06] tracking-[-0.025em]">
+            <h1 className="m-0 max-w-[22ch] text-balance font-display text-[clamp(32px,4.4vw,56px)] leading-[1.06] tracking-[-0.025em]">
               {t("title")}
             </h1>
             <p className="m-0 max-w-[52ch] text-[clamp(16px,1.4vw,18px)] leading-snug text-[var(--text-muted)]">

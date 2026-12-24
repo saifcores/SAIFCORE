@@ -18,7 +18,8 @@
   --line2: #0f172a33;
   --ink: #0c0c12;
   --ink2: #3f3f46;
-  --ink3: #64748b;
+  /* >= 4.5:1 on --bg and --surface (WCAG AA for small muted labels) */
+  --ink3: #5e6b80;
   --brand: #2563eb;
   --brand-hover: #1d4ed8;
   --acc: #1d4ed8;
@@ -41,7 +42,8 @@
   --line2: #ffffff29;
   --ink: #fafafa;
   --ink2: #a1a1aa;
-  --ink3: #71717a;
+  /* >= 4.5:1 on --bg and --surface (WCAG AA for small muted labels) */
+  --ink3: #8b8b94;
   --brand: #2563eb;
   --brand-hover: #3b82f6;
   --acc: #60a5fa;
@@ -165,7 +167,18 @@ body {
   font-family: var(--font-sans);
   font-size: 16px;
   line-height: 1.65;
+  font-optical-sizing: auto;
+  font-kerning: normal;
+  text-rendering: optimizeLegibility;
   overflow-x: clip;
+}
+
+:where(h1, h2, h3, h4) {
+  text-wrap: balance;
+}
+
+:where(p, li, dd, blockquote) {
+  text-wrap: pretty;
 }
 
 /* Shared responsive page rail */
@@ -232,11 +245,18 @@ body {
   text-wrap: balance;
 }
 
-.font-display,
 .h2 {
   font-family: var(--font-sans);
   font-weight: 650;
   letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
+/* Inner-page and card titles; .display and .section-heading keep 650. */
+.font-display {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  letter-spacing: -0.02em;
   text-wrap: balance;
 }
 
@@ -254,9 +274,9 @@ body {
 
 .eyebrow {
   font-family: var(--font-mono);
-  font-size: 0.6875rem;
+  font-size: 0.75rem;
   font-weight: 500;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--ink3);
 }
@@ -266,9 +286,9 @@ body {
   align-items: center;
   gap: 0.5rem;
   font-family: var(--font-mono);
-  font-size: 0.6875rem;
+  font-size: 0.75rem;
   font-weight: 500;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--ink3);
 }
@@ -399,8 +419,8 @@ body {
 
 .site-kicker {
   font-family: var(--font-mono);
-  font-size: 0.6875rem;
-  letter-spacing: 0.14em;
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--ink3);
 }
@@ -419,11 +439,7 @@ body {
     linear-gradient(var(--line) 1px, transparent 1px),
     linear-gradient(90deg, var(--line) 1px, transparent 1px);
   background-size: 56px 56px;
-  mask-image: radial-gradient(
-    ellipse at top left,
-    black 10%,
-    transparent 65%
-  );
+  mask-image: radial-gradient(ellipse at top left, black 10%, transparent 65%);
   opacity: 0.6;
 }
 
@@ -490,7 +506,7 @@ body {
   border-radius: 999px;
   padding: 0.125rem 0.625rem;
   font-family: var(--font-mono);
-  font-size: 0.6875rem;
+  font-size: 0.75rem;
   color: var(--ink2);
   background: var(--subtle);
 }
