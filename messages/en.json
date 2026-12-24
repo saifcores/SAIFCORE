@@ -164,7 +164,15 @@
     "rail": "Payments · APIs · West Africa rails",
     "hub": "SAIFCORE",
     "scroll": "Scroll down",
-    "orbit": ["Payments", "APIs", "PSPs", "Backend", "Ledger"],
+    "orbitLabel": "Domains I work in",
+    "orbit": [
+      { "name": "Payments", "spec": "PSP · Collections · Cash-in · Cash-out" },
+      { "name": "AI", "spec": "LLM · RAG · Agents" },
+      { "name": "Mobile money", "spec": "Wave · OM · PayDunya" },
+      { "name": "Idempotency", "spec": "Idempotency-Key · Resilience4j · double-entry ledger" },
+      { "name": "Event-driven", "spec": "Kafka · Outbox" },
+      { "name": "Reconciliation", "spec": "Ledger · Settlement" }
+    ],
     "subtitle": "I build payment and banking systems in Java and Spring Boot. Today: Bank of Africa Group's shared platforms, serving 11+ subsidiaries. Before: Wave and Orange Money integrations for digital lending.",
     "stackLabel": "Main stack",
     "stackLine": "Java · Spring Boot · Kafka · PostgreSQL · Oracle · AWS · Docker",
