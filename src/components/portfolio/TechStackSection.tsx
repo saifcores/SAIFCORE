@@ -22,7 +22,7 @@ export function TechStackSection({ title, subtitle, categories }: Props) {
           <p className="section-label">{title}</p>
           <h2
             id="stack-heading"
-            className="mt-6 max-w-[22ch] text-balance font-display text-[clamp(32px,3.8vw,50px)] font-normal leading-[1.08] tracking-[-0.02em]"
+            className="mt-6 max-w-[22ch] text-balance font-display text-[clamp(32px,3.8vw,50px)] leading-[1.08] tracking-[-0.02em]"
           >
             {subtitle}
           </h2>

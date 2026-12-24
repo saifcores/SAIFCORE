@@ -115,7 +115,7 @@ export function CertificationIcon({ kind, status, statusLabel }: IconProps) {
   if (status === "notStarted") {
     return (
       <span
-        className="relative inline-flex h-11 w-11 shrink-0 items-center justify-center overflow-hidden rounded-[12px] border border-dashed border-[var(--border-subtle)] bg-[var(--bg-elevated)]/20 text-[10px] font-bold uppercase tracking-wide text-[var(--text-muted)] opacity-70"
+        className="relative inline-flex h-11 w-11 shrink-0 items-center justify-center overflow-hidden rounded-[12px] border border-dashed border-[var(--border-subtle)] bg-[var(--bg-elevated)]/20 text-[11px] font-bold uppercase tracking-wide text-[var(--text-muted)] opacity-70"
         title={statusLabel}
         aria-label={statusLabel}
       >
@@ -129,7 +129,7 @@ export function CertificationIcon({ kind, status, statusLabel }: IconProps) {
 
   return (
     <span
-      className={`relative inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-[12px] border text-[10px] font-bold uppercase tracking-wide ${className} ${statusRing[status]} ${dimmed}`}
+      className={`relative inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-[12px] border text-[11px] font-bold uppercase tracking-wide ${className} ${statusRing[status]} ${dimmed}`}
       title={statusLabel}
       aria-label={statusLabel}
     >
@@ -157,7 +157,7 @@ export function CertificationStatusPill({
 }) {
   return (
     <span
-      className={`inline-flex items-center gap-1.5 rounded-full border px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide ${pillStyles[status]}`}
+      className={`inline-flex items-center gap-1.5 rounded-full border px-2 py-0.5 text-[11px] font-semibold uppercase tracking-wide ${pillStyles[status]}`}
     >
       {status === "obtained" ? (
         <span

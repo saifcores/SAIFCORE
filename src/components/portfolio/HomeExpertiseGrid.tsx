@@ -34,7 +34,7 @@ export async function HomeExpertiseGrid() {
         <p className="section-label">{t("label")}</p>
         <h2
           id="home-expertise-heading"
-          className="mt-6 max-w-[22ch] text-balance font-display text-[clamp(32px,3.8vw,50px)] font-normal leading-[1.08] tracking-[-0.02em]"
+          className="mt-6 max-w-[22ch] text-balance font-display text-[clamp(32px,3.8vw,50px)] leading-[1.08] tracking-[-0.02em]"
         >
           {t("title")}
         </h2>
@@ -62,7 +62,7 @@ export async function HomeExpertiseGrid() {
                   {item.code}
                 </span>
               </div>
-              <h3 className="m-0 font-display text-2xl font-normal leading-snug">
+              <h3 className="m-0 font-display text-2xl leading-snug">
                 {item.title}
               </h3>
               <p className="m-0 text-base leading-snug text-[var(--text-muted)]">

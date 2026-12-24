@@ -54,7 +54,7 @@ export async function ContactBridgeStrip({ ns }: Props) {
           <div className="max-w-[52ch]">
             <h2
               id={`contact-bridge-${ns}`}
-              className="m-0 text-balance font-display text-[clamp(24px,2.6vw,34px)] font-normal leading-snug tracking-[-0.015em]"
+              className="m-0 text-balance font-display text-[clamp(24px,2.6vw,34px)] leading-snug tracking-[-0.015em]"
             >
               {t("endCtaTitle")}
             </h2>

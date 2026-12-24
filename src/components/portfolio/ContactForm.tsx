@@ -179,7 +179,7 @@ export function ContactForm({
             <span aria-hidden>✓</span>
             {formSentLabel}
           </p>
-          <h3 className="mt-3 m-0 text-pretty font-display text-[clamp(24px,2.6vw,32px)] font-normal tracking-[-0.015em]">
+          <h3 className="mt-3 m-0 text-pretty font-display text-[clamp(24px,2.6vw,32px)] tracking-[-0.015em]">
             {formSuccess}
           </h3>
           <p className="mt-3 m-0 text-pretty text-[15px] leading-relaxed text-[var(--text-muted)]">

@@ -115,8 +115,8 @@ export async function ExpertiseTeaser() {
                     <span
                       className={
                         isDirection || isFoundation
-                          ? "rounded-full border border-[var(--border-subtle)] px-2 py-0.5 text-[10px] font-semibold uppercase tracking-[0.08em] text-[var(--text-muted)]"
-                          : "rounded-full bg-[var(--text-primary)] px-2 py-0.5 text-[10px] font-semibold uppercase tracking-[0.08em] text-[var(--bg-base)]"
+                          ? "rounded-full border border-[var(--border-subtle)] px-2 py-0.5 text-[11px] font-semibold uppercase tracking-[0.08em] text-[var(--text-muted)]"
+                          : "rounded-full bg-[var(--text-primary)] px-2 py-0.5 text-[11px] font-semibold uppercase tracking-[0.08em] text-[var(--bg-base)]"
                       }
                     >
                       {badge}

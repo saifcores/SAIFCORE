@@ -51,7 +51,7 @@ export async function CaseStudyXaalis() {
             {t("eyebrow")}
           </span>
         </div>
-        <h1 className="m-0 font-display text-[clamp(56px,9vw,120px)] font-normal leading-[0.95] tracking-[-0.035em]">
+        <h1 className="m-0 font-display text-[clamp(56px,9vw,120px)] leading-[0.95] tracking-[-0.035em]">
           {t("title")}
         </h1>
         <p className="m-0 max-w-[34ch] text-balance font-display text-[clamp(22px,2.4vw,30px)] font-light leading-snug tracking-[-0.01em]">
@@ -138,7 +138,7 @@ export async function CaseStudyXaalis() {
             <span className="font-mono text-xs uppercase tracking-[0.12em] text-[var(--text-muted)]">
               {t("constraintLabel")}
             </span>
-            <h2 className="m-0 text-balance font-display text-[clamp(28px,3vw,38px)] font-normal leading-tight tracking-[-0.015em]">
+            <h2 className="m-0 text-balance font-display text-[clamp(28px,3vw,38px)] leading-tight tracking-[-0.015em]">
               {t("constraintTitle")}
             </h2>
             <p className="m-0 text-lg leading-relaxed">{t("constraintBody")}</p>
@@ -167,7 +167,7 @@ export async function CaseStudyXaalis() {
             <span className="font-mono text-xs uppercase tracking-[0.12em] text-[var(--text-muted)]">
               {t("decisionsLabel")}
             </span>
-            <h2 className="m-0 text-balance font-display text-[clamp(28px,3vw,38px)] font-normal leading-tight tracking-[-0.015em]">
+            <h2 className="m-0 text-balance font-display text-[clamp(28px,3vw,38px)] leading-tight tracking-[-0.015em]">
               {t("decisionsTitle")}
             </h2>
             {decisions.map((d) => (
@@ -217,7 +217,7 @@ export async function CaseStudyXaalis() {
             <span className="font-mono text-xs uppercase tracking-[0.12em] text-[var(--text-muted)]">
               {t("architectureLabel")}
             </span>
-            <h2 className="m-0 text-balance font-display text-[clamp(28px,3vw,38px)] font-normal leading-tight tracking-[-0.015em]">
+            <h2 className="m-0 text-balance font-display text-[clamp(28px,3vw,38px)] leading-tight tracking-[-0.015em]">
               {t("architectureTitle")}
             </h2>
             <figure className="m-0 flex flex-col gap-4 rounded-[10px] border border-[var(--border-subtle)] bg-[var(--bg-elevated)] p-6">

@@ -16,7 +16,7 @@ export async function EducationSection() {
         <Reveal>
           <h2
             id="education-heading"
-            className="m-0 max-w-[22ch] text-balance font-display text-[clamp(32px,3.8vw,50px)] font-normal leading-[1.08] tracking-[-0.02em]"
+            className="m-0 max-w-[22ch] text-balance font-display text-[clamp(32px,3.8vw,50px)] leading-[1.08] tracking-[-0.02em]"
           >
             {t("title")}
           </h2>
@@ -31,7 +31,7 @@ export async function EducationSection() {
               <Reveal delay={i * 60}>
                 <div className="flex flex-col gap-2 py-5 sm:flex-row sm:items-start sm:justify-between sm:gap-6">
                   <div className="min-w-0">
-                    <h3 className="m-0 font-display text-[22px] font-normal leading-snug">
+                    <h3 className="m-0 font-display text-[22px] leading-snug">
                       {item.degree}
                     </h3>
                     <p className="mt-1 m-0 text-[15px] text-[var(--text-muted)]">

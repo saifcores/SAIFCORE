@@ -69,7 +69,7 @@ export default async function ServicesPage({ params }: Props) {
             <p className="m-0 font-mono text-xs uppercase tracking-[0.12em] text-[var(--text-muted)]">
               {t("kicker")}
             </p>
-            <h1 className="m-0 max-w-[17ch] text-balance font-display text-[clamp(42px,5.6vw,76px)] font-normal leading-[1.03] tracking-[-0.025em]">
+            <h1 className="m-0 max-w-[17ch] text-balance font-display text-[clamp(42px,5.6vw,76px)] leading-[1.03] tracking-[-0.025em]">
               {t("title")}
             </h1>
             <p className="m-0 max-w-[52ch] text-[clamp(17px,1.5vw,20px)] leading-snug text-[var(--text-muted)]">
@@ -109,7 +109,7 @@ export default async function ServicesPage({ params }: Props) {
 
         <section className="page-container section-y">
           <p className="section-label">{t("engagementsLabel")}</p>
-          <h2 className="mt-6 max-w-[22ch] text-balance font-display text-[clamp(32px,3.8vw,50px)] font-normal leading-[1.08] tracking-[-0.02em]">
+          <h2 className="mt-6 max-w-[22ch] text-balance font-display text-[clamp(32px,3.8vw,50px)] leading-[1.08] tracking-[-0.02em]">
             {t("engagementsTitle")}
           </h2>
           <div className="mt-12 border-t border-[var(--text-primary)]">
@@ -122,7 +122,7 @@ export default async function ServicesPage({ params }: Props) {
                   <span className="num text-xs text-[var(--accent-ink)]">
                     {item.code}
                   </span>
-                  <h3 className="m-0 font-display text-[32px] font-normal leading-tight tracking-[-0.01em]">
+                  <h3 className="m-0 font-display text-[32px] leading-tight tracking-[-0.01em]">
                     {item.title}
                   </h3>
                   <p className="m-0 text-base leading-snug text-[var(--text-muted)]">
@@ -177,7 +177,7 @@ export default async function ServicesPage({ params }: Props) {
         >
           <div className="page-container section-y">
             <p className="section-label">{t("howLabel")}</p>
-            <h2 className="mt-6 max-w-[22ch] text-balance font-display text-[clamp(32px,3.8vw,50px)] font-normal leading-[1.08] tracking-[-0.02em]">
+            <h2 className="mt-6 max-w-[22ch] text-balance font-display text-[clamp(32px,3.8vw,50px)] leading-[1.08] tracking-[-0.02em]">
               {t("howTitle")}
             </h2>
             <ol className="mt-12 grid list-none grid-cols-1 gap-8 p-0 sm:grid-cols-2 xl:grid-cols-4">
@@ -240,7 +240,7 @@ export default async function ServicesPage({ params }: Props) {
         <section id="contact" className="on-dark">
           <div className="page-container flex flex-col gap-12 pb-10 pt-[clamp(72px,8vw,112px)]">
             <div className="flex flex-wrap items-end justify-between gap-8">
-              <h2 className="m-0 max-w-[16ch] text-balance font-display text-[clamp(36px,4.6vw,60px)] font-normal leading-[1.05] tracking-[-0.02em]">
+              <h2 className="m-0 max-w-[16ch] text-balance font-display text-[clamp(36px,4.6vw,60px)] leading-[1.05] tracking-[-0.02em]">
                 {t("closeTitle")}
               </h2>
               <div className="flex flex-col items-start gap-3">

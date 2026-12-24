@@ -107,7 +107,7 @@ export default async function AboutPage({ params }: Props) {
               <p className="m-0 font-mono text-[11px] uppercase tracking-[0.1em] text-[var(--text-muted)]">
                 {t("experienceBridgeTitle")}
               </p>
-              <h2 className="mt-3 m-0 max-w-xl font-display text-pretty text-[clamp(24px,2.6vw,32px)] font-normal tracking-[-0.015em]">
+              <h2 className="mt-3 m-0 max-w-xl font-display text-pretty text-[clamp(24px,2.6vw,32px)] tracking-[-0.015em]">
                 {t("experienceBridgeHeading")}
               </h2>
               <p className="mt-2 m-0 max-w-lg text-[15px] leading-relaxed text-[var(--text-muted)]">
