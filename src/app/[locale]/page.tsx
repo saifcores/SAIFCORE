@@ -5,13 +5,16 @@ import {
 } from "next-intl/server";
 import type { Locale } from "next-intl";
 import { Footer } from "@/components/portfolio/Footer";
-import { Hero } from "@/components/portfolio/Hero";
 import { HomeContact } from "@/components/portfolio/HomeContact";
-import { HomeExperience } from "@/components/portfolio/HomeExperience";
-import { HomeJournal } from "@/components/portfolio/HomeJournal";
-import { HowIWork } from "@/components/portfolio/HowIWork";
 import { Navbar } from "@/components/portfolio/Navbar";
-import { SelectedWork } from "@/components/portfolio/SelectedWork";
+import { ApproachBento } from "@/components/portfolio/landing/ApproachBento";
+import { CtaBand } from "@/components/portfolio/landing/CtaBand";
+import { EmployerStrip } from "@/components/portfolio/landing/EmployerStrip";
+import { ExperienceGrid } from "@/components/portfolio/landing/ExperienceGrid";
+import { ExpertiseGrid } from "@/components/portfolio/landing/ExpertiseGrid";
+import { JournalGrid } from "@/components/portfolio/landing/JournalGrid";
+import { LandingHero } from "@/components/portfolio/landing/LandingHero";
+import { WorkShowcase } from "@/components/portfolio/landing/WorkShowcase";
 import { fetchRecentArticles } from "@/blog/recent-articles";
 import {
   buildArticleItemListJsonLd,
@@ -164,11 +167,14 @@ export default async function Home({ params }: Props) {
         className="flex-1 pb-28 outline-none focus-visible:ring-2 focus-visible:ring-[var(--focus-ring)] focus-visible:ring-offset-2 focus-visible:ring-offset-bg-base xl:pb-0"
         tabIndex={-1}
       >
-        <Hero />
-        <HomeExperience />
-        <SelectedWork items={[...messages.featuredProjects.items]} />
-        <HowIWork />
-        <HomeJournal />
+        <LandingHero />
+        <EmployerStrip />
+        <ApproachBento />
+        <ExpertiseGrid />
+        <CtaBand />
+        <ExperienceGrid />
+        <WorkShowcase items={[...messages.featuredProjects.items]} />
+        <JournalGrid />
         <HomeContact />
       </main>
       <Footer />

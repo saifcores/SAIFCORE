@@ -1,16 +1,8 @@
 /** Stable ids — copy keys must exist in `messages/*.json` → `certifications.items`. */
 export const certificationIds = [
   "softwareDesign",
-  "softwareEngineeringEssentials",
   "digitalBankingFundamentals",
-  "awsSolutionsArchitect",
-  "awsDeveloper",
-  "comptiaSecurityPlus",
-  "confluentKafkaDeveloper",
-  "kubernetes",
-  "docker",
-  "springProfessional",
-  "paymentSystems",
+  "certifiedMobileDevelopment",
 ] as const;
 
 export type CertificationId = (typeof certificationIds)[number];
@@ -27,15 +19,14 @@ export type CertificationKind =
 
 /**
  * Credential progress — edit per cert in `certificationsMeta`.
- * Set `obtained` (+ optional `verifyUrl`) to unlock nav, sitemap, and
- * `/certifications`. Until then the route 404s and teasers stay hidden —
+ * At least one `obtained` cert unlocks nav, sitemap, and `/certifications`;
+ * with none, the route 404s and teasers stay hidden —
  * do not publish a planned-only roadmap.
  *
- * To publish the first credential:
- * 1. Pick an id below (e.g. `awsDeveloper`, `comptiaSecurityPlus`).
- * 2. Set `status: "obtained"` and `verifyUrl` to Credly/issuer link.
- * 3. Confirm the copy in `messages/*.json` → `certifications.items[id]`.
- * 4. Redeploy — nav + sitemap unlock automatically.
+ * To add a credential:
+ * 1. Add its id to `certificationIds` and copy to `messages/*.json`.
+ * 2. Set `status` and, when available, `verifyUrl` (Credly/issuer link).
+ * 3. Redeploy — nav + sitemap update automatically.
  *
  * `inProgress` can surface in credential teasers once actively pursuing.
  */
@@ -53,57 +44,17 @@ export const certificationsMeta: CertificationMeta[] = [
   {
     id: "softwareDesign",
     kind: "academic",
-    status: "notStarted",
-  },
-  {
-    id: "softwareEngineeringEssentials",
-    kind: "academic",
-    status: "notStarted",
+    status: "obtained",
   },
   {
     id: "digitalBankingFundamentals",
     kind: "academic",
-    status: "notStarted",
+    status: "obtained",
   },
   {
-    id: "awsSolutionsArchitect",
-    kind: "aws",
-    status: "notStarted",
-  },
-  {
-    id: "awsDeveloper",
-    kind: "aws",
-    status: "notStarted",
-  },
-  {
-    id: "comptiaSecurityPlus",
-    kind: "security",
-    status: "notStarted",
-  },
-  {
-    id: "confluentKafkaDeveloper",
-    kind: "kafka",
-    status: "notStarted",
-  },
-  {
-    id: "kubernetes",
-    kind: "kubernetes",
-    status: "notStarted",
-  },
-  {
-    id: "docker",
-    kind: "docker",
-    status: "notStarted",
-  },
-  {
-    id: "springProfessional",
-    kind: "spring",
-    status: "notStarted",
-  },
-  {
-    id: "paymentSystems",
-    kind: "domain",
-    status: "notStarted",
+    id: "certifiedMobileDevelopment",
+    kind: "academic",
+    status: "obtained",
   },
 ];
 

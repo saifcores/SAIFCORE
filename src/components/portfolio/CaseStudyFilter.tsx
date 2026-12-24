@@ -34,11 +34,7 @@ export function CaseStudyFilter({ label, labels, counts, children }: Props) {
 
   return (
     <div>
-      <div
-        className="flex flex-wrap gap-2"
-        role="tablist"
-        aria-label={label}
-      >
+      <div className="flex flex-wrap gap-2" role="tablist" aria-label={label}>
         {FILTERS.filter((id) => id === "all" || counts[id] > 0).map((id) => {
           const selected = filter === id;
           return (
@@ -63,7 +59,7 @@ export function CaseStudyFilter({ label, labels, counts, children }: Props) {
 
       <div
         data-case-filter={filter}
-        className="mt-8 space-y-5 sm:mt-10 sm:space-y-6 [&[data-case-filter=live]_[data-kind]:not([data-kind=live])]:hidden [&[data-case-filter=lab]_[data-kind]:not([data-kind=lab])]:hidden [&[data-case-filter=confidential]_[data-kind]:not([data-kind=confidential])]:hidden"
+        className="mt-5 sm:mt-6 [&[data-case-filter=live]_[data-kind]:not([data-kind=live])]:hidden [&[data-case-filter=lab]_[data-kind]:not([data-kind=lab])]:hidden [&[data-case-filter=confidential]_[data-kind]:not([data-kind=confidential])]:hidden [&[data-case-filter=live]_[data-labs-group]]:hidden [&[data-case-filter=confidential]_[data-labs-group]]:hidden [&[data-case-filter=lab]_[data-proof-group]]:hidden"
       >
         {children}
       </div>

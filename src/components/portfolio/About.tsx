@@ -1,5 +1,6 @@
 import { getLocale, getTranslations } from "next-intl/server";
 import Image from "next/image";
+import { Link } from "@/i18n/navigation";
 import { getGithubUrl, getLinkedinUrl, getProfileDisplayName } from "@/site";
 import {
   getResumeDownloadFilename,
@@ -28,19 +29,19 @@ export async function About() {
   ];
 
   return (
-    <section className="relative overflow-hidden py-[clamp(48px,7vw,96px)]">
+    <section className="relative overflow-hidden py-5 sm:py-[clamp(24px,4vw,48px)]">
       <div
         aria-hidden
         className="pointer-events-none absolute -right-[15%] -top-[40%] h-[160%] w-[60%] bg-[radial-gradient(closest-side,var(--glow-primary),transparent)]"
       />
-      <div className="page-container relative grid gap-10 lg:grid-cols-[minmax(0,380px)_minmax(0,1fr)] lg:gap-20">
-        <div className="flex max-w-[380px] flex-col gap-4">
-          <div className="relative aspect-[4/5] overflow-hidden rounded-lg border border-[var(--border-subtle)]">
+      <div className="page-container relative grid gap-8 lg:grid-cols-[minmax(0,320px)_minmax(0,1fr)] lg:items-start lg:gap-16">
+        <div className="order-2 flex max-w-[380px] flex-col gap-4 lg:order-1 lg:max-w-none">
+          <div className="relative mx-auto aspect-[4/5] w-full max-w-[220px] overflow-hidden rounded-lg border border-[var(--border-subtle)] sm:max-w-[260px] lg:mx-0 lg:max-w-none">
             <Image
               src="/profile.png"
               alt={displayName}
               fill
-              sizes="380px"
+              sizes="(min-width: 1024px) 320px, 260px"
               className="object-cover"
               priority
             />
@@ -57,11 +58,27 @@ export async function About() {
           </dl>
         </div>
 
-        <div className="flex max-w-[720px] flex-col gap-6">
+        <div className="order-1 flex max-w-[720px] flex-col gap-5 lg:order-2">
           <p className="section-label">{t("title")}</p>
-          <h1 className="m-0 text-balance font-display text-[clamp(42px,5.2vw,64px)] font-normal leading-[1.03] tracking-[-0.025em] text-[var(--text-primary)]">
-            {t("p1")}
+          <h1 className="m-0 text-balance font-display text-[clamp(32px,4.4vw,56px)] font-normal leading-[1.06] tracking-[-0.025em] text-[var(--text-primary)]">
+            {t("legalName")}
           </h1>
+          <p className="m-0 text-[clamp(16px,1.4vw,18px)] leading-snug text-[var(--text-primary)]">
+            {tSpec("roleValue")}
+          </p>
+          <p className="m-0 text-[15px] leading-relaxed text-[var(--text-muted)]">
+            {tSpec("stackValue")}
+            {" · "}
+            <Link
+              href="/experience"
+              className="text-[var(--text-primary)] underline decoration-[var(--border-strong)] underline-offset-4 hover:text-[var(--accent-ink)]"
+            >
+              {t("stackLink")}
+            </Link>
+          </p>
+          <p className="m-0 text-pretty text-lg text-[var(--text-muted)]">
+            {t("p1")}
+          </p>
           <p className="text-pretty text-lg text-[var(--text-muted)]">
             {t("p2a")}{" "}
             <strong className="font-semibold text-[var(--text-primary)]">

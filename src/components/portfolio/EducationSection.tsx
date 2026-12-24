@@ -14,12 +14,11 @@ export async function EducationSection() {
     >
       <div className="page-container section-y">
         <Reveal>
-          <p className="section-label">{t("title")}</p>
           <h2
             id="education-heading"
-            className="mt-6 max-w-[22ch] text-balance font-display text-[clamp(32px,3.8vw,50px)] font-normal leading-[1.08] tracking-[-0.02em]"
+            className="m-0 max-w-[22ch] text-balance font-display text-[clamp(32px,3.8vw,50px)] font-normal leading-[1.08] tracking-[-0.02em]"
           >
-            {t("subtitle")}
+            {t("title")}
           </h2>
         </Reveal>
 

@@ -11,7 +11,6 @@ import { PageHeader } from "@/components/portfolio/PageHeader";
 import { ProfileExploreLinks } from "@/components/portfolio/ProfileExploreLinks";
 import { Experience } from "@/components/portfolio/Experience";
 import { EducationSection } from "@/components/portfolio/EducationSection";
-import { HowIThink } from "@/components/portfolio/HowIThink";
 import { SkillsMatrix } from "@/components/portfolio/SkillsMatrix";
 import { Footer } from "@/components/portfolio/Footer";
 import { Navbar } from "@/components/portfolio/Navbar";
@@ -97,11 +96,10 @@ export default async function ExperiencePage({ params }: Props) {
         <Experience showHeading={false} />
         <SkillsMatrix />
         <EducationSection />
-        <HowIThink />
         <DepthTeaser />
 
         <div className="page-container space-y-8 pb-16">
-          <ProfileExploreLinks excludePath="/experience" />
+          <ProfileExploreLinks excludePath="/experience" compact />
           <ContactBridgeStrip ns="experiencePage" />
         </div>
       </main>

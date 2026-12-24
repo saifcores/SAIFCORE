@@ -7,14 +7,11 @@ import {
 import type { Metadata } from "next";
 import { About } from "@/components/portfolio/About";
 import { ContactBridgeStrip } from "@/components/portfolio/ContactBridgeStrip";
-import { IdentityLevels } from "@/components/portfolio/IdentityLevels";
-import { TechStackSection } from "@/components/portfolio/TechStackSection";
 import { Footer } from "@/components/portfolio/Footer";
 import { Navbar } from "@/components/portfolio/Navbar";
 import { Link } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
 import { buildPageMetadata, buildProfilePageGraph } from "@/seo";
-import type { AppMessages } from "@/types/messages";
 
 type Props = {
   params: Promise<{ locale: string }>;
@@ -46,13 +43,12 @@ export default async function AboutPage({ params }: Props) {
   const { locale } = await params;
   setRequestLocale(locale as Locale);
   const t = await getTranslations("aboutPage");
+  const tAbout = await getTranslations("about");
+  const tSpec = await getTranslations("aboutSpec");
   const tCommon = await getTranslations("common");
   const tMeta = await getTranslations("meta");
   const tStack = await getTranslations("techStack");
   const messages = await getMessages();
-  const stackCategories = tStack.raw(
-    "categories",
-  ) as AppMessages["techStack"]["categories"];
 
   const pageJsonLd = buildProfilePageGraph({
     locale,
@@ -105,7 +101,6 @@ export default async function AboutPage({ params }: Props) {
         tabIndex={-1}
       >
         <About />
-        <IdentityLevels />
         <section className="border-t border-[var(--border-subtle)] py-10 sm:py-12">
           <div className="page-container flex flex-col gap-6 border-t border-[var(--text-primary)] pt-8 sm:flex-row sm:items-end sm:justify-between">
             <div className="min-w-0 max-w-[52ch]">
@@ -127,11 +122,24 @@ export default async function AboutPage({ params }: Props) {
             </Link>
           </div>
         </section>
-        <TechStackSection
-          title={tStack("title")}
-          subtitle={tStack("subtitle")}
-          categories={[...stackCategories]}
-        />
+        <section className="border-t border-[var(--border-subtle)] py-10 sm:py-12">
+          <div className="page-container flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+            <div className="min-w-0 max-w-[52ch]">
+              <p className="m-0 font-mono text-[11px] uppercase tracking-[0.1em] text-[var(--text-muted)]">
+                {tStack("title")}
+              </p>
+              <p className="mt-3 m-0 text-[15px] leading-relaxed text-[var(--text-primary)]">
+                {tSpec("stackValue")}
+              </p>
+            </div>
+            <Link
+              href="/experience"
+              className="inline-flex min-h-11 items-center text-sm font-medium text-[var(--text-primary)] hover:text-[var(--accent-ink)]"
+            >
+              {tAbout("stackLink")} →
+            </Link>
+          </div>
+        </section>
 
         <div className="page-container pb-16">
           <ContactBridgeStrip ns="aboutPage" />

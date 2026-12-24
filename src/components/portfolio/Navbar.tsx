@@ -1,5 +1,7 @@
 "use client";
 
+import Image from "next/image";
+import { ArrowUpRight } from "lucide-react";
 import { useTranslations, useLocale } from "next-intl";
 import {
   useCallback,
@@ -33,13 +35,10 @@ function buildDesktopNav(locale: "en" | "fr"): NavItem[] {
     { href: "/experience", labelKey: "experience" },
     { href: "/systems", labelKey: "work" },
     { href: "/expertise", labelKey: "expertise" },
+    { href: "/lab", labelKey: "lab" },
     writingNavItem(locale),
     { href: "/about", labelKey: "about" },
   ];
-}
-
-function buildMobileExtraNav(): NavItem[] {
-  return [{ href: "/lab", labelKey: "lab" }];
 }
 
 function isNavItemActive(pathname: string, href: string): boolean {
@@ -145,23 +144,33 @@ export function Navbar() {
 
   return (
     <header className="site-header sticky top-0 z-50" data-scrolled={scrolled}>
-      <div className="page-container flex h-[72px] items-center justify-between gap-6">
+      <div className="page-container flex h-[72px] items-center justify-between gap-3 xs:gap-6">
         <Link
           href="/"
-          className="flex items-baseline gap-2.5 text-[var(--text-primary)] no-underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--focus-ring)]"
+          className="flex items-center gap-3 rounded-lg text-[var(--text-primary)] no-underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--focus-ring)]"
           onClick={() => close(false)}
           aria-label={t("brandHomeLabel")}
         >
-          <span className="font-display text-[20px] tracking-[-0.01em] 2xl:text-[21px]">
-            {t("brandName")}
-          </span>
-          <span className="hidden font-mono text-xs text-[var(--text-muted)] 2xl:inline">
-            / {t("brandMark")}
+          <Image
+            src="/profile.png"
+            alt=""
+            width={36}
+            height={36}
+            priority
+            className="h-9 w-9 rounded-lg border border-[var(--line)] object-cover"
+          />
+          <span className="flex flex-col leading-tight">
+            <span className="whitespace-nowrap text-[15px] font-semibold tracking-[-0.01em]">
+              {t("brandName")}
+            </span>
+            <span className="hidden font-mono text-[11px] text-[var(--text-muted)] xs:inline">
+              {t("brandRole")}
+            </span>
           </span>
         </Link>
 
         <nav
-          className="hidden min-w-0 items-center gap-3.5 whitespace-nowrap text-[13.5px] xl:flex 2xl:gap-5 2xl:text-[15px]"
+          className="hidden min-w-0 items-center gap-5 whitespace-nowrap text-sm font-medium xl:flex 2xl:gap-6"
           aria-label={t("primary")}
         >
           {desktopNav.map((l) =>
@@ -172,9 +181,10 @@ export function Navbar() {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label={`${t(l.labelKey)} (${opensInNewTab})`}
-                className="text-[var(--text-primary)] hover:text-[var(--accent-ink)]"
+                className="inline-flex items-center gap-1 text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
               >
                 {t(l.labelKey)}
+                <ArrowUpRight aria-hidden className="h-3.5 w-3.5" />
               </a>
             ) : (
               <Link
@@ -182,8 +192,8 @@ export function Navbar() {
                 href={l.href}
                 className={
                   isNavItemActive(pathname, l.href)
-                    ? "text-[var(--accent-ink)] underline decoration-[var(--accent-ink)] underline-offset-6"
-                    : "text-[var(--text-primary)] hover:text-[var(--accent-ink)]"
+                    ? "text-[var(--text-primary)] underline decoration-[var(--brand)] decoration-2 underline-offset-[10px]"
+                    : "text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
                 }
                 aria-current={
                   isNavItemActive(pathname, l.href) ? "page" : undefined
@@ -195,11 +205,13 @@ export function Navbar() {
           )}
         </nav>
 
-        <div className="flex shrink-0 items-center gap-3">
-          <LocaleSwitcher
-            navLabel={t("language")}
-            labels={{ en: t("localeEn"), fr: t("localeFr") }}
-          />
+        <div className="flex shrink-0 items-center gap-2 xs:gap-3">
+          <div className="hidden xs:block">
+            <LocaleSwitcher
+              navLabel={t("language")}
+              labels={{ en: t("localeEn"), fr: t("localeFr") }}
+            />
+          </div>
           <ThemeToggle />
           <Link
             href="/contact"
@@ -210,7 +222,7 @@ export function Navbar() {
           <button
             ref={menuButtonRef}
             type="button"
-            className="inline-flex h-11 w-11 items-center justify-center rounded-[6px] border border-[var(--border-strong)] text-[var(--text-primary)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--focus-ring)] xl:hidden"
+            className="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-[var(--border-strong)] text-[var(--text-primary)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--focus-ring)] xl:hidden"
             onClick={() =>
               setMenuPath((current) => (current === pathname ? null : pathname))
             }
@@ -294,21 +306,13 @@ export function Navbar() {
                     )}
                   </li>
                 ))}
-                {buildMobileExtraNav().map((l) => (
-                  <li key={l.href}>
-                    <Link
-                      href={l.href}
-                      className="block min-h-11 px-1 py-3 text-base font-medium text-[var(--text-muted)]"
-                      aria-current={
-                        isNavItemActive(pathname, l.href) ? "page" : undefined
-                      }
-                      onClick={() => close(false)}
-                    >
-                      {t(l.labelKey)}
-                    </Link>
-                  </li>
-                ))}
               </ul>
+              <div className="mt-4 flex xs:hidden">
+                <LocaleSwitcher
+                  navLabel={t("language")}
+                  labels={{ en: t("localeEn"), fr: t("localeFr") }}
+                />
+              </div>
               <Link
                 href="/contact"
                 className="btn-primary mt-4 inline-flex min-h-12 w-full items-center justify-center px-4 text-base"

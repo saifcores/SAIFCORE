@@ -420,7 +420,9 @@ export async function Experience({ showHeading = true }: ExperienceProps) {
     <section
       id="experience"
       aria-labelledby={headingId}
-      className="relative border-b border-[var(--border-subtle)] py-12 sm:py-14 lg:py-16"
+      className={`relative border-b border-[var(--border-subtle)] ${
+        showHeading ? "py-12 sm:py-14 lg:py-16" : "pb-12 pt-4 sm:pb-14 sm:pt-6"
+      }`}
     >
       <div className="page-container">
         {showHeading ? (
@@ -447,7 +449,7 @@ export async function Experience({ showHeading = true }: ExperienceProps) {
             className={showHeading ? "mt-6 sm:mt-8" : "mt-5 sm:mt-6"}
             aria-label={t("rolesNav")}
           >
-            <ul className="flex list-none flex-wrap gap-2 p-0">
+            <ul className="flex list-none gap-2 overflow-x-auto p-0 pb-1 [-ms-overflow-style:none] [scrollbar-width:none] sm:flex-wrap sm:overflow-visible [&::-webkit-scrollbar]:hidden">
               {items.map((item, index) => {
                 const current = isCurrentRole(item.period);
                 const label = shortCompany(item.company);

@@ -15,20 +15,20 @@ export async function ExpertiseList() {
           aria-hidden
           className="pointer-events-none absolute -right-[15%] -top-[40%] h-[160%] w-[60%] bg-[radial-gradient(closest-side,var(--glow-primary),transparent)]"
         />
-        <div className="page-container relative flex flex-col gap-7 py-[clamp(48px,7vw,96px)] pb-[clamp(56px,7vw,88px)]">
+        <div className="page-container relative flex flex-col gap-3 py-5 pb-4 sm:gap-4 sm:py-[clamp(24px,4vw,48px)] sm:pb-[clamp(20px,3vw,36px)]">
           <Link
             href="/"
-            className="inline-flex min-h-11 self-start items-center font-mono text-[13px]"
+            className="inline-flex min-h-10 self-start items-center font-mono text-[12px] text-[var(--text-muted)] hover:text-[var(--text-primary)]"
           >
             ← {tPage("backToHome")}
           </Link>
           <p className="m-0 font-mono text-xs uppercase tracking-[0.12em] text-[var(--text-muted)]">
             {tPage("kicker")}
           </p>
-          <h1 className="m-0 max-w-[18ch] text-balance font-display text-[clamp(42px,5.6vw,76px)] font-normal leading-[1.03] tracking-[-0.025em]">
+          <h1 className="m-0 max-w-[22ch] text-balance font-display text-[clamp(32px,4.4vw,56px)] font-normal leading-[1.06] tracking-[-0.025em]">
             {tPage("title")}
           </h1>
-          <p className="m-0 max-w-[52ch] text-[clamp(17px,1.5vw,20px)] leading-snug text-[var(--text-muted)]">
+          <p className="m-0 max-w-[52ch] text-[clamp(16px,1.4vw,18px)] leading-snug text-[var(--text-muted)]">
             {tPage("subtitle")}
           </p>
           <nav aria-label={tPage("tocLabel")}>
