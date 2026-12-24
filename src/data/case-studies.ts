@@ -176,6 +176,24 @@ export function sortProjectsLiveFirst<
   });
 }
 
+function systemsKindRank(
+  item: Pick<FeaturedProjectItem, "status" | "disclosure">,
+): number {
+  const kind = projectKind(item);
+  if (kind === "live") return 0;
+  if (kind === "confidential") return 1;
+  return 2;
+}
+
+/** Systems index: live products, then confidential work, then labs. */
+export function sortProjectsForSystems(
+  items: readonly FeaturedProjectItem[],
+): FeaturedProjectItem[] {
+  return [...items].sort(
+    (a, b) => systemsKindRank(a) - systemsKindRank(b),
+  );
+}
+
 /**
  * Home teaser order: API/platform proof first, then live product, then public lab.
  * TODO(owner): replace gateway homeProof with a verified metric when provided.

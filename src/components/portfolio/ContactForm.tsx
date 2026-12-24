@@ -3,7 +3,12 @@
 import { useId, useState } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { isContactIntent } from "@/contact-intent";
-import { getContactMailto, getGithubUrl, getLinkedinUrl } from "@/site";
+import {
+  getContactEmail,
+  getContactMailto,
+  getGithubUrl,
+  getLinkedinUrl,
+} from "@/site";
 
 type Props = {
   subject: string;
@@ -71,6 +76,7 @@ export function ContactForm({
   const locale = useLocale();
   const tCommon = useTranslations("common");
   const opensInNewTab = tCommon("opensInNewTab");
+  const formSentLabel = tCommon("messageSent");
   const formDomId = useId();
   const nameId = `${formDomId}-name`;
   const emailId = `${formDomId}-email`;
@@ -106,7 +112,7 @@ export function ContactForm({
     setName("");
     setEmail("");
     setCompany("");
-    setIntent("");
+    setIntent(isContactIntent(initialIntent) ? initialIntent : "");
     setMessage("");
     setWebsite("");
     setStatus("idle");
@@ -153,8 +159,7 @@ export function ContactForm({
   const linkedinUrl = getLinkedinUrl();
   const githubUrl = getGithubUrl();
 
-  const statusMessage =
-    status === "error" ? formError : formEnabled ? formNote : formUnavailable;
+  const statusMessage = formEnabled ? formNote : formUnavailable;
 
   return (
     <div
@@ -166,12 +171,13 @@ export function ContactForm({
     >
       {isSuccess ? (
         <div
-          className="border-t border-[var(--text-primary)] pt-7 text-left"
+          className="border-t-2 border-[var(--signal)] pt-7 text-left"
           role="status"
           aria-live="polite"
         >
-          <p className="m-0 font-mono text-xs uppercase tracking-[0.12em] text-[var(--signal-ink)]">
-            SAIFCORE
+          <p className="m-0 inline-flex items-center gap-2 font-mono text-xs uppercase tracking-[0.12em] text-[var(--signal-ink)]">
+            <span aria-hidden>✓</span>
+            {formSentLabel}
           </p>
           <h3 className="mt-3 m-0 text-pretty font-display text-[clamp(24px,2.6vw,32px)] font-normal tracking-[-0.015em]">
             {formSuccess}
@@ -205,14 +211,15 @@ export function ContactForm({
             <div
               className="absolute -left-[9999px] top-auto h-px w-px overflow-hidden"
               aria-hidden="true"
+              inert
             >
               <label>
-                <span>Website</span>
                 <input
                   type="text"
                   name="website"
                   tabIndex={-1}
                   autoComplete="off"
+                  aria-hidden="true"
                   value={website}
                   onChange={(e) => setWebsite(e.target.value)}
                 />
@@ -288,8 +295,8 @@ export function ContactForm({
               >
                 {(
                   [
-                    ["freelance", formIntentFreelance],
                     ["hiring", formIntentHiring],
+                    ["freelance", formIntentFreelance],
                     ["other", formIntentOther],
                   ] as const
                 ).map(([value, label]) => {
@@ -360,18 +367,42 @@ export function ContactForm({
             >
               {isSending ? formSending : formSubmit}
             </button>
-            <p
-              id={noteId}
-              role={status === "error" ? "alert" : undefined}
-              aria-live={status === "error" ? "assertive" : "polite"}
-              className={`mt-3 text-pretty text-xs leading-relaxed ${
-                status === "error"
-                  ? "text-[var(--accent-ink)]"
-                  : "text-[var(--text-muted)]"
-              }`}
-            >
-              {statusMessage}
-            </p>
+            {status === "error" ? (
+              <div
+                id={noteId}
+                role="alert"
+                className="mt-4 flex gap-3 rounded-md border border-[var(--accent-ink)] bg-[color-mix(in_srgb,var(--accent-ink)_8%,transparent)] px-4 py-3 text-sm leading-relaxed text-[var(--text-primary)]"
+              >
+                <span
+                  aria-hidden
+                  className="font-mono font-semibold text-[var(--accent-ink)]"
+                >
+                  !
+                </span>
+                <p className="m-0 text-pretty">
+                  {formError}
+                  {directMail ? (
+                    <>
+                      {" "}
+                      <a
+                        href={directMail}
+                        className="font-medium underline underline-offset-4"
+                      >
+                        {getContactEmail() ?? emailLabel}
+                      </a>
+                    </>
+                  ) : null}
+                </p>
+              </div>
+            ) : (
+              <p
+                id={noteId}
+                aria-live="polite"
+                className="mt-3 text-pretty text-xs leading-relaxed text-[var(--text-muted)]"
+              >
+                {statusMessage}
+              </p>
+            )}
           </div>
         </form>
       )}

@@ -12,6 +12,7 @@ export async function HomeContact() {
   const t = await getTranslations("homeContact");
   const tCta = await getTranslations("cta");
   const tCommon = await getTranslations("common");
+  const tLanding = await getTranslations("landing");
   const opensInNewTab = tCommon("opensInNewTab");
   const formEnabled = isContactFormConfigured();
   const email = getContactEmail();
@@ -23,19 +24,23 @@ export async function HomeContact() {
     <section
       id="contact"
       aria-labelledby="home-contact-heading"
-      className="scroll-mt-24 border-t border-[var(--border-subtle)]"
+      className="section-alt scroll-mt-24"
     >
       <div className="page-container section-y">
-        <p className="section-label">{t("label")}</p>
+        <p className="section-label m-0">{tLanding("contactLabel")}</p>
         <h2
           id="home-contact-heading"
-          className="mt-6 max-w-[18ch] text-balance font-display text-[clamp(38px,5vw,68px)] font-normal leading-[1.04] tracking-[-0.025em]"
+          className="section-heading m-0 mt-4 max-w-3xl"
         >
           {t("title")}
         </h2>
-        <div className="mt-14 flex flex-wrap items-start gap-12 lg:gap-24">
-          <div className="min-w-0 flex-[999_1_520px]">
+        <p className="m-0 mt-4 max-w-[56ch] text-[17px] leading-relaxed text-[var(--ink2)]">
+          {t("subtitle")}
+        </p>
+        <div className="mt-12 flex flex-wrap items-start gap-10 lg:gap-16">
+          <div className="card min-w-0 flex-[999_1_520px] bg-[var(--bg)] p-6 sm:p-8">
             <ContactForm
+              initialIntent="hiring"
               showAside={false}
               subject={tCta("emailSubject")}
               formEnabled={formEnabled}
@@ -69,13 +74,19 @@ export async function HomeContact() {
               emailLabel={tCta("startProject")}
             />
           </div>
-          <ul className="m-0 min-w-0 flex-[1_1_280px] list-none border-t border-[var(--text-primary)] p-0">
+          <ul className="card m-0 min-w-0 flex-[1_1_280px] list-none bg-[var(--bg)] px-6 py-2 [&>li:last-child]:border-b-0">
             {email && mailto ? (
               <li className="flex min-h-[60px] items-center justify-between gap-4 border-b border-[var(--border-subtle)]">
-                <span className="font-mono text-xs uppercase tracking-[0.08em] text-[var(--text-muted)]">
+                <span className="shrink-0 font-mono text-xs uppercase tracking-[0.08em] text-[var(--text-muted)]">
                   {t("email")}
                 </span>
-                <a href={mailto}>{email}</a>
+                <a
+                  href={mailto}
+                  className="min-w-0 text-right [overflow-wrap:anywhere]"
+                >
+                  {email.split("@")[0]}@<wbr />
+                  {email.split("@").slice(1).join("@")}
+                </a>
               </li>
             ) : null}
             {linkedinUrl ? (
@@ -83,13 +94,10 @@ export async function HomeContact() {
                 <span className="font-mono text-xs uppercase tracking-[0.08em] text-[var(--text-muted)]">
                   LinkedIn
                 </span>
-                <a
-                  href={linkedinUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label={`LinkedIn (${opensInNewTab})`}
-                >
+                <a href={linkedinUrl} target="_blank" rel="noopener noreferrer">
+                  <span className="sr-only">LinkedIn: </span>
                   Saïfoulaye Diallo ↗
+                  <span className="sr-only"> ({opensInNewTab})</span>
                 </a>
               </li>
             ) : null}
@@ -98,13 +106,9 @@ export async function HomeContact() {
                 <span className="font-mono text-xs uppercase tracking-[0.08em] text-[var(--text-muted)]">
                   GitHub
                 </span>
-                <a
-                  href={githubUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label={`GitHub (${opensInNewTab})`}
-                >
-                  SaifCores ↗
+                <a href={githubUrl} target="_blank" rel="noopener noreferrer">
+                  <span className="sr-only">GitHub: </span>
+                  SaifCores ↗<span className="sr-only"> ({opensInNewTab})</span>
                 </a>
               </li>
             ) : null}

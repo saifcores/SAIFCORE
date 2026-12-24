@@ -32,7 +32,7 @@ export async function CaseStudyEcom360() {
                 <p className="text-xs font-medium uppercase tracking-[0.18em] text-[var(--text-muted)]">
                   {t("eyebrow")}
                 </p>
-                <h1 className="mt-3 font-display text-pretty text-3xl font-medium tracking-tight text-[var(--text-primary)] sm:text-4xl md:text-5xl">
+                <h1 className="mt-3 m-0 max-w-[22ch] text-balance font-display text-[clamp(32px,4.4vw,56px)] font-normal leading-[1.06] tracking-[-0.025em] text-[var(--text-primary)]">
                   {t("title")}
                 </h1>
                 <p className="mt-4 max-w-xl text-pretty text-base leading-relaxed text-[var(--text-secondary)] sm:text-lg">

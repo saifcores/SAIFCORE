@@ -15,7 +15,7 @@ function localeAlternates(base: string, path: string): Record<string, string> {
   const languages = Object.fromEntries(
     routing.locales.map((loc) => {
       const prefix = loc === routing.defaultLocale ? "" : `/${loc}`;
-      return [loc, `${base}${prefix}${suffix || "/"}`] as const;
+      return [loc, `${base}${prefix}${suffix}` || `${base}/`] as const;
     }),
   );
   return {

@@ -103,7 +103,7 @@ const copy = {
     heading: "Brief reçu",
     intro: (name: string) => `Bonjour ${name},`,
     p1: "Merci pour votre message via SAIFCORE.",
-    p2: "Votre message est bien reçu. Je le lis avec attention et vous réponds sous deux jours ouvrables — avec des questions précises et, si le fit est clair, une prochaine étape (un appel, ou une lecture du CV et des études de cas).",
+    p2: "Votre message est bien reçu. Je le lis avec attention et vous réponds sous deux jours ouvrés — avec des questions précises et, si le fit est clair, une prochaine étape (un appel, ou une lecture du CV et des études de cas).",
     faster: "Pour avancer plus vite, vous pouvez :",
     bulletGoals: "préciser objectifs, contraintes, timeline et stack ;",
     bulletReply: "ou me répondre directement à ce message.",

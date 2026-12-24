@@ -18,7 +18,7 @@ import {
   getLocalePageUrl,
   projectCaseStudyId,
 } from "@/seo";
-import { getCaseStudyHref, sortProjectsLiveFirst } from "@/data/case-studies";
+import { getCaseStudyHref, sortProjectsForSystems } from "@/data/case-studies";
 
 type Props = {
   params: Promise<{ locale: string }>;
@@ -53,7 +53,7 @@ export default async function SystemsPage({ params }: Props) {
   const tCommon = await getTranslations("common");
   const messages = await getMessages();
   const pageUrl = getLocalePageUrl(locale, "/systems");
-  const caseStudies = sortProjectsLiveFirst(
+  const caseStudies = sortProjectsForSystems(
     messages.featuredProjects.items,
   ).map((item) => {
     const caseHref = getCaseStudyHref(item);
@@ -105,7 +105,7 @@ export default async function SystemsPage({ params }: Props) {
         <FeaturedProjects showDetail />
 
         <div className="page-container space-y-8 pb-16">
-          <ProfileExploreLinks excludePath="/systems" />
+          <ProfileExploreLinks excludePath="/systems" compact />
           <ContactBridgeStrip ns="systemsPage" />
         </div>
       </main>

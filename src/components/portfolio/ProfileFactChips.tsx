@@ -16,7 +16,7 @@ export async function ProfileFactChips({ className = "" }: Props) {
 
   return (
     <ul
-      className={`flex flex-wrap gap-1.5 sm:gap-2 ${className}`}
+      className={`flex flex-nowrap gap-1.5 overflow-x-auto pb-0.5 [-ms-overflow-style:none] [scrollbar-width:none] sm:flex-wrap sm:overflow-visible [&::-webkit-scrollbar]:hidden ${className}`}
       aria-label={t("factsLabel")}
     >
       {facts.map((fact) => (

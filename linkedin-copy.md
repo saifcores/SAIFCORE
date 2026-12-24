@@ -65,13 +65,13 @@ Do **not** lead with `Senior Backend Engineer | Java · Distributed Systems` alo
 ### EN
 
 ```text
-Payment & API engineer · Bank of Africa Group via Synapse · Open to remote senior / lead / freelance
+Senior Backend Engineer, Payments & Banking · Bank of Africa Group via Synapse · Open to senior backend and payments roles, remote or relocation
 ```
 
 ### FR
 
 ```text
-Ingénieur paiements & APIs · Bank of Africa Group via Synapse · Ouvert remote senior / lead / freelance
+Ingénieur backend senior, paiements et banque · groupe Bank of Africa via Synapse · Ouvert aux postes senior backend et paiements, à distance ou relocalisation
 ```
 
 **Honesty if asked:** Synapse contract title is Consultant Backend Engineer; Senior describes the level of the work.
@@ -83,12 +83,12 @@ Ingénieur paiements & APIs · Bank of Africa Group via Synapse · Ouvert remote
 ```text
 I make money flows stay correct when the rails fail — double callbacks, provider timeouts mid-transfer, transactions stuck between states, reconciliation that drifts. That is the work. Happy-path demos are not.
 
-I am a payment & API engineer delivering banking and payment platforms for Bank of Africa Group as a consultant through Synapse Groupe. Before that, payment products at ENG Technologie Groupe. I started in business management software — I still design for operators and auditors, not only for engineers.
+I am a senior backend engineer delivering banking and payment platforms for Bank of Africa Group as a consultant through Synapse Groupe. Before that, payment products at ENG Technologie Groupe. I started in business management software — I still design for operators and auditors, not only for engineers.
 
 Expertise I bring into a team or engagement:
 • Payment correctness — Wave, Orange Money, Free Money and banking rails; idempotency, settlement, reconciliation, and failure handling under real PSP behavior
 • API platforms — design, security and governance for partners: versioning, OAuth2/JWT, rate limiting, gateways, onboarding, documentation that partners can ship against
-• Backend systems — Java/Kotlin and Go on AWS; distributed services built for auditability and consistency wherever money moves
+• Backend systems — Java and Spring Boot on AWS; distributed services built for auditability and consistency wherever money moves
 
 Who this is for:
 • Banks, fintechs and operators in UEMOA who need payment and multi-entity API flows hardened to the bar international partners expect
@@ -114,7 +114,7 @@ Je suis ingénieur paiements & APIs : plateformes bancaires et de paiement pour 
 Ce que j’apporte dans une équipe ou une mission :
 • Justesse des paiements — Wave, Orange Money, Free Money et rails bancaires ; idempotence, settlement, réconciliation et gestion des pannes sous comportement réel des PSP
 • Plateformes API — conception, sécurité et gouvernance partenaires : versioning, OAuth2/JWT, rate limiting, gateways, onboarding, documentation exploitable
-• Systèmes backend — Java/Kotlin et Go sur AWS ; services distribués conçus pour l’auditabilité et la cohérence dès qu’il y a de l’argent
+• Systèmes backend — Java et Spring Boot sur AWS ; services distribués conçus pour l’auditabilité et la cohérence dès qu’il y a de l’argent
 
 Pour qui :
 • Banques, fintechs et opérateurs en UEMOA qui doivent durcir paiements et APIs multi-filiales au niveau attendu par les partenaires internationaux
@@ -171,7 +171,7 @@ Keep LinkedIn **job title** honest to the contract. Put senior framing in About 
 ```text
 Embedded with Bank of Africa Group engineering teams via Synapse — payments, transfers, and transaction platforms serving 11+ subsidiaries.
 
-• Design and evolve backend services for critical banking operations (payments, transfers, transaction processing) on a platform handling ~50K transactions/day (platform volume, not personal throughput)
+• Design and evolve backend services for critical banking operations (payments, transfers, transaction processing) on high-volume systems
 • Build and harden enterprise APIs between core banking, middleware, and third parties — security, consistent contracts, multi-entity rollout
 • Modernize legacy services toward maintainable service boundaries and operational resilience
 • Coordinate integrations and production rollouts with subsidiary IT teams across the group
@@ -193,7 +193,7 @@ Public framing of how I think about payment failure modes: saifcore.tech
 ```text
 Backend microservices for digital lending, payment processing, and mobile-money corridors.
 
-• Integrated Wave and Orange Money for collection and disbursement — reliability under real PSP behavior at ~10K transactions/month
+• Integrated Wave and Orange Money for collection and disbursement — reliability under real PSP behavior
 • Designed services for onboarding, loan/financial ops, and payment workflows
 • Introduced Kafka-based async processing to absorb volume growth without blocking the request path
 • Secured partner-facing APIs with Spring Security (OAuth2 / JWT)
@@ -212,7 +212,7 @@ Stack: Java · Spring Boot · Kafka · PostgreSQL · AWS · Docker · OAuth2/JWT
 Backend for SME / informal-retail SaaS (sales, inventory, orders, finances).
 
 • Cut API latency ~30% via query and domain-logic work
-• REST APIs for inventory, orders, sales, and financial flows; caching and async as the product grew (~50 merchants in 2022–2023 — not the current Ecom 360 live count)
+• REST APIs for inventory, orders, sales, and financial flows; caching and async as the product grew
 
 Stack: Java · Spring Boot · MySQL · Angular
 ```
@@ -317,7 +317,7 @@ Set in LinkedIn preferences (not About text):
 
 **Services (if you enable LinkedIn Services):** Payment integration · API design & hardening · Backend / platform engineering — short descriptions can reuse About expertise bullets.
 
-**Skills to pin (order):** Payment Systems; API Design; Distributed Systems; Java; Spring Boot; System Architecture; OAuth2; Kafka; AWS; FinTech — then Go / Kubernetes as secondary.
+**Skills to pin (order):** Payment Systems; API Design; Distributed Systems; Java; Spring Boot; System Architecture; OAuth2; Kafka; AWS; FinTech — then Docker / Kubernetes as secondary.
 
 Keep About CTA stronger than the green banner; banner is discovery, About is conversion.
 

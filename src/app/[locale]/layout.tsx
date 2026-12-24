@@ -1,6 +1,6 @@
 import "@/global";
 import type { Metadata, Viewport } from "next";
-import { Fraunces, IBM_Plex_Mono, Inter_Tight } from "next/font/google";
+import { Geist, Geist_Mono } from "next/font/google";
 import { NextIntlClientProvider } from "next-intl";
 import { hasLocale, type Locale } from "next-intl";
 import {
@@ -15,26 +15,18 @@ import { StickyActionBar } from "@/components/portfolio/StickyActionBar";
 import { ThemeProvider } from "@/components/portfolio/ThemeProvider";
 import { routing } from "@/i18n/routing";
 import { buildWebSiteJsonLd } from "@/seo";
-import { getBlogIndexUrl, getSiteUrl } from "@/site";
+import { getBlogIndexUrl, getProfileDisplayName, getSiteUrl } from "@/site";
 
-const fraunces = Fraunces({
-  variable: "--font-fraunces",
-  subsets: ["latin"],
-  display: "swap",
-  axes: ["opsz"],
-});
-
-const interTight = Inter_Tight({
-  variable: "--font-inter-tight",
+const geistSans = Geist({
+  variable: "--font-geist-sans",
   subsets: ["latin"],
   display: "swap",
 });
 
-const ibmPlexMono = IBM_Plex_Mono({
-  variable: "--font-ibm-plex-mono",
+const geistMono = Geist_Mono({
+  variable: "--font-geist-mono",
   subsets: ["latin"],
   display: "swap",
-  weight: ["400", "500"],
 });
 
 const siteUrl = getSiteUrl();
@@ -44,8 +36,8 @@ export const viewport: Viewport = {
   initialScale: 1,
   viewportFit: "cover",
   themeColor: [
-    { media: "(prefers-color-scheme: dark)", color: "#0E1116" },
-    { media: "(prefers-color-scheme: light)", color: "#F5F2EB" },
+    { media: "(prefers-color-scheme: dark)", color: "#09090B" },
+    { media: "(prefers-color-scheme: light)", color: "#F7F7F8" },
   ],
 };
 
@@ -129,7 +121,7 @@ export default async function LocaleLayout({
   const blogIndexUrl = getBlogIndexUrl(contentLoc);
 
   const websiteJsonLd = buildWebSiteJsonLd(locale, {
-    name: "SAIFCORE",
+    name: getProfileDisplayName(),
     description: tMeta("description"),
     blogUrl: blogIndexUrl,
   });
@@ -137,7 +129,7 @@ export default async function LocaleLayout({
   return (
     <html
       lang={locale}
-      className={`${fraunces.variable} ${interTight.variable} ${ibmPlexMono.variable} h-full antialiased`}
+      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
       data-scroll-behavior="smooth"
       data-theme="light"
       data-theme-preference="light"
@@ -168,7 +160,6 @@ export default async function LocaleLayout({
             actionBar: messages.actionBar,
             theme: messages.theme,
             error: messages.error,
-            selectedWork: messages.selectedWork,
             featuredProjects: messages.featuredProjects,
           }}
         >

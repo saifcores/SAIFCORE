@@ -67,7 +67,7 @@ export function StickyActionBar() {
       className={`fixed inset-x-0 bottom-0 z-40 border-t border-[var(--border-subtle)] bg-[var(--bg-base)]/90 pb-[max(0.625rem,env(safe-area-inset-bottom))] pt-2 backdrop-blur-xl transition-transform duration-300 xl:hidden ${
         show ? "translate-y-0" : "translate-y-full"
       }`}
-      aria-hidden={!show}
+      inert={!show}
     >
       <div className="page-container flex gap-2 min-[400px]:gap-2.5">
         {resumeUrl && resumeProps ? (

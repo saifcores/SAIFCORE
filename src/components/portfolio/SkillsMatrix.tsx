@@ -23,7 +23,7 @@ export async function SkillsMatrix() {
           </h2>
         </Reveal>
 
-        <div className="mt-12 grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-12 grid gap-10 md:grid-cols-3">
           {groups.map((group, gi) => (
             <Reveal key={group.label} delay={gi * 40}>
               <div className="border-t border-[var(--text-primary)] pt-5">

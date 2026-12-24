@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { routing } from "@/i18n/routing";
+import { getOgAlt, OG_SIZE } from "@/app/og-shared";
 import { getProfileDisplayName, getSiteUrl } from "@/site";
 
 /** Site path without locale prefix, e.g. `/about` or `/articles/my-slug`. */
@@ -62,11 +63,20 @@ export function buildPageMetadata({
       alternateLocale: locale === "fr" ? ["en_US"] : ["fr_FR"],
       type: openGraphType,
       ...(publishedTime ? { publishedTime } : {}),
+      images: [
+        {
+          url: `/${locale}/opengraph-image`,
+          width: OG_SIZE.width,
+          height: OG_SIZE.height,
+          alt: getOgAlt(locale === "fr" ? "fr" : "en"),
+        },
+      ],
     },
     twitter: {
       card: "summary_large_image",
       title,
       description,
+      images: [`/${locale}/twitter-image`],
     },
     robots: {
       index: true,
@@ -134,8 +144,8 @@ export function buildArticleJsonLd(
       jobTitle: "Senior Backend Engineer",
     },
     publisher: {
-      "@type": "Organization",
-      name: "SAIFCORE",
+      "@type": "Person",
+      name: getProfileDisplayName(),
       url: getSiteUrl(),
     },
     mainEntityOfPage: {
@@ -256,16 +266,13 @@ export function buildWebSiteJsonLd(
   const jsonLd: Record<string, unknown> = {
     "@context": "https://schema.org",
     "@type": "WebSite",
+    "@id": `${url}#website`,
     name,
     alternateName: "SAIFCORE",
     description,
     url,
     inLanguage: locale === "fr" ? "fr-FR" : "en-US",
-    publisher: {
-      "@type": "Organization",
-      name: "SAIFCORE",
-      url: getSiteUrl(),
-    },
+    publisher: { "@id": `${url}#person` },
   };
 
   if (blogUrl) {

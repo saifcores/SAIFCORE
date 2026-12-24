@@ -3,6 +3,7 @@ import { Link } from "@/i18n/navigation";
 import type { SitePath } from "@/seo";
 import {
   getBlogIndexUrl,
+  getContactEmail,
   getGithubUrl,
   getLinkedinUrl,
   getManarixSolutionsUrl,
@@ -22,6 +23,7 @@ export async function Footer() {
   const blogIndexUrl = getBlogIndexUrl(loc);
   const linkedinUrl = getLinkedinUrl();
   const githubUrl = getGithubUrl();
+  const contactEmail = getContactEmail();
   const solutionsUrl = getManarixSolutionsUrl();
   const opensInNewTab = tCommon("opensInNewTab");
 
@@ -42,6 +44,9 @@ export async function Footer() {
             <span className="font-display text-[26px]">{displayName}</span>
             <span className="text-[15px] leading-relaxed text-[var(--text-muted)]">
               {t("tagline")}
+            </span>
+            <span className="text-[15px] leading-relaxed text-[var(--text-primary)]">
+              {tCommon("availabilityStatus")}
             </span>
           </div>
           <nav
@@ -84,6 +89,14 @@ export async function Footer() {
               <span className="font-mono text-[11px] uppercase tracking-[0.1em] text-[var(--text-muted)]">
                 {t("connectLabel")}
               </span>
+              {contactEmail ? (
+                <a
+                  href={`mailto:${contactEmail}`}
+                  className="text-[var(--text-primary)] hover:text-[var(--accent-ink)]"
+                >
+                  {t("email")}
+                </a>
+              ) : null}
               {linkedinUrl ? (
                 <a
                   href={linkedinUrl}

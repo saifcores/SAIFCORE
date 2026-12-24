@@ -1,35 +1,30 @@
 export type WorkSector =
   "fintech" | "markets" | "commerce" | "public" | "learning";
 
-export type WorkLabel = "client" | "product" | "case" | "concept" | "lab";
-
-export const WORK_SECTORS: WorkSector[] = [
-  "fintech",
-  "markets",
-  "commerce",
-  "public",
-  "learning",
-];
+/** Recruiter-facing status shown on cards. */
+export type WorkStatus = "confidential" | "live" | "lab" | "inProgress";
 
 export const WORK_CATALOG: Record<
   string,
-  { sector: WorkSector; label: WorkLabel }
+  { sector: WorkSector; status: WorkStatus }
 > = {
-  xaalis: { sector: "fintech", label: "lab" },
-  senwallet: { sector: "fintech", label: "case" },
-  "brvm-intelligence": { sector: "markets", label: "product" },
-  "ecom-360-pme": { sector: "commerce", label: "product" },
-  "unified-api-gateway": { sector: "fintech", label: "client" },
-  "payment-platform-disaster-lab": { sector: "fintech", label: "case" },
-  "double-entry-ledger-platform": { sector: "fintech", label: "case" },
+  xaalis: { sector: "fintech", status: "lab" },
+  senwallet: { sector: "fintech", status: "lab" },
+  "brvm-intelligence": { sector: "markets", status: "inProgress" },
+  sencredit: { sector: "fintech", status: "inProgress" },
+  "four-eyes": { sector: "fintech", status: "lab" },
+  "ecom-360-pme": { sector: "commerce", status: "live" },
+  "unified-api-gateway": { sector: "fintech", status: "confidential" },
+  "payment-platform-disaster-lab": { sector: "fintech", status: "lab" },
+  "double-entry-ledger-platform": { sector: "fintech", status: "lab" },
 };
 
-/** Home order: strongest proof first, then product / lab depth. */
+/** Home order: client work, live product, then public labs. */
 export const HOME_WORK_IDS = [
   "unified-api-gateway",
   "ecom-360-pme",
   "payment-platform-disaster-lab",
   "senwallet",
-  "xaalis",
-  "brvm-intelligence",
 ] as const;
+
+export type HomeWorkId = (typeof HOME_WORK_IDS)[number];

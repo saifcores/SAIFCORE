@@ -37,46 +37,50 @@ export async function RecruiterActionBar({
       : ({ target: "_blank" as const, rel: "noopener noreferrer" } as const)
     : null;
 
+  const secondaryBtn =
+    "btn-outline inline-flex min-h-11 w-full items-center justify-center px-5 text-sm sm:w-auto";
+  const primaryBtn =
+    "btn-primary inline-flex min-h-11 w-full items-center justify-center px-5 text-sm sm:w-auto";
+
   return (
     <div
-      className={`grid grid-cols-1 gap-2.5 xs:grid-cols-2 sm:flex sm:flex-wrap sm:items-center sm:gap-3 ${className}`}
+      className={`flex flex-col gap-2.5 sm:flex-row sm:flex-wrap sm:items-center sm:gap-3 ${className}`}
     >
       {variant === "recruiter" && resumeUrl && resumeProps ? (
-        <a
-          href={resumeUrl}
-          className="btn-primary inline-flex min-h-11 w-full items-center justify-center px-5 text-sm xs:w-auto"
-          {...resumeProps}
-        >
+        <a href={resumeUrl} className={primaryBtn} {...resumeProps}>
           {t("downloadCv")}
         </a>
       ) : null}
 
-      {variant === "recruiter" && linkedinUrl ? (
-        <a
-          href={linkedinUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label={`${t("linkedin")} (${tCommon("opensInNewTab")})`}
-          className="btn-outline inline-flex min-h-11 w-full items-center justify-center px-5 text-sm xs:w-auto"
-        >
-          {t("linkedin")}
-        </a>
+      {variant === "recruiter" ? (
+        <div className="grid grid-cols-2 gap-2.5 sm:contents">
+          {linkedinUrl ? (
+            <a
+              href={linkedinUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`${t("linkedin")} (${tCommon("opensInNewTab")})`}
+              className={secondaryBtn}
+            >
+              {t("linkedin")}
+            </a>
+          ) : null}
+          <Link
+            href={{ pathname: "/contact", query: { intent: "hiring" } }}
+            className={secondaryBtn}
+          >
+            {tNav("contact")}
+          </Link>
+        </div>
       ) : null}
 
       {variant === "client" ? (
         <>
-          <Link
-            href="/contact"
-            className="btn-primary inline-flex min-h-11 w-full items-center justify-center px-5 text-sm xs:w-auto"
-          >
+          <Link href="/contact" className={primaryBtn}>
             {tNav("contact")}
           </Link>
           {resumeUrl && resumeProps ? (
-            <a
-              href={resumeUrl}
-              className="btn-outline inline-flex min-h-11 w-full items-center justify-center px-5 text-sm xs:w-auto"
-              {...resumeProps}
-            >
+            <a href={resumeUrl} className={secondaryBtn} {...resumeProps}>
               {tNav("resume")}
             </a>
           ) : null}
@@ -86,17 +90,13 @@ export async function RecruiterActionBar({
       {variant === "balanced" ? (
         <>
           <Link
-            href="/contact"
-            className="btn-primary inline-flex min-h-11 w-full items-center justify-center px-5 text-sm xs:w-auto"
+            href={{ pathname: "/contact", query: { intent: "hiring" } }}
+            className={primaryBtn}
           >
             {tNav("contact")}
           </Link>
           {resumeUrl && resumeProps ? (
-            <a
-              href={resumeUrl}
-              className="btn-outline inline-flex min-h-11 w-full items-center justify-center px-5 text-sm xs:w-auto"
-              {...resumeProps}
-            >
+            <a href={resumeUrl} className={secondaryBtn} {...resumeProps}>
               {tNav("resume")}
             </a>
           ) : null}

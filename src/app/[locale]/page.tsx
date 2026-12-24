@@ -5,16 +5,16 @@ import {
 } from "next-intl/server";
 import type { Locale } from "next-intl";
 import { Footer } from "@/components/portfolio/Footer";
-import { Hero } from "@/components/portfolio/Hero";
-import { HomeAbout } from "@/components/portfolio/HomeAbout";
 import { HomeContact } from "@/components/portfolio/HomeContact";
-import { HomeExpertiseGrid } from "@/components/portfolio/HomeExpertiseGrid";
-import { HomeJournal } from "@/components/portfolio/HomeJournal";
-import { HomeServices } from "@/components/portfolio/HomeServices";
-import { HowIWork } from "@/components/portfolio/HowIWork";
 import { Navbar } from "@/components/portfolio/Navbar";
-import { ProofStrip } from "@/components/portfolio/ProofStrip";
-import { SelectedWork } from "@/components/portfolio/SelectedWork";
+import { ApproachBento } from "@/components/portfolio/landing/ApproachBento";
+import { CtaBand } from "@/components/portfolio/landing/CtaBand";
+import { EmployerStrip } from "@/components/portfolio/landing/EmployerStrip";
+import { ExperienceGrid } from "@/components/portfolio/landing/ExperienceGrid";
+import { ExpertiseGrid } from "@/components/portfolio/landing/ExpertiseGrid";
+import { JournalGrid } from "@/components/portfolio/landing/JournalGrid";
+import { LandingHero } from "@/components/portfolio/landing/LandingHero";
+import { WorkShowcase } from "@/components/portfolio/landing/WorkShowcase";
 import { fetchRecentArticles } from "@/blog/recent-articles";
 import {
   buildArticleItemListJsonLd,
@@ -71,22 +71,10 @@ export default async function Home({ params }: Props) {
       { "@type": "Language", name: t("langEnglish"), alternateName: "en" },
     ],
     knowsAbout: [...messages.meta.knowsAbout],
-    alumniOf: {
-      "@type": "CollegeOrUniversity",
-      name: "Université numérique Cheikh Hamidou KANE (UN-CHK)",
-    },
     address: {
       "@type": "PostalAddress",
       addressLocality: loc.city,
       addressCountry: loc.countryCode,
-    },
-    jobLocation: {
-      "@type": "Place",
-      address: {
-        "@type": "PostalAddress",
-        addressLocality: loc.city,
-        addressCountry: loc.countryCode,
-      },
     },
     worksFor: {
       "@type": "Organization",
@@ -101,11 +89,7 @@ export default async function Home({ params }: Props) {
     name: t("ogTitle"),
     description: t("description"),
     inLanguage: locale === "fr" ? "fr-FR" : "en-US",
-    isPartOf: {
-      "@type": "WebSite",
-      name: "SAIFCORE",
-      url: siteUrl,
-    },
+    isPartOf: { "@id": `${homeUrl}#website` },
     about: { "@id": personId },
     mainEntity: { "@id": personId },
   };
@@ -183,14 +167,14 @@ export default async function Home({ params }: Props) {
         className="flex-1 pb-28 outline-none focus-visible:ring-2 focus-visible:ring-[var(--focus-ring)] focus-visible:ring-offset-2 focus-visible:ring-offset-bg-base xl:pb-0"
         tabIndex={-1}
       >
-        <Hero />
-        <ProofStrip />
-        <HomeAbout />
-        <HomeExpertiseGrid />
-        <SelectedWork items={[...messages.featuredProjects.items]} />
-        <HowIWork />
-        <HomeJournal />
-        <HomeServices />
+        <LandingHero />
+        <EmployerStrip />
+        <ApproachBento />
+        <ExpertiseGrid />
+        <CtaBand />
+        <ExperienceGrid />
+        <WorkShowcase items={[...messages.featuredProjects.items]} />
+        <JournalGrid />
         <HomeContact />
       </main>
       <Footer />
